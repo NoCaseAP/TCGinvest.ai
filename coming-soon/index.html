@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>tcginvest.ai, coming soon</title>
+<meta name="claude:search" content="Coming soon page for tcginvest.ai, a trading card investing website. Visitors enter an email address to hear when the site launches and can tick a box for the weekly newsletter. A black foil card pack stands on a gold background and tears open after sign-up. Also called a landing page, launch page or waitlist.">
+<meta name="description" content="Card prices and market data for trading card investors. Leave your email and we'll tell you when tcginvest.ai launches.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<style>
+@font-face{font-family:Lora;src:url(lora.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--gold:#FFC021;--grey:#c4c4c4;--ease:cubic-bezier(.22,1,.36,1);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{background:#000}
+body{margin:0;background:#000;color:#fff;font:16px/1.5 Inter,Arial,sans-serif;overflow-x:clip}
+p,h1,h2{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#note{background:#fff;color:#000;padding:8px 20px;font-size:14px;text-align:center}
+main{min-height:100svh;display:grid;grid-template-rows:auto minmax(200px,1fr) auto}
+.logo{display:flex;align-items:center;gap:10px;font:600 21px/1 Lora,Georgia,serif;padding:12px 20px}
+.logo svg{width:34px;height:33px}.logo i{font-style:normal;color:var(--gold)}
+#field{background:var(--gold);position:relative;overflow:hidden}
+#field svg{position:absolute;left:50%;top:0;width:250px;margin-left:-125px;overflow:visible}
+#panel{padding:24px 20px 20px}
+#panel>*{max-width:480px}
+h1{font:500 clamp(42px,12vw,56px)/1 Lora,Georgia,serif;letter-spacing:-.035em}
+.lead{color:var(--grey);margin-top:12px}
+form{margin-top:20px;display:grid;gap:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+input[type=email]{width:100%;height:52px;padding:0 16px;border-radius:10px;border:1.5px solid #777;background:#fff;color:#000;font:16px Inter,Arial,sans-serif;color-scheme:light}
+input::placeholder{color:#666}
+input[aria-invalid=true]{border-color:#FF7A80;box-shadow:0 0 0 2px #FF7A80}
+.tick{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer}
+.tick input{width:24px;height:24px;margin:0;flex:none;accent-color:var(--gold);color-scheme:light}
+button{min-height:52px;padding:12px 24px;border-radius:10px;border:0;background:var(--gold);color:#000;font:500 16px/1.2 Inter,Arial,sans-serif;cursor:pointer;transition:background-color .15s,transform .15s}
+button:hover{background:#ffd05a}button:active{transform:scale(.98)}button:disabled{opacity:.6;cursor:default}
+#err{color:#FF9A9F;font-size:14px}
+.small{font-size:14px;color:var(--grey)}
+#done{margin-top:20px}#done h2{font:500 26px/1.15 Lora,Georgia,serif;letter-spacing:-.02em;outline:0}#done p{margin-top:8px;color:var(--grey);overflow-wrap:anywhere}
+details{margin-top:12px;font-size:14px;color:var(--grey)}
+summary{cursor:pointer;padding:12px 0;color:#fff}
+details p+p{margin-top:8px}
+/* the pack */
+#strip,#body,#card{transition:transform .8s var(--ease),opacity .5s .25s}
+#strip{transform-box:fill-box;transform-origin:100% 100%}
+.open #strip{transform:translate(90px,-60px) rotate(38deg);opacity:0}
+.open #body{transform:translateY(130px)}
+#card{transform:translateY(20px)}
+.open #card{transform:translateY(-78px);transition-delay:.3s}
+@media(min-width:800px){
+main{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-rows:auto 1fr}
+.logo{padding:28px max(32px,calc((100vw - 1240px)/2));font-size:24px}.logo svg{width:42px;height:40px}
+#field{grid-column:2;grid-row:1/3}
+#field svg{width:min(36vw,520px);margin-left:calc(min(36vw,520px)/-2);top:7svh}
+#panel{grid-column:1;grid-row:2;align-self:center;padding:24px 48px 72px max(32px,calc((100vw - 1240px)/2))}
+h1{font-size:clamp(56px,6.6vw,104px);white-space:nowrap}#panel>h1{max-width:none}
+.lead{font-size:18px;margin-top:20px}form{margin-top:32px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<p id="note" hidden>Preview: the form works, but emails are not saved until the page is live.</p>
+<main>
+<div class="logo"><svg viewBox="0 0 940 900" aria-hidden="true"><path fill="#C98A00" d="M166 197L256 760Q270 828 335 823L440 809L325 862Q286 874 266 828L33 300Q17 262 58 244Z"/><path fill="#FFF" d="M389 101L330 680Q326 745 392 754L480 767L330 792Q292 797 285 750L195 180Q189 132 238 124Z"/><path fill="#FFC021" fill-rule="evenodd" d="M471 53L865 95Q910 101 905 145L846 725Q840 773 795 770L400 725Q354 719 360 673L421 93Q426 49 471 53ZM436 547L492 595L576 493L655 585L752 408L815 438L803 233L627 337L683 370L644 445L576 372Z"/></svg><span>tcginvest<i>.</i>ai</span></div>
+
+<div id="field"><svg viewBox="0 0 400 900" aria-hidden="true">
+<g id="card"><rect x="72" y="104" width="256" height="358" rx="14" fill="#fff"/><rect x="86" y="118" width="228" height="330" rx="6" fill="#000"/>
+<path fill="#FFC021" transform="translate(-35 22) scale(.375)" d="M436 547L492 595L576 493L655 585L752 408L815 438L803 233L627 337L683 370L644 445L576 372Z"/></g>
+<g id="body"><path fill="#0b0b0b" d="M40 105 L40 105 L60 108 L80 102 L100 112 L120 112 L140 105 L160 102 L180 102 L200 102 L220 112 L240 115 L260 108 L280 102 L300 105 L320 115 L340 115 L360 108 L360 2000 L40 2000Z"/>
+<path fill="#2b2b2b" d="M40 150L66 330L52 520L70 900V2000H40ZM360 190L338 300L350 470L330 900V2000H360Z"/>
+<path fill="#4d4d4d" d="M40 176L49 300L40 392ZM360 232L352 318L360 410Z"/>
+<path fill="#1d1d1d" d="M96 118L122 236L104 400L88 260ZM300 116L318 210L306 330L286 214Z"/>
+<g transform="translate(92 134) scale(.23)"><path fill="#C98A00" d="M166 197L256 760Q270 828 335 823L440 809L325 862Q286 874 266 828L33 300Q17 262 58 244Z"/><path fill="#FFF" d="M389 101L330 680Q326 745 392 754L480 767L330 792Q292 797 285 750L195 180Q189 132 238 124Z"/><path fill="#FFC021" fill-rule="evenodd" d="M471 53L865 95Q910 101 905 145L846 725Q840 773 795 770L400 725Q354 719 360 673L421 93Q426 49 471 53ZM436 547L492 595L576 493L655 585L752 408L815 438L803 233L627 337L683 370L644 445L576 372Z"/></g>
+<text x="200" y="392" text-anchor="middle" font-family="Lora,Georgia,serif" font-weight="600" font-size="38" letter-spacing="-1" fill="#fff">tcginvest<tspan fill="#FFC021">.</tspan>ai</text></g>
+<g id="strip"><path fill="#0b0b0b" d="M40 47 L40 47 L48 40 L56 47 L64 40 L72 47 L80 40 L88 47 L96 40 L104 47 L112 40 L120 47 L128 40 L136 47 L144 40 L152 47 L160 40 L168 47 L176 40 L184 47 L192 40 L200 47 L208 40 L216 47 L224 40 L232 47 L240 40 L248 47 L256 40 L264 47 L272 40 L280 47 L288 40 L296 47 L304 40 L312 47 L320 40 L328 47 L336 40 L344 47 L352 40 L360 47 L360 108 L340 115 L320 115 L300 105 L280 102 L260 108 L240 115 L220 112 L200 102 L180 102 L160 102 L140 105 L120 112 L100 112 L80 102 L60 108 L40 105Z"/><path stroke="#3d3d3d" stroke-width="3" d="M48 50V88M56 50V88M64 50V88M72 50V88M80 50V88M88 50V88M96 50V88M104 50V88M112 50V88M120 50V88M128 50V88M136 50V88M144 50V88M152 50V88M160 50V88M168 50V88M176 50V88M184 50V88M192 50V88M200 50V88M208 50V88M216 50V88M224 50V88M232 50V88M240 50V88M248 50V88M256 50V88M264 50V88M272 50V88M280 50V88M288 50V88M296 50V88M304 50V88M312 50V88M320 50V88M328 50V88M336 50V88M344 50V88M352 50V88"/></g>
+</svg></div>
+
+<div id="panel">
+<h1>Coming soon</h1>
+<p class="lead">Prices and market data for people who invest in Pokémon, One Piece, Riftbound and Magic: The Gathering cards.</p>
+<form id="signup" name="coming-soon" method="POST" action="/" data-netlify="true" netlify-honeypot="website" novalidate>
+<input type="hidden" name="form-name" value="coming-soon">
+<p hidden><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<label class="sr" for="email">Email address</label>
+<input type="email" id="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="Your email address" aria-describedby="err">
+<p id="err" role="alert" hidden></p>
+<label class="tick" for="newsletter"><input type="checkbox" id="newsletter" name="newsletter" value="yes"><span>Also send me the weekly newsletter</span></label>
+<button id="send">Tell me when it launches</button>
+<p class="small">We'll email you once, at launch. The newsletter only comes if you tick the box, and you can unsubscribe at any time.</p>
+</form>
+<div id="done" aria-live="polite" hidden><h2 id="doneh" tabindex="-1">You're on the list</h2><p id="donep"></p></div>
+<details id="privacy"><summary>How we use your email</summary>
+<p>We collect your email address and your newsletter choice, because you asked us to contact you. We use them for the launch email and, if you ticked the box, the newsletter. We don't sell them or use them for anything else.</p>
+<p>Sign-ups are stored by Netlify, the company that hosts this website, which may process them in the United States. We keep them until you unsubscribe or ask us to delete them.</p>
+<p>You can ask to see, correct or delete your details, or withdraw your consent, at any time. You can also complain to your data protection authority. Contact: <span id="contact">[contact email to be added before launch]</span></p>
+</details>
+</div>
+</main>
+<script>{
+const $=id=>document.getElementById(id),form=$('signup'),email=$('email'),news=$('newsletter'),err=$('err');
+// Only the real site can save a sign-up. Anywhere else the form runs as a preview and sends nothing.
+const live=/(^|\.)tcginvest\.ai$|\.netlify\.app$/.test(location.hostname);
+$('note').hidden=live;
+const fail=(msg,field)=>{err.textContent=msg;err.hidden=!msg;email.setAttribute('aria-invalid',!!field);if(field)email.focus()};
+email.addEventListener('input',()=>fail('',false));
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const to=email.value=email.value.trim();
+  if(!to||!email.checkValidity()||!/\.[^.\s]{2,}$/.test(to))return fail(to?'That email address looks incomplete. Please check it.':'Please enter your email address.',true);
+  fail('',false);
+  if(live){
+    $('send').disabled=true;
+    try{
+      const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form))});
+      if(!r.ok)throw 0;
+    }catch{$('send').disabled=false;return fail("That didn't go through. Please try again.",false)}
+  }
+  $('donep').textContent=live?`We'll email ${to} when tcginvest.ai launches${news.checked?', and send you the weekly newsletter':''}.`
+    :`This is what visitors will see. Preview only: ${to} has not been saved.`;
+  form.hidden=true;$('done').hidden=false;$('field').classList.add('open');
+  $('doneh').focus({preventScroll:true});form.reset();scrollTo({top:0});
+});
+// Keeps typed text when the claude.ai preview reloads; does nothing on the real site.
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({email:email.value,news:news.checked}));
+hot?.ready?.(d=>{if(d?.email)email.value=d.email;if(d?.news)news.checked=true});
+}</script>
+</body></html>
