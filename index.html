@@ -328,7 +328,7 @@ const scenes=[
  (a,b,c,d)=>`<rect width="176" height="150" fill="${a}"/><path d="M88 8C100 44 142 58 136 104C133 134 110 146 88 146S41 132 40 102C39 80 54 74 58 52C66 60 70 66 70 76C82 60 90 38 88 8Z" fill="${c}"/><path d="M92 62C96 84 116 92 112 116C109 134 98 140 88 140S66 132 65 114C64 100 76 98 78 82C84 88 86 92 86 98C92 90 94 78 92 62Z" fill="${b}"/><path d="M89 104C92 114 99 118 97 127C95 135 81 135 80 126C79 117 88 114 89 104Z" fill="${d}"/>`,
  (a,b,c,d)=>`<rect width="176" height="150" fill="${a}"/><path d="M88 38L176 8V70Z" fill="${c}"/><path d="M88 38L0 20V60Z" fill="${c}"/><path d="M76 52H100L108 134H68Z" fill="${b}"/><path d="M74 76H102L104 96H72Z" fill="${d}"/><rect x="77" y="30" width="22" height="20" fill="${c}"/><path d="M72 30L88 14L104 30Z" fill="${b}"/><path d="M0 132C40 116 60 128 90 126S150 118 176 130V150H0Z" fill="${d}"/>`,
  (a,b,c,d)=>`<rect width="176" height="150" fill="${a}"/><path d="M6 80C40 26 132 20 170 66C140 122 46 130 6 80Z" fill="${b}"/><circle cx="90" cy="74" r="37" fill="${c}"/><path d="M90 38C106 60 106 90 90 111C74 90 74 60 90 38Z" fill="${d}"/><circle cx="104" cy="57" r="7" fill="${b}"/><path d="M4 56C44 6 128 0 172 44" stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round"/>`];
-/* one drawing per game, ours and not the real artwork. The OP05 Luffy uses its credited picture. */
+/* one drawing per game, ours and not the real artwork, for cards without a picture */
 const GM={'Pokémon':[2,[[K,W,D,G],[D,W,G,K]],G],'One Piece':[1,[[G,W,D,K],[K,W,D,G]],W],'Riftbound':[0,[[K,W,G,D],[G,W,D,K]],D],'Magic':[4,[[G,W,D,K],[D,W,G,K]],K]};
 const card=c=>{const [sc,to,f]=GM[c.g],ink=f===K?W:K,fs=Math.min(24,330/c.n.length);
  if(c.img)return `<svg viewBox="0 0 200 280" aria-hidden="true"><image href="${c.img}" width="200" height="280" preserveAspectRatio="xMidYMid slice" style="clip-path:inset(0 round 9px)"/></svg>`;
@@ -343,7 +343,7 @@ const C=[
  {id:'umbreon-vmax',g:'Pokémon',n:'Umbreon VMAX',s:'Evolving Skies',no:'215',u:TG+'pkm_swsh7_215',e:1810,w:1809,m:1864,d:'2026-12-22'},
  {id:'giratina-v',g:'Pokémon',n:'Giratina V',s:'Lost Origin',no:'186',u:TG+'pkm_swsh11_186',e:900.15,w:884.42,m:821.63,d:'2026-12-21'},
  {id:'charizard-ex',g:'Pokémon',n:'Charizard ex',s:'151',no:'199',u:TG+'pkm_sv3pt5_199',e:301.53,w:296.74,m:309.57,d:'2026-12-22'},
- {id:'lugia',g:'Pokémon',n:'Lugia',s:'Neo Genesis, unlimited',no:'9',u:TG+'pkm_neo1_9',e:305.86,w:292.44,m:290.84,d:'2026-12-22'},
+ {id:'lugia',g:'Pokémon',n:'Lugia',s:'Neo Genesis',no:'9',u:TG+'pkm_neo1_9',e:305.86,w:292.44,m:290.84,d:'2026-12-22'},
  {id:'luffy-op05',g:'One Piece',n:'Monkey.D.Luffy',v:'manga rare',s:'Awakening of the New Era',no:'OP05-119',u:TG+'op_op05_119_p2',img:'luffy-op05-119-manga.jpg',e:12008,w:11325,m:8292,d:'2026-12-21'},
  {id:'luffy-op13',g:'One Piece',n:'Monkey.D.Luffy',v:'red manga',s:'Carrying On His Will',no:'OP13-118',u:TG+'op_op13_118_p4',e:22917,w:19607,m:14568,d:'2026-12-22'},
  {id:'roger-op09',g:'One Piece',n:'Gol.D.Roger',s:'Emperors in the New World',no:'OP09-118',u:TG+'op_op09_118_p2',e:10970,w:9574,m:5525,d:'2026-12-22'},
@@ -356,7 +356,9 @@ const C=[
  {id:'mox-sapphire',g:'Magic',n:'Mox Sapphire',s:'Limited Edition Alpha',no:'265',u:TG+'mtg_82da0972-b17',e:20090,w:12379,m:11832,d:'2026-12-22'},
  {id:'volcanic-beta',g:'Magic',n:'Volcanic Island',s:'Limited Edition Beta',no:'287',u:TG+'mtg_0324641d-af5',e:11909,w:9540,m:5616,d:'2026-12-22'},
  {id:'cradle-judge',g:'Magic',n:'Gaea’s Cradle',s:'Judge Gift Cards 1998',no:'3',u:TG+'mtg_9a3cccac-c82',e:4580,w:4195,m:2725,d:'2026-12-22'}];
-C.forEach((c,i)=>{c.i=i;if(/^\d/.test(c.no))c.no='#'+c.no});
+/* true shows the real card pictures in the cards folder, false shows our own drawings */
+const PICS=false;
+C.forEach((c,i)=>{c.i=i;if(PICS&&!c.img)c.img=`cards/${c.id}.webp`;if(/^\d/.test(c.no))c.no='#'+c.no});
 const GS=['Pokémon','One Piece','Riftbound','Magic'];
 let refresh=()=>{},mgame='All games';
 const isN=x=>typeof x==='number'&&isFinite(x)&&x>0,eur=n=>'€'+Math.round(n).toLocaleString('en-GB'),nm=c=>c.n+(c.v?', '+c.v:'');
@@ -389,7 +391,7 @@ const summary=()=>{
  $('leadp').textContent=`${up} of the ${C.length} cards we follow are priced above their 7-day average. ${nm(top[0])} is the furthest above, at ${eur(top[0].e)} against ${eur(top[0].w)}.`;
  $('letter').innerHTML=top.slice(0,3).map(c=>`<li><span>${nm(c)}</span><b>${eur(c.e)}, ${chg(c,7)<0?'−':'+'}${Math.abs(chg(c,7)).toFixed(1)}%</b></li>`).join('');
  const ds=C.map(c=>c.d).sort(),old=(Date.now()-new Date(ds[0]+'T12:00:00Z'))/864e5>4,a=ds[0],z=ds.at(-1);
- document.querySelectorAll('.pn').forEach(p=>p.textContent=`${old?'Some prices are out of date. ':''}Prices from ${a===z?dm(a):dm(a)+' to '+dm(z)}: Cardmarket price trend in euros, all languages. Pokémon, One Piece and Magic are read through TCGGraph, and Riftbound from Cardmarket’s price guide. Few copies of these cards sell, so prices can jump. Card drawings are ours, not the real artwork.`);
+ document.querySelectorAll('.pn').forEach(p=>p.textContent=`${old?'Some prices are out of date. ':''}Prices from ${a===z?dm(a):dm(a)+' to '+dm(z)}: Cardmarket price trend in euros, all languages. Pokémon, One Piece and Magic are read through TCGGraph, and Riftbound from Cardmarket’s price guide. Few copies of these cards sell, so prices can jump. ${PICS?'Card pictures from TCGGraph and TCGplayer. The Lugia picture shows a 1st Edition copy. Artwork © Nintendo, Creatures and GAME FREAK (Pokémon), Eiichiro Oda/Shueisha, Toei Animation and Bandai (One Piece), Riot Games (Riftbound), and Wizards of the Coast (Magic). None of them endorses or sponsors tcginvest.ai.':'Card drawings are ours, not the real artwork.'}`);
 };
 
 /* ---------- the one real card ----------
