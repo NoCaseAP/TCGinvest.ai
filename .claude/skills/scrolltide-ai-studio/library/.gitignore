@@ -1,0 +1,5 @@
+# The builds are "all rights reserved" by Scrolltide and may not be redistributed.
+# This repository is public, so never commit them. See library/FETCH.md.
+*.md
+!INDEX.md
+!FETCH.md
