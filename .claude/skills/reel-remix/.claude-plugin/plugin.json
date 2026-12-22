@@ -1,0 +1,13 @@
+{
+  "name": "reel-remix",
+  "version": "0.2.0",
+  "description": "5 Claude skills that turn reels you like into one in your brand: find, break down, rebrand, storyboard, build.",
+  "author": {
+    "name": "petersindex",
+    "url": "https://github.com/petersindex"
+  },
+  "homepage": "https://github.com/petersindex/reel-remix",
+  "repository": "https://github.com/petersindex/reel-remix",
+  "license": "MIT",
+  "keywords": ["reels", "video", "instagram", "tiktok", "hyperframes", "content"]
+}
