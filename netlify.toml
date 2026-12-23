@@ -1,4 +1,5 @@
 # Plain static site: no build step, serve the files as they are.
+# The coming soon page is the home page for now. To launch the full site, change publish to ".".
 [build]
   command = ""
-  publish = "."
+  publish = "coming-soon"
