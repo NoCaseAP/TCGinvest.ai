@@ -1,0 +1,25 @@
+/* Slides are authored at 420x525 and exported at 1080x1350 (x 2.5714). */
+.slide{--fg:#000;--bg:#fff;position:relative;flex:none;width:420px;height:525px;overflow:hidden;box-sizing:border-box;background:var(--bg);color:var(--fg);font:500 15px/1.4 Inter,sans-serif}
+.slide.black{--fg:#fff;--bg:#000}
+.slide.gold{--bg:#FFC021}
+.slide *{box-sizing:border-box}
+.slide h1,.slide h2,.slide .num{margin:0;font-family:Lora,serif;font-weight:600;letter-spacing:-.025em;line-height:1.02}
+.slide h1{font-size:50px}
+.slide h2{font-size:42px}
+.slide .num{font-size:72px;font-weight:700}
+.slide p{margin:0}
+.slide .up{color:#0A7A3A}
+.slide .down{color:#D4141E}
+/* Added to every slide by build.js */
+.brand{position:absolute;z-index:9;left:28px;top:28px;height:30px;display:flex;align-items:center;gap:7px;font:600 16.5px/1 Lora,serif;letter-spacing:-.02em}
+.brand .tile{width:30px;height:30px;display:grid;place-items:center}
+.brand svg{width:27px;display:block}
+.slide:not(.black) .tile{background:#000;border-radius:7px}
+.slide:not(.black) .tile svg{width:22px}
+.black .brand b{color:#FFC021}
+.brand b{font-weight:inherit}
+.swipe{position:absolute;z-index:9;left:28px;bottom:25px;display:flex;align-items:center;gap:11px;font:600 14.5px/1 Inter,sans-serif}
+.swipe svg{width:24px;display:block}
+.black .swipe svg{color:#FFC021}
+/* <section class="slide white footer">: solid strip so Swipe stays readable over artwork */
+.slide.footer .swipe{left:0;right:0;bottom:0;height:62px;padding-left:28px;background:var(--bg)}
