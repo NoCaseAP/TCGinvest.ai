@@ -1,0 +1,46 @@
+# Reads sealed prices once a day and saves them to the market-data branch.
+# It never touches main, so it does not use up Netlify deploys.
+# Off until the repository variable SEALED_FEED is set to "on" (Settings > Secrets and variables > Actions > Variables).
+# This repository is public, so the prices it saves are too. Settle the right to show them first (feeds/README.md).
+# "Run workflow" on the Actions page works at any time.
+name: Sealed price feed
+on:
+  schedule:
+    - cron: '30 21 * * *' # after TCGCSV's daily update
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sealed-feed
+jobs:
+  update:
+    if: github.event_name == 'workflow_dispatch' || vars.SEALED_FEED == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Get the saved prices
+        run: |
+          if git ls-remote --exit-code --heads origin market-data; then
+            git fetch --depth 1 origin market-data
+            git worktree add out FETCH_HEAD
+          else
+            git worktree add --detach out && cd out && git checkout --orphan market-data && git rm -rfq .
+          fi
+      - name: Read today's prices
+        run: node feeds/run.mjs out/market.json
+        env:
+          TCGGRAPH_KEY: ${{ secrets.TCGGRAPH_KEY }}
+          EBAY_ID: ${{ secrets.EBAY_ID }}
+          EBAY_SECRET: ${{ secrets.EBAY_SECRET }}
+      - name: Save
+        working-directory: out
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add market.json calls
+          git commit -m "Sealed prices, $(date -u +%F)"
+          git push origin HEAD:market-data

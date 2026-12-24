@@ -1,52 +1,50 @@
 <!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8">
 <title>tcginvest.ai website preview</title>
-<meta name="claude:search" content="Clickable preview of the tcginvest.ai website, a trading card investing subscription. The front page opens with a scroll scene: the real One Piece OP05-119 manga rare Luffy rides its own price line, updated daily, then a feed of card market data with price moves, sales, grading gaps and news. Also services, a sample card market, newsletter issue, community, card site directory, AI chatbot and free or premium pricing. Every page has its own scroll scene, such as a card sealed in a slab or a letter unfolding. Black, gold and white, with illustrated trading cards. The other cards and prices are samples.">
+<meta name="claude:search" content="Clickable preview of tcginvest.ai, a trading card investing subscription. Prices and movement for sixteen Pokémon, One Piece, Riftbound and Magic: The Gathering cards. A sealed hub covers 242 booster boxes and other sealed products: price gaps between TCGplayer and Cardmarket after costs, a screener, supply and demand, compare and track record. Also services, sample newsletter, community, card site directory, AI chatbot and pricing. Black, gold and white. Community posts and plan prices are samples.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600&display=swap">
 <script>document.documentElement.classList.add("js")</script>
 <style>
-:root{color-scheme:dark;--gold:#FFC021;--dark:#C98A00;--grey:#c4c4c4;--panel:#171717;--line:#3a3a3a}
+:root{--t3:18px;--t4:24px;--t5:clamp(28px,3.2vw,40px);--t6:clamp(36px,5vw,60px);--t7:clamp(42px,7vw,88px);--t8:clamp(58px,9.6vw,140px);--ease:cubic-bezier(.22,1,.36,1);color-scheme:dark;--gold:#FFC021;--dark:#C98A00;--grey:#c4c4c4;--panel:#171717;--line:#3a3a3a}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-padding-top:76px;background:#000}
 body{margin:0;background:#000;color:#fff;font:16px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,.lora{font-family:Lora,Georgia,serif;font-weight:600;letter-spacing:-.025em;line-height:1.06;margin:0;text-wrap:balance}
-h1{font-size:clamp(42px,7vw,88px);line-height:.98;letter-spacing:-.035em}h2{font-size:clamp(34px,5vw,60px);line-height:1.02;letter-spacing:-.03em}h3{font-size:24px;line-height:1.15}
+h1,h2,h3,.lora{font-family:Lora,Georgia,serif;font-weight:500;letter-spacing:-.025em;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:var(--t7);line-height:.98;letter-spacing:-.035em}h2{font-size:var(--t6);line-height:1.02;letter-spacing:-.03em}h3{font-size:var(--t4);line-height:1.15}
 p{margin:0;max-width:62ch}a{color:inherit}ul{margin:0;padding:0;list-style:none}
 .band{padding:clamp(56px,8vw,120px) max(16px,calc((100vw - 1180px)/2),4vw)}
 .white{background:#fff;color:#000;--grey:#4d4d4d;--panel:#f3f3f3;--line:#d4d4d4;color-scheme:light}
 .gold{background:var(--gold);color:#000;--grey:#2b2100;--line:#8a6200;color-scheme:light}
 .soft{color:var(--grey)}.small{font-size:14px;color:var(--grey)}
-.lead{font-size:18px;color:var(--grey);margin-top:16px}
+.lead{font-size:var(--t3);color:var(--grey);margin-top:16px}
 .two{display:grid;gap:clamp(28px,5vw,72px);grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
 .top{align-items:start}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:999px;transition:background-color .2s,border-color .2s;border:2px solid var(--gold);background:var(--gold);color:#000;font:600 16px/1.2 Inter,Arial,sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{background:#ffd05a;border-color:#ffd05a}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:10px;transition:background-color .15s var(--ease),border-color .15s var(--ease),transform .15s var(--ease);border:2px solid var(--gold);background:var(--gold);color:#000;font:500 16px/1.2 Inter,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:active{transform:scale(.98)}.btn:hover{background:#ffd05a;border-color:#ffd05a}
 .btn.line{background:transparent;color:inherit;border-color:currentColor}.btn.line:hover{background:#8883}
 .white .btn:not(.line),.gold .btn:not(.line){background:#000;border-color:#000;color:#fff}
 .white .btn:not(.line):hover,.gold .btn:not(.line):hover{background:#2c2c2c}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .white :focus-visible,.gold :focus-visible{outline-color:#000}
+b{font-weight:500}
 /* preview strip and header */
-.strip{background:#fff;color:#000;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;padding:6px max(16px,4vw);font-size:14px}
-.seg{display:inline-flex;border:1.5px solid #000;border-radius:999px;overflow:hidden}
-.seg button{min-height:44px;padding:0 14px;border:0;background:transparent;color:inherit;font:600 14px Inter,Arial,sans-serif;cursor:pointer}
+.strip{background:#fff;color:#000;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:8px max(16px,4vw);font-size:14px}
+.seg{display:inline-flex;border:1.5px solid #000;border-radius:10px;overflow:hidden}
+.seg button{min-height:44px;padding:0 16px;border:0;background:transparent;color:inherit;font:500 14px Inter,Arial,sans-serif;cursor:pointer}
 .seg button[aria-pressed=true]{background:#000;color:#fff}
 .seg button:focus-visible{outline-offset:-4px;outline-color:var(--dark)}
-header{position:sticky;top:0;z-index:5;background:#000;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(16px,4vw)}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 22px/1 Lora,Georgia,serif;min-height:44px}
+header{position:sticky;top:0;z-index:5;background:#000;border-bottom:1px solid #2a2a2a;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(16px,4vw);height:65px;padding-block:0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:600 22px/1 Lora,Georgia,serif;min-height:44px}
 .logo svg{width:38px;height:36px;flex:none}.logo i{font-style:normal;color:var(--gold)}
-nav{display:flex;align-items:center;gap:2px}
-nav a:not(.btn){padding:12px 10px;text-decoration:none;font-size:15px;font-weight:500;border-radius:8px}
+nav{display:flex;align-items:center;gap:4px}
+nav a:not(.btn){padding:12px 12px;text-decoration:none;font-size:16px;font-weight:500;border-radius:8px}
 nav a:not(.btn):hover{color:var(--gold)}nav a[aria-current]:not(.btn){color:var(--gold)}
-nav .btn{margin-left:8px;min-height:44px;padding:8px 18px}
+nav .btn{margin-left:8px;min-height:44px;padding:8px 20px}
 #burger{display:none}
 main>section{display:none}main>section.on{display:block}
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:center;gap:24px;padding-block:clamp(28px,4vw,56px);overflow:hidden}
-.hero svg{width:100%;height:auto;display:block;overflow:visible}
-.hero .row{margin-top:28px}
 /* scroll scene: the card rides its own price line */
 #stage{position:relative;height:330svh;margin-top:-65px;background:#000}
 #pin{position:sticky;top:0;height:100svh;overflow:hidden}
@@ -56,178 +54,175 @@ main>section{display:none}main>section.on{display:block}
 #rider img{display:block;box-shadow:0 0 0 1px #0006}
 #rider .bw{background:#fff}#rider .bd{background:var(--dark)}
 .say{position:absolute;top:calc(65px + clamp(18px,5svh,64px));left:max(16px,calc((100vw - 1180px)/2),4vw);right:max(16px,4vw)}
-.say h1{max-width:9.5em;font-size:clamp(40px,7.4vw,104px)}.say .lead{max-width:25em;margin-top:14px;text-wrap:balance}
-#read{opacity:0;pointer-events:none}#read b{display:block;font:600 clamp(58px,9.6vw,140px)/.95 Lora,Georgia,serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums lining-nums;margin:6px 0 10px -.04em}
-#read p:first-child{font-size:18px;font-weight:600}
+.say h1{max-width:9.5em;font-size:var(--t7)}.say .lead{max-width:25em;margin-top:16px;text-wrap:balance}
+#read{opacity:0;pointer-events:none}#read b{display:block;font:500 var(--t8)/.95 Lora,Georgia,serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums lining-nums;margin:8px 0 12px -.04em}
+#read p:first-child{font-size:var(--t3);font-weight:500}
 #skip{position:absolute;left:50%;bottom:66px;translate:-50% 0;background:#000;border-color:#555;color:#fff;white-space:nowrap}#skip:hover{background:#2c2c2c}
 @media(max-height:560px){.say .lead{display:none}}
 .real{padding-block:clamp(36px,4vw,64px) clamp(56px,7vw,100px)}
-.meta2{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-bottom:14px;font-size:14px;max-width:none}
+.meta2{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:16px;font-size:14px;max-width:none}
 .mkts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(20px,4vw,56px);margin-top:clamp(28px,4vw,52px)}
-.mkts h3{font:600 16px/1.3 Inter,Arial,sans-serif;letter-spacing:0;padding-top:12px;border-top:2px solid #000}
-.big{font:600 clamp(42px,5.4vw,76px)/1 Lora,Georgia,serif;letter-spacing:-.035em;margin:10px 0 8px;font-variant-numeric:tabular-nums lining-nums}.mkts .btn{margin-top:16px;padding-inline:20px}
-.ab{margin-top:12px;font-size:15px;font-variant-numeric:tabular-nums}.ab div{display:flex;justify-content:space-between;font-weight:600}.ab i{display:block;height:14px;background:#000;border-radius:0 4px 4px 0;margin-top:4px}
+.mkts h3{font:500 16px/1.3 Inter,Arial,sans-serif;letter-spacing:0;padding-top:12px;border-top:2px solid #000}
+.big{font:500 var(--t6)/1 Lora,Georgia,serif;letter-spacing:-.035em;margin:12px 0 8px;font-variant-numeric:tabular-nums lining-nums}.mkts .btn{margin-top:16px;padding-inline:20px}
+.ab{margin-top:12px;font-size:16px;font-variant-numeric:tabular-nums}.ab div{display:flex;justify-content:space-between;font-weight:500}.ab i{display:block;height:14px;background:#000;border-radius:0 4px 4px 0;margin-top:4px}
 /* biggest moves, a sideways row */
 .pulse{padding-bottom:0}
 .pulse>div:first-child{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 48px;align-items:end}
-.figs{display:flex;gap:clamp(24px,4vw,56px)}.figs b{display:block;font:600 clamp(38px,5vw,64px)/1 Lora,Georgia,serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums lining-nums}.figs span{font-size:14px;color:var(--grey);display:block;margin-top:8px}
-#movers{display:flex;gap:clamp(14px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*max(16px,calc((100vw - 1180px)/2),4vw));padding:36px max(16px,calc((100vw - 1180px)/2),4vw) clamp(56px,7vw,96px);scroll-padding-inline:max(16px,calc((100vw - 1180px)/2),4vw)}
+.figs{display:flex;gap:clamp(24px,4vw,56px)}.figs b{display:block;font:500 var(--t6)/1 Lora,Georgia,serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums lining-nums}.figs span{font-size:14px;color:var(--grey);display:block;margin-top:8px}
+#movers{display:flex;gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*max(16px,calc((100vw - 1180px)/2),4vw));padding:36px max(16px,calc((100vw - 1180px)/2),4vw) clamp(56px,7vw,96px);scroll-padding-inline:max(16px,calc((100vw - 1180px)/2),4vw)}
 #movers::-webkit-scrollbar{display:none}
 #movers li{flex:0 0 clamp(190px,21vw,250px);scroll-snap-align:start}#movers li>svg{width:100%;height:auto;display:block}
-#movers b{display:block;margin-top:16px;font:600 21px/1.2 Lora,Georgia,serif}#movers .val{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-weight:600;font-size:18px;font-variant-numeric:tabular-nums}
+#movers .small{display:block;margin-top:4px}#movers b{display:block;margin-top:16px;font:500 var(--t3)/1.2 Lora,Georgia,serif}#movers .val{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-weight:500;font-size:var(--t3);font-variant-numeric:tabular-nums}
 /* feed */
-.feedhead{padding-bottom:18px!important}
+.feedhead{padding-bottom:20px!important}
 .feedwrap{padding-top:0!important}
 #ftype{position:sticky;top:64px;z-index:3;background:#fff;padding-block:12px}
 .daygrp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:0 clamp(28px,5vw,80px);align-items:start}
-.day{position:sticky;top:150px;font:600 clamp(26px,3vw,38px)/1.1 Lora,Georgia,serif;letter-spacing:-.025em;padding:26px 0 10px}
-.it{border-top:1px solid var(--line);padding:30px 0 34px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px 28px}
+.day{position:sticky;top:150px;font:500 var(--t5)/1.1 Lora,Georgia,serif;letter-spacing:-.025em;padding:24px 0 12px}
+.it{border-top:1px solid var(--line);padding:32px 0 32px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px 28px}
 .daygrp .it:first-child{border-top:2px solid #000}
 .it>svg:first-child{width:120px;height:168px;display:block}.it .full{grid-column:1/3}
-.it h3{margin:10px 0 8px;font-size:clamp(25px,2.6vw,34px);line-height:1.08}.it .meta{font-size:14px;color:var(--grey);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
-.it .val{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:14px;font-weight:600;font-size:20px;font-variant-numeric:tabular-nums}
-.it .val.sale{display:block;font:600 clamp(40px,5vw,60px)/1 Lora,Georgia,serif;letter-spacing:-.035em}.it .val.sale .small{display:block;font:400 14px/1.5 Inter,Arial,sans-serif;letter-spacing:0;margin-top:8px}
+.it h3{margin:12px 0 8px;font-size:var(--t5);line-height:1.08}.it .meta .tag{color:#000}.it.blk .meta .tag{color:var(--gold)}.it .meta{font-size:14px;color:var(--grey);display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.it .val{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:16px;font-weight:500;font-size:var(--t3);font-variant-numeric:tabular-nums}
+.it .val.sale{display:block;font:500 var(--t6)/1 Lora,Georgia,serif;letter-spacing:-.035em}.it .val.sale .small{display:block;font:400 14px/1.5 Inter,Arial,sans-serif;letter-spacing:0;margin-top:8px}
 .ch svg{display:block;width:100%;height:clamp(120px,15vw,190px)}.ch .ar{fill:var(--gold)}.ch .ln{fill:none;stroke:#000;stroke-width:3;vector-effect:non-scaling-stroke}
 .ch div{display:flex;justify-content:space-between;font-size:14px;color:var(--grey);margin-top:8px;font-variant-numeric:tabular-nums}
-.it .bar{display:flex;align-items:center;gap:12px;margin-top:10px;font-variant-numeric:tabular-nums}.white .bar i{background:#000}.white .bar .p{background:var(--gold)}
-.aff{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:16px;font-weight:600;font-size:16px}.aff span span{margin-left:8px}
-.it.blk{background:#000;color:#fff;--grey:#c4c4c4;border:0!important;border-radius:28px;padding:clamp(24px,3.4vw,40px);margin:4px 0 30px;display:block}
+.it .bar{display:flex;align-items:center;gap:12px;margin-top:12px;font-variant-numeric:tabular-nums}.white .bar i{background:#000}.white .bar .p{background:var(--gold)}
+.aff{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:16px;font-weight:500;font-size:16px}.aff span span{margin-left:8px}
+.it.blk{background:#000;color:#fff;--grey:#c4c4c4;border:0!important;border-radius:16px;padding:clamp(24px,3.4vw,40px);margin:4px 0 32px;display:block}
 .it.blk+.it{border-top:0}
 .it.blk .two2{display:grid;grid-template-columns:repeat(2,minmax(0,170px));gap:20px;margin:20px 0 0}.it.blk .two2 svg{width:100%;height:auto;display:block}
 .white .it.blk .btn{background:var(--gold);border-color:var(--gold);color:#000}
 /* scroll scenes on the other pages: a tall section holds a pinned screen; .flat drops the pin when the content is taller than the screen */
 .scn{position:relative;height:260svh}.pinned{position:sticky;top:0;height:100svh;overflow:hidden}
 .scn.flat{height:auto!important}.flat .pinned{position:relative;height:auto;min-height:100svh}
-.in2{position:absolute;inset:65px 0 0;padding:clamp(18px,5svh,56px) max(16px,calc((100vw - 1180px)/2),4vw) 24px}
+.in2{position:absolute;inset:65px 0 0;padding:clamp(20px,5svh,56px) max(16px,calc((100vw - 1180px)/2),4vw) 24px}
 /* services: a hand of five cards */
 #hand{height:340svh;margin-top:-65px;background:#000}
-#hand h1{max-width:9em}#hand .row{margin-top:22px}
-#hname{opacity:0;pointer-events:none}#hname b{display:block;font:600 clamp(42px,7vw,96px)/1 Lora,Georgia,serif;letter-spacing:-.035em}#hname p{font-size:18px;color:var(--grey);margin-top:12px}
+#hand h1{max-width:9em}#hand .row{margin-top:24px}
+#hname{opacity:0;pointer-events:none}#hname b{display:block;font:500 var(--t7)/1 Lora,Georgia,serif;letter-spacing:-.035em}#hname p{font-size:var(--t3);color:var(--grey);margin-top:12px}
 #cards{position:absolute;left:50%;bottom:0;width:0;height:0}
-#cards a{position:absolute;bottom:0;transform-origin:50% 135%;border-radius:18px;padding:clamp(14px,1.6vw,24px);text-decoration:none;color:#000;display:flex;flex-direction:column;gap:12%;font:600 clamp(19px,2vw,29px)/1.1 Lora,Georgia,serif;letter-spacing:-.02em;box-shadow:0 0 0 2px #000;will-change:transform}
+#cards a{position:absolute;bottom:0;transform-origin:50% 135%;border-radius:16px;padding:clamp(16px,1.6vw,24px);text-decoration:none;color:#000;display:flex;flex-direction:column;gap:12%;font:500 var(--t3)/1.1 Lora,Georgia,serif;letter-spacing:-.02em;box-shadow:0 0 0 2px #000;will-change:transform}
 #cards svg{width:52%;display:block}#cards path{fill:none;stroke:currentColor;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round}
 /* market: a card is sealed in a slab */
 #slab{background:#000;height:270svh}
 #slabbox{position:absolute;left:50%;top:0;will-change:transform}
 #slabbox>*{position:absolute}#slabbox .cd svg{width:100%;height:auto;display:block}#slabbox .cd{border-radius:6.5% / 4.6%;box-shadow:0 0 0 2px #fff}
-.half{z-index:1;border:3px solid #fff;background:#ffffff1c;inset:-23% -9% -7%}.half.l{clip-path:inset(0 50% 0 0);border-radius:18px}.half.r{clip-path:inset(0 0 0 50%);border-radius:18px}
-.lbl{z-index:2;left:-4%;right:-4%;top:-19%;height:15%;background:var(--gold);color:#000;border-radius:5px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;font:600 clamp(12px,1.3vw,16px)/1.2 Inter,Arial,sans-serif}.lbl b{font:600 clamp(28px,3.4vw,44px)/1 Lora,Georgia,serif}
-#sp b{display:block;font:600 clamp(60px,9.6vw,140px)/.95 Lora,Georgia,serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums lining-nums;margin:10px 0 8px -.03em}#sp p{font-size:18px;font-weight:600}
+.half{z-index:1;border:3px solid #fff;background:#ffffff1c;inset:-23% -9% -7%}.half.l{clip-path:inset(0 50% 0 0);border-radius:16px}.half.r{clip-path:inset(0 0 0 50%);border-radius:16px}
+.lbl{z-index:2;left:-4%;right:-4%;top:-19%;height:15%;background:var(--gold);color:#000;border-radius:5px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;font:500 12px/1.2 Inter,Arial,sans-serif}.lbl b{font:500 var(--t5)/1 Lora,Georgia,serif}
+#sp b{display:block;font:500 var(--t8)/.95 Lora,Georgia,serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums lining-nums;margin:12px 0 8px -.03em}#sp p{font-size:var(--t3);font-weight:500}
 /* newsletter: the issue unfolds */
 .issue{background:none;padding:0;display:block;perspective:1500px;color:#000}
 .fold{background:#fff;padding:clamp(24px,4vw,52px);transform-origin:50% 0;position:relative;display:grid;gap:16px;border-top:1px dashed #b5b5b5}
-.fold:first-child{border:0;border-radius:28px 28px 0 0}.fold:last-child{border-radius:0 0 28px 28px}.fold h3{margin:0}
+.fold:first-child{border:0;border-radius:16px 16px 0 0}.fold:last-child{border-radius:0 0 16px 16px}.fold h3{margin:0}
 .fold::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--sh,0);pointer-events:none;border-radius:inherit}
 /* community: one question gets its answers */
 #talk{background:var(--gold);color:#000;height:250svh}
 #talk .in2{display:flex;flex-direction:column;justify-content:center;gap:16px;max-width:1180px;margin:auto;padding-inline:max(16px,4vw)}
-#talk p{border-radius:28px;padding:clamp(18px,2.4vw,34px) clamp(20px,2.8vw,40px);max-width:min(88%,760px);will-change:transform}
-#talk .qq{background:#000;color:#fff;font:600 clamp(30px,5vw,64px)/1.05 Lora,Georgia,serif;letter-spacing:-.03em;border-bottom-left-radius:6px;max-width:min(94%,900px)}
-#talk .aa{background:#fff;font-size:clamp(17px,1.7vw,22px);line-height:1.4;align-self:flex-end;border-bottom-right-radius:6px}
-#talk small{font:600 15px Inter,Arial,sans-serif}
+#talk p{border-radius:16px;padding:clamp(20px,2.4vw,32px) clamp(20px,2.8vw,40px);max-width:min(88%,760px);will-change:transform}
+#talk .qq{background:#000;color:#fff;font:500 var(--t6)/1.05 Lora,Georgia,serif;letter-spacing:-.03em;border-bottom-left-radius:4px;max-width:min(94%,900px)}
+#talk .aa{background:#fff;font-size:var(--t3);line-height:1.4;align-self:flex-end;border-bottom-right-radius:4px}
+#talk small{font:500 16px Inter,Arial,sans-serif}
 /* sources: a gold line runs through the list */
 .route{position:relative;padding-left:clamp(52px,7vw,104px)}#rt{position:absolute;left:0;top:0;width:clamp(36px,5vw,72px);height:100%;overflow:visible}
 #rt path{fill:none;stroke-linejoin:round;stroke-linecap:round}#rt .g0{stroke:#d9d9d9;stroke-width:2}#rt .g1{stroke:var(--gold);stroke-width:8}
-.src{display:grid;gap:clamp(56px,8vw,104px);margin-bottom:56px}.src>div{margin:0}.src h3{font-size:clamp(32px,4.6vw,56px);line-height:1.02;letter-spacing:-.03em;margin-bottom:22px}
-.src .ls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0 32px}.src a{border-top:2px solid #000;padding:14px 0 18px}
+.src{display:grid;gap:clamp(56px,8vw,104px);margin-bottom:56px}.src>div{margin:0}.src h3{font-size:var(--t6);line-height:1.02;letter-spacing:-.03em;margin-bottom:24px}
+.src .ls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0 32px}.src a{border-top:2px solid #000;padding:16px 0 20px}
 /* chatbot: an answer read word by word */
-#words{padding-top:0}#words p{max-width:none}#words .wq{font-weight:600;color:var(--gold);font-size:18px;margin-bottom:18px}
-#wa{font:600 clamp(30px,5vw,64px)/1.14 Lora,Georgia,serif;letter-spacing:-.025em}#wa span{color:#707070}#wa span.on{color:#fff}
+#words{padding-top:0}#words p{max-width:none}#words .wq{font-weight:500;color:var(--gold);font-size:var(--t3);margin-bottom:20px}
+#wa{font:500 var(--t6)/1.14 Lora,Georgia,serif;letter-spacing:-.025em}#wa span{color:#707070}#wa span.on{color:#fff}
 /* pricing: gold wipes the free plan into premium */
-#wipe{height:260svh;background:#000}.ly{position:absolute;inset:0;padding:calc(65px + clamp(14px,3svh,40px)) max(16px,calc((100vw - 1180px)/2),4vw) 20px;display:flex;flex-direction:column}
+#wipe{height:260svh;background:#000}.ly{position:absolute;inset:0;padding:calc(65px + clamp(16px,3svh,40px)) max(16px,calc((100vw - 1180px)/2),4vw) 20px;display:flex;flex-direction:column}
 .ly h2{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:16px}.ly h2 span{font-size:.62em}
-.ly ul{flex:1;display:grid;grid-template-rows:repeat(6,minmax(min-content,1fr));max-height:640px}.ly li{border-top:1.5px solid currentColor;display:flex;align-items:center;gap:14px;font:600 clamp(19px,2.6vw,33px)/1.15 Lora,Georgia,serif;letter-spacing:-.02em;padding:6px 0}
+.ly ul{flex:1;display:grid;grid-template-rows:repeat(6,minmax(min-content,1fr));max-height:640px}.ly li{border-top:1.5px solid currentColor;display:flex;align-items:center;gap:16px;font:500 clamp(18px,2.4vw,24px)/1.15 Lora,Georgia,serif;letter-spacing:-.02em;padding:8px 0}
 .ly li svg{display:none}.ly.pg li svg{display:block;width:22px;height:22px;flex:none}.ly li path{fill:none;stroke:currentColor;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
 .ly.fr{color:#d6d6d6}.ly.fr ul,.ly.fr li{border-color:#4a4a4a}.ly.pg{background:var(--gold);color:#000;clip-path:inset(0 0 100% 0)}
 .flat .ly{position:relative;padding-top:48px;padding-bottom:48px}.flat .ly.pg{clip-path:none!important}
 .plan p.lead{margin:0}
 /* entrances: hidden only when script runs, shown once */
-.js [data-r]{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.js [data-r]{opacity:0;transform:translateY(12px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
 .js [data-r].in{opacity:1;transform:none}
 /* services */
-.deck{padding:0 max(12px,calc((100vw - 1240px)/2),2.5vw) clamp(56px,8vw,110px)}
-.pan{position:sticky;top:calc(76px + var(--i)*10px);min-height:min(560px,76svh);border-radius:28px;margin-bottom:20px;padding:clamp(26px,5vw,68px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,6vw,88px);align-items:center;box-shadow:0 0 0 1px #0002}
-.pan.ink{background:#171717}.pan .lead{max-width:30em}.pan .btn{margin-top:26px}
-.pan .show{font:600 clamp(23px,2.8vw,36px)/1.18 Lora,Georgia,serif;letter-spacing:-.02em}
-.show li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0;border-top:1.5px solid currentColor}
-.show .chg{font:600 15px Inter,Arial,sans-serif;letter-spacing:0}
+.deck{padding:0 max(12px,calc((100vw - 1240px)/2),2.5vw) clamp(56px,8vw,112px)}
+.pan{position:sticky;top:calc(76px + var(--i)*10px);min-height:min(560px,76svh);border-radius:16px;margin-bottom:20px;padding:clamp(24px,5vw,68px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,6vw,88px);align-items:center;box-shadow:0 0 0 1px #0002}
+.pan.ink{background:#171717}.pan .lead{max-width:30em}.pan .btn{margin-top:24px}
+.pan .show{font:500 var(--t4)/1.18 Lora,Georgia,serif;letter-spacing:-.02em}
+.show li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-top:1.5px solid currentColor}
+.show .chg{font:500 16px Inter,Arial,sans-serif;letter-spacing:0}
 .show .ch div{font:500 14px Inter,Arial,sans-serif;letter-spacing:0}.show .ch svg{height:clamp(130px,20vw,250px)}
-.show .q{display:block;border:0;padding:0}.show .q+.q{margin-top:14px}.show .q span{display:inline-block;padding:14px 20px;border-radius:24px 24px 24px 5px;background:#fff;color:#000;font:500 17px/1.4 Inter,Arial,sans-serif;letter-spacing:0}.show .q:first-child{text-align:right}.show .q:first-child span{background:#000;color:#fff;border-radius:24px 24px 5px 24px;text-align:left}
-.ico{width:60px;height:60px;border-radius:13px;background:var(--gold);display:grid;place-items:center;flex:none}
-.ico svg{width:32px;height:32px}
-.ico path,.arr path{fill:none;stroke:#000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.show .q{display:block;border:0;padding:0}.show .q+.q{margin-top:16px}.show .q span{display:inline-block;padding:16px 20px;border-radius:16px 16px 16px 4px;background:#fff;color:#000;font:500 16px/1.4 Inter,Arial,sans-serif;letter-spacing:0}.show .q:first-child{text-align:right}.show .q:first-child span{background:#000;color:#fff;border-radius:16px 16px 4px 16px;text-align:left}
 .arr{width:24px;height:24px}.arr path{stroke:currentColor}
 /* market */
-.mk{display:grid;grid-template-columns:64px minmax(0,1.5fr) minmax(80px,1fr) 92px 92px;gap:20px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
-.mk>svg:first-child{width:64px;height:90px;display:block}
-.mk b{font:600 21px/1.2 Lora,Georgia,serif;display:block}
+.mk{display:grid;grid-template-columns:64px minmax(0,1.5fr) minmax(80px,1fr) 92px 92px;gap:20px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.mk>svg:first-child{width:64px;height:90px;display:block}.ten .chg{display:block;margin-top:4px;text-align:left}.gold .chg{--upc:#064D25;--dn:#8A0B12}
+.mk b{font:500 var(--t3)/1.2 Lora,Georgia,serif;display:block}
 .mk .sp{width:100%;height:44px}.sp path{fill:none;stroke:currentColor;stroke-width:2;vector-effect:non-scaling-stroke}
-.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;font-size:18px}
-.chg{justify-self:end;padding:5px 9px;border-radius:7px;background:#D4141E;color:#fff;font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.chg.up{background:#0A7A3A}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:500;font-size:var(--t3)}
+.chg{--dn:#C4121B;--upc:#0A7A3A;justify-self:end;color:var(--dn);font-weight:500;font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chg.up{color:var(--upc)}#movers .chg{--dn:#FF7A80;--upc:#4CC38A}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{min-height:44px;padding:0 17px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:inherit;font:600 14px Inter,Arial,sans-serif;cursor:pointer}
+.chips button{min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:inherit;font:500 14px Inter,Arial,sans-serif;cursor:pointer}
 .chips button:hover{border-color:currentColor}
 .chips button[aria-pressed=true]{background:#000;color:#fff;border-color:#000}
 .head{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;margin-bottom:28px}
-.grade{display:grid;gap:22px}.grade .bar{display:flex;align-items:center;gap:12px;margin-top:6px;font-variant-numeric:tabular-nums}
-.bar span:first-child{width:52px;font-size:14px;flex:none}.bar i{display:block;height:24px;border-radius:0 5px 5px 0;background:#fff;min-width:3px}.bar .p{background:var(--gold)}
-.track{flex:1;display:flex;align-items:center;gap:10px}.track b{font-weight:600;flex:none}
-.ten{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px 18px}
-.ten svg{width:100%;height:auto;display:block}.ten .n{font:600 clamp(44px,5vw,64px)/.9 Lora,Georgia,serif;margin-bottom:8px}
-.ten b{display:block;font-weight:600;margin-top:10px;line-height:1.3}
-.lock{aspect-ratio:5/7;border-radius:7% / 5%;background:#000;color:#fff;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;padding:10px;text-decoration:none;font-weight:600;font-size:15px}
+.grade{display:grid;gap:24px}.grade .bar{display:flex;align-items:center;gap:12px;margin-top:8px;font-variant-numeric:tabular-nums}
+.bar span:first-child{width:60px;font-size:14px;flex:none}.bar i{display:block;height:24px;border-radius:0 4px 4px 0;background:#fff;min-width:3px}.bar .p{background:var(--gold)}
+.track{flex:1;display:flex;align-items:center;gap:12px}.track b{font-weight:500;flex:none}
+.ten{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px 20px}
+.ten svg{width:100%;height:auto;display:block}.ten .n{font:500 var(--t6)/.9 Lora,Georgia,serif;margin-bottom:8px}
+.ten b{display:block;font-weight:500;margin-top:12px;line-height:1.3}
+.lock{aspect-ratio:5/7;border-radius:7% / 5%;background:#000;color:#fff;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center;padding:12px;text-decoration:none;font-weight:500;font-size:16px}
 .lock svg{width:36px;height:36px}.lock path{fill:none;stroke:var(--gold);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 /* letter */
-.issue{background:#fff;color:#000;--grey:#4d4d4d;--line:#d4d4d4;border-radius:28px;padding:clamp(24px,4vw,52px);display:grid;gap:16px}
-.issue h3{margin-top:12px}.issue li{padding:9px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px}
-.gate{background:#000;color:#fff;border-radius:16px;padding:22px;display:grid;gap:12px;justify-items:start}
-form.mail{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-input{min-height:50px;padding:10px 20px;border-radius:999px;border:1.5px solid #777;background:#fff;color:#000;font:16px Inter,Arial,sans-serif}
+.issue{background:#fff;color:#000;--grey:#4d4d4d;--line:#d4d4d4;border-radius:16px;padding:clamp(24px,4vw,52px);display:grid;gap:16px}
+.issue h3{margin-top:12px}.issue li{padding:8px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.gate{background:#000;color:#fff;border-radius:16px;padding:24px;display:grid;gap:12px;justify-items:start}
+form.mail{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+input{min-height:50px;padding:12px 20px;border-radius:10px;border:1.5px solid #777;background:#fff;color:#000;font:16px Inter,Arial,sans-serif}
 input::placeholder{color:#666}
 .mail input{flex:1 1 220px}
 /* community */
 .thr{border-top:1px solid var(--line)}
-.thr summary{padding:18px 0;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;list-style:none}
-.thr summary::-webkit-details-marker{display:none}.thr summary b{font:600 clamp(21px,2.4vw,28px)/1.2 Lora,Georgia,serif;letter-spacing:-.015em}
+.thr summary{padding:20px 0;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;list-style:none}
+.thr summary::-webkit-details-marker{display:none}.thr summary b{font:500 var(--t4)/1.2 Lora,Georgia,serif;letter-spacing:-.015em}
 .thr summary:hover b{text-decoration:underline}
-.thr>div{padding:0 0 22px;display:grid;gap:14px}.thr .rep{padding:14px 16px;background:var(--panel);border-radius:10px}
-.tag{font-size:13px;font-weight:600;background:var(--gold);color:#000;border-radius:6px;padding:3px 9px;align-self:start;white-space:nowrap}
-.tag.pr{background:#000;color:#fff}
+.thr>div{padding:0 0 24px;display:grid;gap:16px}.thr .rep{padding:16px 16px;background:var(--panel);border-radius:10px}
+.tag{font-size:14px;font-weight:500;color:inherit;white-space:nowrap}
+
 /* sources */
-.src a{display:block;padding:12px 0;border-top:1px solid var(--line);text-decoration:none}.src a b{font-weight:600;font-size:19px;text-decoration:underline;text-underline-offset:3px}.src a span{display:block}
+.src a{display:block;padding:12px 0;border-top:1px solid var(--line);text-decoration:none}.src a b{font-weight:500;font-size:var(--t3);text-decoration:underline;text-underline-offset:3px}.src a span{display:block}
 /* chat */
-.chat{background:#fff;color:#000;border-radius:28px;display:flex;flex-direction:column;height:min(600px,78vh);overflow:hidden;color-scheme:light}
-.chat .bar1{background:var(--gold);padding:14px 18px;font-weight:600;display:flex;gap:10px;align-items:center;justify-content:space-between}
-.chat button.clr{border:0;background:none;color:#000;font:600 14px Inter,Arial,sans-serif;text-decoration:underline;min-height:44px;padding:0 6px;cursor:pointer}
-.log{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
-.log p{padding:12px 17px;border-radius:20px;background:#efefef;max-width:86%;white-space:pre-wrap;overflow-wrap:anywhere;align-self:flex-start}
+.chat{background:#fff;color:#000;border-radius:16px;display:flex;flex-direction:column;height:min(600px,78vh);overflow:hidden;color-scheme:light}
+.chat .bar1{background:var(--gold);padding:16px 20px;font-weight:500;display:flex;gap:12px;align-items:center;justify-content:space-between}
+.chat button.clr{border:0;background:none;color:#000;font:500 14px Inter,Arial,sans-serif;text-decoration:underline;min-height:44px;padding:0 8px;cursor:pointer}
+.log{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:12px}
+.log p{padding:12px 16px;border-radius:16px;background:#efefef;max-width:86%;white-space:pre-wrap;overflow-wrap:anywhere;align-self:flex-start}
 .log p.me{background:#000;color:#fff;align-self:flex-end}
 .ask{display:flex;gap:8px;padding:12px;border-top:1px solid #d4d4d4}.ask input{flex:1}.ask .btn{background:#000;border-color:#000;color:#fff}
 .ask .btn:disabled{opacity:.5}
-.sug{display:grid;gap:10px;margin-top:26px}
-.sug button{text-align:left;min-height:48px;padding:14px 20px;border-radius:24px;border:1.5px solid #666;background:none;color:#fff;font:500 16px/1.35 Inter,Arial,sans-serif;cursor:pointer}.sug button:hover{border-color:var(--gold)}
+.sug{display:grid;gap:12px;margin-top:24px}
+.sug button{text-align:left;min-height:48px;padding:16px 20px;border-radius:16px;border:1.5px solid #666;background:none;color:#fff;font:500 16px/1.35 Inter,Arial,sans-serif;cursor:pointer}.sug button:hover{border-color:var(--gold)}
 /* pricing */
 .plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px;margin-top:32px}
-.plan{border-radius:28px;padding:clamp(22px,3vw,36px);border:1.5px solid #666;display:flex;flex-direction:column;gap:18px}
+.plan{border-radius:16px;padding:clamp(24px,3vw,36px);border:1.5px solid #666;display:flex;flex-direction:column;gap:20px}
 .plan.g{background:var(--gold);color:#000;border-color:var(--gold);--grey:#2b2100}
-.plan .price{font:600 clamp(60px,8vw,104px)/.95 Lora,Georgia,serif;letter-spacing:-.045em}.plan .price small{font:500 16px Inter,Arial,sans-serif;letter-spacing:0}
-.plan li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;padding:6px 0}.plan li svg{width:20px;height:20px;margin-top:3px}
+.plan .price{font:500 var(--t7)/.95 Lora,Georgia,serif;letter-spacing:-.045em}.plan .price small{font:500 16px Inter,Arial,sans-serif;letter-spacing:0}
+.plan li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;padding:8px 0}.plan li svg{width:20px;height:20px;margin-top:4px}
 .plan li path{fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
 .plan .btn{margin-top:auto}.plan.g .btn{background:#000;border-color:#000;color:#fff}
 .dark .seg{border-color:#fff}.dark .seg button[aria-pressed=true]{background:#fff;color:#000}
-.faq details{border-top:1px solid var(--line);padding:4px 0}.faq summary{cursor:pointer;font-weight:600;font-size:18px;padding:14px 0}.faq details p{padding-bottom:18px;color:var(--grey)}
+.faq details{border-top:1px solid var(--line);padding:4px 0}.faq summary{cursor:pointer;font-weight:500;font-size:var(--t3);padding:16px 0}.faq details p{padding-bottom:20px;color:var(--grey)}
 footer{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:32px;padding-block:clamp(48px,6vw,80px) 28px!important}
-footer ul a{display:inline-block;padding:9px 0;text-decoration:none}footer ul a:hover{color:var(--gold)}
-.wm{padding:0 max(16px,4vw) 40px;overflow:hidden}#wm{display:inline-block;white-space:nowrap;font:600 12vw/1.15 Lora,Georgia,serif;letter-spacing:-.045em}#wm i{font-style:normal;color:var(--gold)}
-#fab{position:fixed;right:16px;bottom:16px;z-index:6;width:60px;height:60px;border-radius:50%;background:var(--gold);display:grid;place-items:center;border:2px solid #000}
+footer ul a{display:inline-block;padding:8px 0;text-decoration:none}footer ul a:hover{color:var(--gold)}
+.wm{padding:0 max(16px,4vw) 40px;overflow:hidden}#wm{display:inline-block;white-space:nowrap;font:500 12vw/1.15 Lora,Georgia,serif;letter-spacing:-.045em}#wm i{font-style:normal;color:var(--gold)}
+#fab{position:fixed;right:16px;bottom:16px;z-index:6;width:60px;height:60px;border-radius:16px;background:var(--gold);display:grid;place-items:center;border:2px solid #000}
 #fab svg{width:32px;height:32px}#fab path{fill:none;stroke:#000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
-dialog{border:0;border-radius:28px;padding:28px;width:min(440px,calc(100vw - 32px));background:#fff;color:#000;color-scheme:light}
-dialog::backdrop{background:#000b}dialog form{display:grid;gap:14px}dialog .btn{background:#000;color:#fff;border-color:#000}dialog .btn.line{background:none;color:#000}dialog label{font-weight:600;display:grid;gap:6px}
+dialog{border:0;border-radius:16px;padding:28px;width:min(440px,calc(100vw - 32px));background:#fff;color:#000;color-scheme:light}
+dialog::backdrop{background:#000b}dialog form{display:grid;gap:16px}dialog .btn{background:#000;color:#fff;border-color:#000}dialog .btn.line{background:none;color:#000}dialog label{font-weight:500;display:grid;gap:8px}
 @media(max-width:960px){
 #burger{display:inline-flex;min-height:44px;padding:8px 16px}
-nav{display:none;position:absolute;top:100%;left:0;right:0;height:calc(100svh - 64px);overflow-y:auto;background:#000;flex-direction:column;align-items:stretch;padding:10px 16px 28px}
-nav.open{display:flex}nav a:not(.btn){font:600 30px/1.1 Lora,Georgia,serif;letter-spacing:-.02em;padding:12px 0;border-radius:0}nav .btn{margin:18px 0 0;min-height:52px;flex:none}}
+nav{display:none;position:absolute;top:100%;left:0;right:0;height:calc(100svh - 64px);overflow-y:auto;background:#000;flex-direction:column;align-items:stretch;padding:12px 16px 28px}
+nav.open{display:flex}nav a:not(.btn){font:500 var(--t5)/1.1 Lora,Georgia,serif;letter-spacing:-.02em;padding:12px 0;border-radius:0}nav .btn{margin:20px 0 0;min-height:52px;flex:none}}
 @media(max-width:760px){
 .it{grid-template-columns:84px minmax(0,1fr);gap:16px}.it>svg:first-child{width:84px;height:118px}
 .daygrp{grid-template-columns:minmax(0,1fr)}.day{position:static;padding-bottom:16px}
@@ -235,28 +230,27 @@ nav.open{display:flex}nav a:not(.btn){font:600 30px/1.1 Lora,Georgia,serif;lette
 .mkts{grid-template-columns:minmax(0,1fr)}.mkts .btn{width:100%}
 #ftype{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}#ftype button{flex:none}
 .pan{grid-template-columns:minmax(0,1fr);align-content:space-between;min-height:min(500px,74svh)}.pan .btn{margin-top:20px}
-.two,.hero,.plans{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:400px;margin:auto}
-.plan.g{order:-1}
-.mk{grid-template-columns:58px minmax(0,1fr) auto;gap:4px 14px}.mk>svg:first-child{width:58px;height:81px;grid-row:1/3}.mk .sp{display:none}.mk>div:nth-child(2){grid-row:1/3}.mk .num{grid-column:3}.mk .chg{grid-column:3}
+.two,.hero,.plans{grid-template-columns:minmax(0,1fr)}.plan.g{order:-1}
+.mk{grid-template-columns:58px minmax(0,1fr) auto;gap:4px 16px}.mk>svg:first-child{width:58px;height:81px;grid-row:1/3}.mk .sp{display:none}.mk>div:nth-child(2){grid-row:1/3}.mk .num{grid-column:3}.mk .chg{grid-column:3}
 .ten{grid-template-columns:repeat(2,minmax(0,1fr))}
 footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{padding-bottom:100px}}
 .deck.flat .pan{position:static}
 @media(prefers-reduced-motion:reduce){.js [data-r]{opacity:1;transform:none;transition:none}}
-@media(prefers-reduced-motion:no-preference){.hero .fan{transition:transform .5s}.hero svg:hover .f1{transform:rotate(-5deg)}.hero svg:hover .f3{transform:rotate(4deg)}.fan{transform-origin:310px 620px}}
-</style></head><body>
-<div class="strip"><span><b>Preview</b>, one real price</span>
+</style>
+<link rel="stylesheet" href="sealed/sealed.css"></head><body>
+<div class="strip"><span><b>Website preview</b></span>
 <div class="row"><div class="seg" id="tier"><button type="button" data-p="0" aria-pressed="true">Free</button><button type="button" data-p="1" aria-pressed="false">Premium</button></div></div></div>
 <header>
 <a class="logo" href="#home" aria-label="tcginvest.ai home"><svg viewBox="0 0 940 900" aria-hidden="true"><path fill="#C98A00" d="M166 197L256 760Q270 828 335 823L440 809L325 862Q286 874 266 828L33 300Q17 262 58 244Z"/><path fill="#FFF" d="M389 101L330 680Q326 745 392 754L480 767L330 792Q292 797 285 750L195 180Q189 132 238 124Z"/><path fill="#FFC021" fill-rule="evenodd" d="M471 53L865 95Q910 101 905 145L846 725Q840 773 795 770L400 725Q354 719 360 673L421 93Q426 49 471 53ZM436 547L492 595L576 493L655 585L752 408L815 438L803 233L627 337L683 370L644 445L576 372Z"/></svg><span>tcginvest<i>.</i>ai</span></a>
 <button type="button" class="btn line" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav"><a href="#home">Feed</a><a href="#services">Services</a><a href="#market">Market</a><a href="#newsletter">Newsletter</a><a href="#community">Community</a><a href="#sources">Sources</a><a href="#assistant">Chatbot</a><a class="btn" href="#pricing">Pricing</a></nav>
+<nav id="nav"><a href="#home">Feed</a><a href="#services">Services</a><a href="#market">Market</a><a href="#sealed">Sealed</a><a href="#newsletter">Newsletter</a><a href="#community">Community</a><a href="#sources">Sources</a><a href="#assistant">Chatbot</a><a class="btn" href="#pricing">Pricing</a></nav>
 </header>
 <main>
 
 <section id="v-home">
 <div id="stage"><div id="pin"><canvas id="line" aria-hidden="true"></canvas>
 <div id="rider"><i class="bd"></i><i class="bw"></i><img src="luffy-op05-119-manga.jpg" width="600" height="838" alt="One Piece card OP05-119, Monkey.D.Luffy in Gear 5 over manga panels, marked Sample"></div>
-<div class="say" id="intro"><h1>Follow the price of a card</h1><p class="lead">Market data, news and a weekly newsletter for TCG investors.</p></div>
+<div class="say" id="intro"><h1>Follow the price of a card</h1><p class="lead">Pokémon, One Piece, Riftbound and Magic prices, with a weekly newsletter</p></div>
 <div class="say" id="read" aria-hidden="true"><p id="rd-l"></p><b id="rd-v"></b><p class="small" id="rd-s"></p></div>
 <button type="button" class="btn" id="skip">Skip to the feed</button></div></div>
 <div class="band gold real" id="real"><p class="meta2"><span class="tag pr" id="rtag">Real price</span><span id="rwhen"></span></p><h2>Monkey.D.Luffy, Gear 5 manga rare</h2><p class="soft" style="margin-top:12px">One Piece, OP05 Awakening of the New Era, English, ungraded</p>
@@ -264,70 +258,71 @@ footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{
 <div><h3>Cardmarket</h3><p class="big" id="r-cm"></p><p class="small">Price trend. Lowest listing <span id="r-cml"></span></p><a class="btn" target="_blank" rel="noopener" href="https://www.cardmarket.com/en/OnePiece/Products/Singles/Awakening-of-the-New-Era/MonkeyDLuffy-OP05-119-V3?language=1">View on Cardmarket</a></div>
 <div><h3>Cardmarket averages</h3><div id="r-avg"></div></div></div>
 <p class="small" id="r-note" style="margin-top:28px">Updated once a day, read through <a href="https://tcggraph.com/cards/op_op05_119_p2" target="_blank" rel="noopener">TCGGraph</a>. Few copies sell, so these prices can jump. The live listing may differ. Card image from TCGplayer, artwork © Eiichiro Oda/Shueisha, Toei Animation, Bandai.</p></div>
-<div class="band pulse" id="today"><div><div><h2>Today in the card market</h2><p class="small" style="margin-top:14px">Biggest moves over 7 days. Sample data for ten made-up cards.</p></div><div class="figs" id="figs"></div></div><ul id="movers" tabindex="0" aria-label="Biggest moves, scrolls sideways"></ul></div>
-<div class="band white feedhead" id="feedtop"><h2>The feed</h2></div>
-<div class="band white feedwrap"><div class="chips" id="ftype" aria-label="Show"></div><div id="feed"></div></div>
-<div class="band gold two"><div data-r><h2>The market in your inbox, once a week</h2><p class="lead">What moved, what is coming out and what it could mean for the cards you hold.</p></div><div><form class="mail" id="f-home"><input id="mail-home" type="email" required autocomplete="email" aria-label="Email address" placeholder="Your email address"><button class="btn">Get the newsletter</button></form><p class="small" style="margin-top:14px"><a href="#newsletter">Read a sample issue first</a></p></div></div>
+<div class="band pulse" id="today"><div><div><h2>Which cards moved this week</h2><p class="small" style="margin-top:16px">The two biggest moves in each game, price now against the 7-day average</p></div><div class="figs" id="figs"></div></div><ul id="movers" tabindex="0" aria-label="Biggest moves, scrolls sideways"></ul></div>
+<div class="band white feedhead" id="feedtop"><h2>Price moves by game</h2></div>
+<div class="band white feedwrap"><div class="chips" id="ftype" aria-label="Show"></div><div id="feed"></div><p class="small pn" style="margin-top:20px"></p></div>
+<div class="band gold two"><div data-r><h2>Card prices and news in one weekly email</h2><p class="lead">What moved, what is coming out and what it could mean for the cards you hold</p></div><div><form class="mail" id="f-home"><input id="mail-home" type="email" required autocomplete="email" aria-label="Email address" placeholder="Email address"><button class="btn">Get the newsletter</button></form><p class="small" style="margin-top:16px"><a href="#newsletter">Read a sample issue first</a></p></div></div>
 </section>
 
 <section id="v-services">
-<div class="scn" id="hand"><div class="pinned"><div class="in2" id="hi"><h1>Weekly research for trading card investors</h1><p class="lead">The newsletter, the data, the community and a chatbot, in one subscription.</p><div class="row"><button type="button" class="btn" data-join="free">Join free</button><a class="btn line" href="#pricing">See premium</a></div></div><div class="in2" id="hname" aria-hidden="true"><b></b><p></p></div><div id="cards"></div></div></div>
+<div class="scn" id="hand"><div class="pinned"><div class="in2" id="hi"><h1>Weekly research for trading card investors</h1><p class="lead">The newsletter, the data, the community and a chatbot, in one subscription</p><div class="row"><button type="button" class="btn" data-join="free">Join free</button><a class="btn line" href="#pricing">See premium</a></div></div><div class="in2" id="hname" aria-hidden="true"><b></b><p></p></div><div id="cards"></div></div></div>
 <div id="servlong" class="deck"></div>
 </section>
 
 <section id="v-market">
-<div class="band white"><div class="head"><div><h1>Card market</h1><p class="lead">Price moves by card, filtered to what you want to spend.</p></div><div class="seg" id="range"><button type="button" data-r="7">7 days</button><button type="button" data-r="30">30 days</button><button type="button" data-r="90">90 days</button></div></div>
-<div class="chips" id="budget" style="margin-bottom:22px" aria-label="Budget"></div><div id="table"></div><p class="small" style="margin-top:16px">Sample cards and prices, in pounds. The live site will name its price source and date here.</p></div>
-<div class="scn" id="slab"><div class="pinned"><div class="in2" id="sp"><h2>Raw or PSA 10?</h2><div aria-hidden="true"><b></b><p></p></div></div><div id="slabbox" aria-hidden="true"><div class="half l"></div><div class="cd" style="inset:0"></div><div class="half r"></div><div class="lbl"><span>Ridge Sentinel<br>High Pass 102</span><b>10</b></div></div></div></div>
-<div class="band two top"><div><h3 style="font-size:clamp(28px,3.4vw,44px)">What the grade is worth</h3><p class="lead">The same card, ungraded and in a top grade. A big gap can make grading worth the fee, if the card is good enough to earn the 10.</p><p class="small" style="margin-top:14px">Sample prices. Bars are to scale within each card.</p></div><div class="grade" id="grade"></div></div>
-<div class="band gold"><div class="head"><div><h2>Top 10 cards to watch</h2><p class="lead" id="tentext"></p></div></div><div class="ten" id="ten"></div></div>
+<div class="band white"><div class="head"><div><h1>Card market</h1><p class="lead">Sixteen big cards from Pokémon, One Piece, Riftbound and Magic, with the price now against its recent average</p></div><div class="seg" id="range"><button type="button" data-r="7">7-day average</button><button type="button" data-r="30">30-day average</button></div></div>
+<div class="chips" id="mgame" style="margin-bottom:12px" aria-label="Card game"></div><div class="chips" id="budget" style="margin-bottom:24px" aria-label="Budget"></div><div id="table"></div><p class="small pn" style="margin-top:20px"></p></div>
+<div class="scn" id="slab"><div class="pinned"><div class="in2" id="sp"><h2>Raw or PSA 10?</h2><div aria-hidden="true"><b></b><p></p></div></div><div id="slabbox" aria-hidden="true"><div class="half l"></div><div class="cd" style="inset:0"></div><div class="half r"></div><div class="lbl"><span>Monkey.D.Luffy<br>OP05-119</span><b>10</b></div></div></div></div>
+<div class="band two top"><div><h3 style="font-size:var(--t5)">What the grade is worth</h3><p class="lead">The same card, ungraded and in a top grade. A big gap can make grading worth the fee, if the card is good enough to earn the 10.</p><p class="small" style="margin-top:16px">In US dollars, from the TCGGraph graded index on 22 December 2026. Few graded copies sell, so treat these as a guide.</p></div><div class="grade" id="grade"></div></div>
+<div class="band gold"><div class="head"><div><h2>Top 10 rises, 30 days</h2><p class="lead" id="tentext"></p></div></div><div class="ten" id="ten"></div></div>
 </section>
 
+<section id="v-sealed"><div id="hub"></div></section>
+
 <section id="v-newsletter">
-<div class="band two top"><div><h1>The weekly newsletter</h1><p class="lead">One email a week with the price moves, the news behind them and the releases ahead.</p><form class="mail" id="f-news"><input id="mail-news" type="email" required autocomplete="email" aria-label="Email address" placeholder="Your email address"><button class="btn">Get the newsletter</button></form><p class="small" style="margin-top:16px">Free members get the short edition. Premium members get the full issue.</p></div>
-<article class="issue" id="issue"><div class="fold"><p class="small">Sample issue</p><h2 style="font-size:32px">Older cards led a quiet week</h2><p>Prices rose for most of the ten cards we follow in this sample. The strongest moves were in low-supply cards, while two recent releases slipped.</p></div><div class="fold"><h3>Three to know</h3><ul id="letter"></ul></div><div class="fold"><div id="lettergate"></div></div></article></div>
+<div class="band two top"><div><h1>The weekly newsletter</h1><p class="lead">One email a week with the price moves, the news behind them and the releases ahead</p><form class="mail" id="f-news"><input id="mail-news" type="email" required autocomplete="email" aria-label="Email address" placeholder="Email address"><button class="btn">Get the newsletter</button></form><p class="small" style="margin-top:16px">Free members get the short edition. Premium members get the full issue.</p></div>
+<article class="issue" id="issue"><div class="fold"><p class="small">Sample issue</p><h2 style="font-size:var(--t5)" id="lead"></h2><p id="leadp"></p></div><div class="fold"><h3>Biggest rises, 7 days</h3><ul id="letter"></ul></div><div class="fold"><div id="lettergate"></div></div></article></div>
 </section>
 
 <section id="v-community">
-<div class="band"><div class="head" style="margin:0"><div><h1>Talk cards with people who follow prices</h1><p class="lead">Ask before you buy, compare grading results and share what you are seeing at shows and shops.</p></div><button type="button" class="btn" data-join="free">Start a post</button></div></div>
+<div class="band"><div class="head" style="margin:0"><div><h1>Talk cards with people who follow prices</h1><p class="lead">Ask before you buy, compare grading results and share what you are seeing at shows and shops</p></div><button type="button" class="btn" data-join="free">Start a post</button></div></div>
 <div class="scn" id="talk"><div class="pinned"><div class="in2"></div></div></div>
-<div class="band white"><div class="chips" id="chan" style="margin-bottom:22px"></div><div id="threads"></div><p class="small" style="margin-top:18px">Sample posts and usernames, written for this preview.</p></div>
+<div class="band white"><div class="chips" id="chan" style="margin-bottom:24px"></div><div id="threads"></div><p class="small" style="margin-top:20px">Sample posts and usernames, written for this preview</p></div>
 </section>
 
 <section id="v-sources">
-<div class="band"><h1>The card sites worth knowing, in one place</h1><p class="lead">Price guides, marketplaces, graders and news, sorted by what you would use them for.</p></div>
+<div class="band"><h1>Thirteen sites for checking a card</h1><p class="lead">Price guides, marketplaces, graders and news, sorted by what you would use them for</p></div>
 <div class="band white"><div class="route"><svg id="rt" aria-hidden="true"><path class="g0"/><path class="g1"/><g><rect x="-15" y="-21" width="30" height="42" rx="4" fill="#000"/><rect x="-12" y="-18" width="24" height="36" rx="2.5" fill="#FFC021"/><path d="M-7 6L-2 1L2 5L8 -7M2 -7H8V-1" stroke="#000" stroke-width="3"/></g></svg><div class="src" id="src"></div></div><p class="small">A starting list for the preview. tcginvest.ai is not affiliated with these sites.</p></div>
 </section>
 
 <section id="v-assistant">
-<div class="band two top"><div><h1>Ask the chatbot about cards</h1><p class="lead">Grading, condition, sets, how to read a price chart. It answers on the website and will be in the app too.</p><div class="sug" id="sug"></div><p class="small" style="margin-top:18px">This demo only knows one real price, the OP05 Gear 5 manga Luffy, and can be wrong. It gives general information, not financial advice.</p></div>
+<div class="band two top"><div><h1>Ask the chatbot about cards</h1><p class="lead">Grading, condition, sets, how to read a price chart. It answers on the website and will be in the app too.</p><div class="sug" id="sug"></div><p class="small" style="margin-top:20px">This demo knows the prices of the sixteen cards on this site, and can be wrong. It gives general information, not financial advice.</p></div>
 <div class="chat"><div class="bar1"><span>tcginvest.ai chatbot</span><button type="button" class="clr" id="clr">Start again</button></div><div class="log" id="log" aria-live="polite"></div><form class="ask" id="f-ask"><input id="q" autocomplete="off" aria-label="Your question" placeholder="Ask about a card or a set"><button class="btn" id="send">Send</button></form></div></div>
 <div class="band" id="words"><p class="wq"></p><p id="wa"></p></div>
 </section>
 
 <section id="v-pricing">
-<div class="band dark"><div class="head"><div><h1>Start free, upgrade for the full picture</h1><p class="lead">Placeholder prices and plan split, for tcginvest.ai to decide.</p></div><div class="seg" id="bill"><button type="button" data-b="m">Monthly</button><button type="button" data-b="y">Yearly</button></div></div>
-<div class="plans"><div class="plan"><h2>Free</h2><div class="price">£0</div><p class="lead">The short newsletter, price moves by card and the open community.</p><button type="button" class="btn line" data-join="free">Join free</button></div>
-<div class="plan g"><h2>Premium</h2><div><div class="price" id="price"></div><p class="soft" id="per" style="margin-top:8px"></p></div><p class="lead">The full newsletter, every comparison and the top two cards.</p><button type="button" class="btn" data-join="premium">Go premium</button></div></div></div>
+<div class="band dark"><div class="head"><div><h1>Free shows cards 3 to 10, premium shows all ten</h1><p class="lead">Placeholder prices and plan split, for tcginvest.ai to decide</p></div><div class="seg" id="bill"><button type="button" data-b="m">Monthly</button><button type="button" data-b="y">Yearly</button></div></div>
+<div class="plans"><div class="plan"><h2>Free</h2><div class="price">£0</div><p class="lead">The short newsletter, price moves by card and the open community</p><button type="button" class="btn line" data-join="free">Join free</button></div>
+<div class="plan g"><h2>Premium</h2><div><div class="price" id="price"></div><p class="soft" id="per" style="margin-top:8px"></p></div><p class="lead">The full newsletter, every comparison and the top two cards</p><button type="button" class="btn" data-join="premium">Go premium</button></div></div></div>
 <div class="scn" id="wipe"><div class="pinned"><div class="ly fr"><h2>Free <span>£0</span></h2><ul id="p-free"></ul></div><div class="ly pg"><h2>Premium <span id="wprice"></span></h2><ul id="p-prem"></ul></div></div></div>
 <div class="band white two top faq"><h2>Questions</h2><div>
 <details open><summary>Is this financial advice?</summary><p>No. It is general information about the trading card market. Card prices can fall as well as rise, and you make your own decisions.</p></details>
-<details><summary>Which card games do you cover?</summary><p>To be confirmed before launch.</p></details>
+<details><summary>Which card games do you cover?</summary><p>Pokémon, One Piece, Riftbound and Magic: The Gathering.</p></details>
 <details><summary>Can I cancel?</summary><p>To be confirmed before launch. The usual approach is to cancel any time and keep access until the end of the period you paid for.</p></details>
 <details><summary>Is there an app?</summary><p>An app is planned, and it will include the chatbot.</p></details></div></div>
 </section>
 </main>
 <footer class="band"><div><p class="small">General information, not financial advice. Card prices can go down as well as up.</p></div>
-<ul><li><a href="#home">Feed</a></li><li><a href="#services">Services</a></li><li><a href="#market">Market</a></li><li><a href="#newsletter">Newsletter</a></li></ul><ul><li><a href="#community">Community</a></li><li><a href="#sources">Sources</a></li><li><a href="#pricing">Pricing</a></li></ul></footer>
+<ul><li><a href="#home">Feed</a></li><li><a href="#services">Services</a></li><li><a href="#market">Market</a></li><li><a href="#sealed">Sealed hub</a></li><li><a href="#newsletter">Newsletter</a></li></ul><ul><li><a href="#community">Community</a></li><li><a href="#sources">Sources</a></li><li><a href="#pricing">Pricing</a></li></ul></footer>
 <div class="wm" aria-hidden="true"><span id="wm">tcginvest<i>.</i>ai</span></div>
 <a id="fab" href="#assistant" aria-label="Open the chatbot"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 7h22a9 9 0 0 1 9 9v10a9 9 0 0 1-9 9H25l-9 8v-8h-3a9 9 0 0 1-9-9V16a9 9 0 0 1 9-9zM15 21h.1M24 21h.1M33 21h.1"/></svg></a>
-<dialog id="dlg" aria-labelledby="dt"><form id="f-join"><h2 id="dt" style="font-size:30px"></h2><p class="soft" style="color:#4d4d4d" id="dd"></p><label id="dl">Email address<input id="mail-join" type="email" required autocomplete="email" placeholder="you@example.com"></label><div class="row"><button class="btn" id="dgo"></button><button type="button" class="btn line" id="dx">Close</button></div></form></dialog>
+<dialog id="dlg" aria-labelledby="dt"><form id="f-join"><h2 id="dt" style="font-size:var(--t5)"></h2><p class="soft" style="color:#4d4d4d" id="dd"></p><label id="dl">Email address<input id="mail-join" type="email" required autocomplete="email" placeholder="you@example.com"></label><div class="row"><button class="btn" id="dgo"></button><button type="button" class="btn line" id="dx">Close</button></div></form></dialog>
 
 <script>
 {
 const $=i=>document.getElementById(i), G='#FFC021',D='#C98A00',W='#fff',K='#000';
 let st={prem:false,bill:'m',msgs:[]}, range=7, cap=Infinity, floor=0, chan='All', ftype='Everything';
-const gbp=n=>'£'+n.toLocaleString('en-GB');
 
 /* ---------- original card art: five scenes, drawn in a 176x150 window ---------- */
 const scenes=[
@@ -336,40 +331,71 @@ const scenes=[
  (a,b,c,d)=>`<rect width="176" height="150" fill="${a}"/><path d="M88 8C100 44 142 58 136 104C133 134 110 146 88 146S41 132 40 102C39 80 54 74 58 52C66 60 70 66 70 76C82 60 90 38 88 8Z" fill="${c}"/><path d="M92 62C96 84 116 92 112 116C109 134 98 140 88 140S66 132 65 114C64 100 76 98 78 82C84 88 86 92 86 98C92 90 94 78 92 62Z" fill="${b}"/><path d="M89 104C92 114 99 118 97 127C95 135 81 135 80 126C79 117 88 114 89 104Z" fill="${d}"/>`,
  (a,b,c,d)=>`<rect width="176" height="150" fill="${a}"/><path d="M88 38L176 8V70Z" fill="${c}"/><path d="M88 38L0 20V60Z" fill="${c}"/><path d="M76 52H100L108 134H68Z" fill="${b}"/><path d="M74 76H102L104 96H72Z" fill="${d}"/><rect x="77" y="30" width="22" height="20" fill="${c}"/><path d="M72 30L88 14L104 30Z" fill="${b}"/><path d="M0 132C40 116 60 128 90 126S150 118 176 130V150H0Z" fill="${d}"/>`,
  (a,b,c,d)=>`<rect width="176" height="150" fill="${a}"/><path d="M6 80C40 26 132 20 170 66C140 122 46 130 6 80Z" fill="${b}"/><circle cx="90" cy="74" r="37" fill="${c}"/><path d="M90 38C106 60 106 90 90 111C74 90 74 60 90 38Z" fill="${d}"/><circle cx="104" cy="57" r="7" fill="${b}"/><path d="M4 56C44 6 128 0 172 44" stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round"/>`];
-const tones=[[K,W,D,G],[G,W,D,K],[D,W,G,K],[W,D,G,K],[K,W,G,D]];
-const cardG=(s,t,f)=>{const ink=f===K?W:K;return `<rect width="200" height="280" rx="13" fill="${f}"/><svg x="12" y="38" width="176" height="150" viewBox="0 0 176 150">${scenes[s](...tones[t])}</svg><rect x="12" y="15" width="92" height="12" rx="3" fill="${ink}"/><circle cx="180" cy="21" r="7" fill="${ink}"/><g fill="${ink}" opacity=".75"><rect x="12" y="204" width="150" height="7" rx="3"/><rect x="12" y="220" width="170" height="7" rx="3"/><rect x="12" y="236" width="108" height="7" rx="3"/></g><rect x="150" y="252" width="38" height="13" rx="4" fill="${ink}"/><rect x=".75" y=".75" width="198.5" height="278.5" rx="12.5" fill="none" stroke="#000" stroke-width="1.5"/>`};
-const card=(s,t,f)=>`<svg viewBox="0 0 200 280" aria-hidden="true">${cardG(s,t,f)}</svg>`;
+/* one drawing per game, ours and not the real artwork, for cards without a picture */
+const GM={'Pokémon':[2,[[K,W,D,G],[D,W,G,K]],G],'One Piece':[1,[[G,W,D,K],[K,W,D,G]],W],'Riftbound':[0,[[K,W,G,D],[G,W,D,K]],D],'Magic':[4,[[G,W,D,K],[D,W,G,K]],K]};
+const card=c=>{const [sc,to,f]=GM[c.g],ink=f===K?W:K,fs=Math.min(24,330/c.n.length);
+ if(c.img)return `<svg viewBox="0 0 200 280" aria-hidden="true"><image href="${c.img}" width="200" height="280" preserveAspectRatio="xMidYMid slice" style="clip-path:inset(0 round 9px)"/></svg>`;
+ return `<svg viewBox="0 0 200 280" aria-hidden="true"><rect width="200" height="280" rx="13" fill="${f}"/><text x="12" y="27" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="500" fill="${ink}">${c.g}</text><svg x="12" y="38" width="176" height="150" viewBox="0 0 176 150">${scenes[sc](...to[c.i%2])}</svg><text x="12" y="220" font-family="Lora,Georgia,serif" font-size="${fs}" font-weight="500" fill="${ink}">${c.n}</text><text x="12" y="262" font-family="Inter,Arial,sans-serif" font-size="14" fill="${ink}">${c.no}</text><rect x=".75" y=".75" width="198.5" height="278.5" rx="12.5" fill="none" stroke="${f===K?'#5a5a5a':'#000'}" stroke-width="1.5"/></svg>`};
 
-/* ---------- sample market data: 91 daily points ending at today's price ---------- */
+/* ---------- the cards ----------
+   e = Cardmarket price trend in euros, w = its 7-day average, m = its 30-day average, d = the date of those prices.
+   These are the figures from when the page was built. The daily check saves newer ones to the database document
+   prices/market, as cards.<id> = {e,w,m,d}, and the page shows those instead. The OP05 Luffy has its own document. */
+const TG='https://tcggraph.com/cards/',CM='https://www.cardmarket.com/en/Riftbound';
 const C=[
- {n:'Tidewarden',s:'Deep Harbour 014',sc:1,t:4,f:G,p:9,c:[4.2,9.8,21]},
- {n:'Cinder Whelp',s:'Ashfall 031',sc:2,t:2,f:W,p:26,c:[-3.1,-6.4,-12]},
- {n:'Ridge Sentinel',s:'High Pass 102',sc:0,t:1,f:K,p:42,c:[6.8,12.5,34]},
- {n:'Lamplighter',s:'Long Coast 058',sc:3,t:0,f:W,p:88,c:[1.9,3.2,7.5]},
- {n:'Old Drake’s Eye',s:'First Hoard 007',sc:4,t:3,f:D,p:140,c:[9.6,18.4,41]},
- {n:'Emberheart',s:'Ashfall 090',sc:2,t:4,f:G,p:460,c:[5.3,8.1,26]},
- {n:'Moonlit Swell',s:'Deep Harbour 120',sc:1,t:3,f:K,p:930,c:[-2.4,-1.2,-9]},
- {n:'Summit at Dusk',s:'High Pass 001',sc:0,t:2,f:W,p:1850,c:[0.8,4.6,15]},
- {n:'Beacon Prime',s:'Long Coast 001',sc:3,t:2,f:G,p:4700,c:[2.7,11.2,29]},
- {n:'The Watcher',s:'First Hoard 001',sc:4,t:4,f:G,p:12400,c:[3.5,14.9,38]}];
-/* c.c holds the change over 7, 30 and 90 days; the line between those points is filled in with small wobbles */
-C.forEach((c,i)=>{let r=i*977+31;const rnd=()=>(r=(r*16807)%2147483647)/2147483647-.5,at=[[0,c.p/(1+c.c[2]/100)],[60,c.p/(1+c.c[1]/100)],[83,c.p/(1+c.c[0]/100)],[90,c.p]];for(let k=0;k<30;k++)rnd();
- c.h=[at[0][1]];for(let k=0;k<3;k++){const [x,y]=at[k],[X,Y]=at[k+1];for(let d=x+1;d<=X;d++)c.h.push(d===X?Y:y+(Y-y)*(d-x)/(X-x)+rnd()*c.p*.022)}});
-const chg=(c,r)=>(c.p/c.h[90-r]-1)*100;
-const badge=x=>{const a=Math.abs(x).toFixed(1);return `<span class="chg ${x>=0?'up':''}">${x>=0?'▲ +':'▼ −'}${a}%</span>`};
-const spark=(c,r)=>{const h=c.h.slice(90-r),lo=Math.min(...h),hi=Math.max(...h);return `<svg class="sp" viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true"><path d="M${h.map((y,i)=>(i/r*100).toFixed(1)+' '+(40-(y-lo)/(hi-lo)*36).toFixed(1)).join('L')}"/></svg>`};
-const mrow=(c,r)=>`<div class="mk">${card(c.sc,c.t,c.f)}<div><b>${c.n}</b><span class="small">${c.s}</span></div>${spark(c,r)}<div class="num">${gbp(c.p)}</div>${badge(chg(c,r))}</div>`;
+ {id:'umbreon-vmax',g:'Pokémon',n:'Umbreon VMAX',s:'Evolving Skies',no:'215',u:TG+'pkm_swsh7_215',e:1810,w:1809,m:1864,d:'2026-12-22'},
+ {id:'giratina-v',g:'Pokémon',n:'Giratina V',s:'Lost Origin',no:'186',u:TG+'pkm_swsh11_186',e:900.15,w:884.42,m:821.63,d:'2026-12-21'},
+ {id:'charizard-ex',g:'Pokémon',n:'Charizard ex',s:'151',no:'199',u:TG+'pkm_sv3pt5_199',e:301.53,w:296.74,m:309.57,d:'2026-12-22'},
+ {id:'lugia',g:'Pokémon',n:'Lugia',s:'Neo Genesis',no:'9',u:TG+'pkm_neo1_9',e:305.86,w:292.44,m:290.84,d:'2026-12-22'},
+ {id:'luffy-op05',g:'One Piece',n:'Monkey.D.Luffy',v:'manga rare',s:'Awakening of the New Era',no:'OP05-119',u:TG+'op_op05_119_p2',img:'luffy-op05-119-manga.jpg',e:12008,w:11325,m:8292,d:'2026-12-21'},
+ {id:'zoro-op06',g:'One Piece',n:'Roronoa Zoro',v:'manga rare',s:'Wings of the Captain',no:'OP06-118',u:TG+'op_op06_118_p2',e:2185,w:2250,m:2679,d:'2026-12-21'},
+ {id:'roger-op09',g:'One Piece',n:'Gol.D.Roger',s:'Emperors in the New World',no:'OP09-118',u:TG+'op_op09_118_p2',e:10970,w:9574,m:5525,d:'2026-12-22'},
+ {id:'shanks-op01',g:'One Piece',n:'Shanks',s:'Romance Dawn',no:'OP01-120',u:TG+'op_op01_120_p2',e:3696,w:3643,m:3198,d:'2026-12-22'},
+ {id:'kaisa',g:'Riftbound',n:'Kai’Sa',v:'signature',s:'Origins, Daughter of the Void',no:'299*',u:CM,e:2899.67,w:1933.26,m:2120.36,d:'2026-12-21'},
+ {id:'ahri',g:'Riftbound',n:'Ahri',v:'signature',s:'Origins, Nine-Tailed Fox',no:'303*',u:CM,e:2572.24,w:2958,m:2548.67,d:'2026-12-21'},
+ {id:'teemo',g:'Riftbound',n:'Teemo',v:'signature',s:'Origins, Swift Scout',no:'307*',u:CM,e:1919.47,w:1912.85,m:1118.96,d:'2026-12-21'},
+ {id:'jinx',g:'Riftbound',n:'Jinx',v:'signature',s:'Origins, Loose Cannon',no:'301*',u:CM,e:1909.19,w:1982,m:1460.54,d:'2026-12-21'},
+ {id:'lotus-unlimited',g:'Magic',n:'Black Lotus',s:'Unlimited Edition',no:'233',u:TG+'mtg_4a2e428c-dd2',e:14595,w:14443,m:13486,d:'2026-12-22'},
+ {id:'mox-sapphire',g:'Magic',n:'Mox Sapphire',s:'Limited Edition Alpha',no:'265',u:TG+'mtg_82da0972-b17',e:20090,w:12379,m:11832,d:'2026-12-22'},
+ {id:'volcanic-beta',g:'Magic',n:'Volcanic Island',s:'Limited Edition Beta',no:'287',u:TG+'mtg_0324641d-af5',e:11909,w:9540,m:5616,d:'2026-12-22'},
+ {id:'cradle-judge',g:'Magic',n:'Gaea’s Cradle',s:'Judge Gift Cards 1998',no:'3',u:TG+'mtg_9a3cccac-c82',e:4580,w:4195,m:2725,d:'2026-12-22'}];
+/* true shows the real card pictures in the cards folder, false shows our own drawings */
+const PICS=false;
+C.forEach((c,i)=>{c.i=i;if(PICS&&!c.img)c.img=`cards/${c.id}.webp`;if(/^\d/.test(c.no))c.no='#'+c.no});
+const GS=['Pokémon','One Piece','Riftbound','Magic'];
+let refresh=()=>{},mgame='All games';
+const isN=x=>typeof x==='number'&&isFinite(x)&&x>0,eur=n=>'€'+Math.round(n).toLocaleString('en-GB'),nm=c=>c.n+(c.v?', '+c.v:'');
+const chg=(c,r)=>(c.e/(r===7?c.w:c.m)-1)*100;
+const badge=x=>`<span class="chg ${x>=0?'up':''}">${x>=0?'▲ +':'▼ −'}${Math.abs(x).toFixed(1)}%</span>`;
+/* three real figures, joined by straight lines: 30-day average, 7-day average, price now */
+const pts=(c,h,pad)=>{const v=[c.m,c.w,c.e],lo=Math.min(...v),hi=Math.max(...v),z=(hi-lo)||1;return v.map((y,i)=>[i*50,(h-pad-(y-lo)/z*(h-pad*2.4)).toFixed(1)].join(' ')).join('L')};
+const spark=c=>`<svg class="sp" viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true"><path d="M${pts(c,44,5)}"/></svg>`;
+const mrow=(c,r)=>`<div class="mk">${card(c)}<div><b>${nm(c)}</b><span class="small">${c.g}, ${c.s} ${c.no}. <a href="${c.u}" target="_blank" rel="noopener" aria-label="Price source for ${nm(c)}">Source</a></span></div>${spark(c)}<div class="num">${eur(c.e)}</div>${badge(chg(c,r))}</div>`;
 const by=(r,l=C)=>[...l].sort((a,b)=>chg(b,r)-chg(a,r));
-$('movers').innerHTML=[...C].sort((a,b)=>Math.abs(chg(b,7))-Math.abs(chg(a,7))).slice(0,6).map(c=>`<li>${card(c.sc,c.t,c.f)}<b>${c.n}</b><div class="val"><span>${gbp(c.p)}</span>${badge(chg(c,7))}</div></li>`).join('');
-$('letter').innerHTML=by(7).slice(0,3).map(c=>`<li><span>${c.n}</span><b>${gbp(c.p)}, +${chg(c,7).toFixed(1)}%</b></li>`).join('');
-const B=[['Any budget',0,Infinity],['Up to £10',0,10],['£10 to £50',10,50],['£50 to £100',50,100],['£100 to £500',100,500],['£500 to £1,000',500,1000],['£1,000 to £5,000',1000,5000],['£10,000+',10000,Infinity]];
+const two=r=>{const l=GS.map(g=>C.filter(c=>c.g===g).sort((a,b)=>Math.abs(chg(b,r))-Math.abs(chg(a,r))));return [0,1].flatMap(i=>l.map(x=>x[i]))};
+const B=[['Any budget',0,Infinity],['Up to €10',0,10],['€10 to €50',10,50],['€50 to €100',50,100],['€100 to €500',100,500],['€500 to €1,000',500,1000],['€1,000 to €5,000',1000,5000],['€5,000 to €10,000',5000,10000],['€10,000+',10000,Infinity]];
 const market=()=>{
- $('budget').innerHTML=B.map(b=>`<button type="button" data-lo="${b[1]}" data-hi="${b[2]}" aria-pressed="${b[1]===floor&&b[2]===cap}">${b[0]}</button>`).join('');
+ const inG=C.filter(c=>mgame==='All games'||c.g===mgame),opts=B.filter(b=>inG.some(c=>c.e>b[1]&&c.e<=b[2]));
+ if(!opts.some(b=>b[1]===floor&&b[2]===cap)){floor=0;cap=Infinity}
+ $('mgame').innerHTML=['All games',...GS].map(g=>`<button type="button" aria-pressed="${g===mgame}">${g}</button>`).join('');
+ $('budget').innerHTML=opts.map(b=>`<button type="button" data-lo="${b[1]}" data-hi="${b[2]}" aria-pressed="${b[1]===floor&&b[2]===cap}">${b[0]}</button>`).join('');
  $('range').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===range));
- $('table').innerHTML=by(range,C.filter(c=>c.p>floor&&c.p<=cap)).map(c=>mrow(c,range)).join('');
+ $('table').innerHTML=by(range,inG.filter(c=>c.e>floor&&c.e<=cap)).map(c=>mrow(c,range)).join('');
 };
 $('range').onclick=e=>{const b=e.target.closest('button');if(b){range=+b.dataset.r;market()}};
-$('budget').onclick=e=>{const b=e.target.closest('button');if(b){floor=+b.dataset.lo;cap=+b.dataset.hi;market();$('budget').querySelector('[aria-pressed=true]').focus()}};
+$('mgame').onclick=e=>{const b=e.target.closest('button');if(b){mgame=b.textContent;market();$('mgame').querySelector('[aria-pressed=true]').focus()}};
+$('budget').onclick=e=>{const b=e.target.closest('button');if(b){floor=+b.dataset.lo;cap=b.dataset.hi==='Infinity'?Infinity:+b.dataset.hi;market();$('budget').querySelector('[aria-pressed=true]').focus()}};
+const dm=x=>new Date(x+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+const summary=()=>{
+ $('movers').innerHTML=two(7).map(c=>`<li>${card(c)}<b>${nm(c)}</b><span class="small">${c.g}</span><div class="val"><span>${eur(c.e)}</span>${badge(chg(c,7))}</div></li>`).join('');
+ const x=C.map(c=>chg(c,7)).sort((a,b)=>a-b),up=x.filter(v=>v>0).length,mid=(x[7]+x[8])/2,top=by(7);
+ $('figs').innerHTML=`<div><b>${up}</b><span>cards up</span></div><div><b>${x.length-up}</b><span>cards down</span></div><div><b>${mid<0?'−':'+'}${Math.abs(mid).toFixed(1)}%</b><span>middle change</span></div>`;
+ $('lead').textContent=`${nm(top[0])} leads this week`;
+ $('leadp').textContent=`${up} of the ${C.length} cards we follow are priced above their 7-day average. ${nm(top[0])} is the furthest above, at ${eur(top[0].e)} against ${eur(top[0].w)}.`;
+ $('letter').innerHTML=top.slice(0,3).map(c=>`<li><span>${nm(c)}</span><b>${eur(c.e)}, ${chg(c,7)<0?'−':'+'}${Math.abs(chg(c,7)).toFixed(1)}%</b></li>`).join('');
+ const ds=C.map(c=>c.d).sort(),old=(Date.now()-new Date(ds[0]+'T12:00:00Z'))/864e5>4,a=ds[0],z=ds.at(-1);
+ document.querySelectorAll('.pn').forEach(p=>p.textContent=`${old?'Some prices are out of date. ':''}Prices from ${a===z?dm(a):dm(a)+' to '+dm(z)}: Cardmarket price trend in euros, all languages. Pokémon, One Piece and Magic are read through TCGGraph, and Riftbound from Cardmarket’s price guide. Few copies of these cards sell, so prices can jump. ${PICS?'Card pictures from TCGGraph and TCGplayer. The Lugia picture shows a 1st Edition copy. Artwork © Nintendo, Creatures and GAME FREAK (Pokémon), Eiichiro Oda/Shueisha, Toei Animation and Bandai (One Piece), Riot Games (Riftbound), and Wizards of the Coast (Magic). None of them endorses or sponsors tcginvest.ai.':'Card drawings are ours, not the real artwork.'}`);
+};
 
 /* ---------- the one real card ----------
    The daily price check saves to the database document prices/op05-119-manga. LAST is the check made when
@@ -384,7 +410,8 @@ const showReal=()=>{const d=real,day=new Date(d.sourceDate+'T12:00:00Z'),age=(Da
  $('r-tcg').textContent=cur(d.tcgLow,'$');$('r-tcgm').textContent=ok(d.tcgMarket)?'Market price '+cur(d.tcgMarket,'$'):'No market price is given';
  $('r-cm').textContent=cur(d.cmTrend,'€');$('r-cml').textContent=cur(d.cmLow,'€');
  const m=[['Trend now',d.cmTrend],['7 days',d.cm7],['30 days',d.cm30]].filter(x=>ok(x[1])),top=Math.max(...m.map(x=>x[1]));
- $('r-avg').innerHTML=m.map(x=>`<div class="ab"><div><span>${x[0]}</span><span>${cur(x[1],'€')}</span></div><i style="width:${(x[1]/top*100).toFixed(1)}%"></i></div>`).join('');scene?.set(d)};
+ $('r-avg').innerHTML=m.map(x=>`<div class="ab"><div><span>${x[0]}</span><span>${cur(x[1],'€')}</span></div><i style="width:${(x[1]/top*100).toFixed(1)}%"></i></div>`).join('');scene?.set(d);
+ const lu=C.find(c=>c.id==='luffy-op05');if(isN(d.cmTrend)&&isN(d.cm7)&&isN(d.cm30)){lu.e=d.cmTrend;lu.w=d.cm7;lu.m=d.cm30;lu.d=d.sourceDate}refresh()};
 showReal();
 
 /* ---------- scroll scene ----------
@@ -416,7 +443,7 @@ scene=(()=>{
   const X=w=>sx+(w-t*S)*z,Y=w=>sy+(w-y)*z;
   g.fillStyle='#000';g.fillRect(0,0,W,H);
   /* price lines */
-  if(n&&k){const px=k*z,step=[100,250,500,1000,2500,5000,10000,25000].find(s=>s*px>=64)||50000,v0=stops[0][1];g.font='500 13px Inter,Arial,sans-serif';g.textAlign='right';
+  if(n&&k){const px=k*z,step=[100,250,500,1000,2500,5000,10000,25000].find(s=>s*px>=64)||50000,v0=stops[0][1];g.font='400 14px Inter,Arial,sans-serif';g.textAlign='right';
    const lo=Math.ceil((v0+(-(y+(H-sy)/z))/k)/step)*step;
    for(let v=lo,c=0;c<40;v+=step,c++){const yy=Y(-(v-v0)*k);if(yy<H*.34)break;if(yy>H*.84||v<=0)continue;g.fillStyle='#2b2b2b';g.fillRect(0,yy,W,1);g.fillStyle='#9a9a9a';g.fillText(eur(v),W-(phone?16:W*.04),yy-7)}}
   /* the way ahead, dashed */
@@ -425,7 +452,7 @@ scene=(()=>{
   const edge=lerp(sx,W,range(p,.7,.8));
   g.fillStyle=G;g.beginPath();g.moveTo(-2,H+2);g.lineTo(-2,Y(0));for(let j=0;j<=Math.floor(t);j++)if(j<=n)g.lineTo(X(j*S),Y(ys[j]));g.lineTo(sx,sy);g.lineTo(n?edge:W,sy);g.lineTo(n?edge:W,H+2);g.closePath();g.fill();
   /* the figures, once the whole line is in view */
-  if(out>.4){g.globalAlpha=range(out,.4,1);g.textAlign='center';g.fillStyle='#000';stops.forEach((s,j)=>{const x=X(j*S),yy=Y(ys[j]);g.beginPath();g.arc(x,yy,6,0,7);g.fill();g.fillRect(x-1,yy,2,phone?26:40);const b=yy+(phone?46:66);g.font=`600 ${phone?22:34}px Lora,Georgia,serif`;g.fillText(eur(s[1]),x,b+(phone?22:32));g.font=`500 ${phone?13:16}px Inter,Arial,sans-serif`;g.fillText(phone&&j===2?'Trend now':s[0],x,b)});g.globalAlpha=1}
+  if(out>.4){g.globalAlpha=range(out,.4,1);g.textAlign='center';g.fillStyle='#000';stops.forEach((s,j)=>{const x=X(j*S),yy=Y(ys[j]);g.beginPath();g.arc(x,yy,6,0,7);g.fill();g.fillRect(x-1,yy,2,phone?26:40);const b=yy+(phone?46:66);g.font=`500 ${phone?24:40}px Lora,Georgia,serif`;g.fillText(eur(s[1]),x,b+(phone?22:32));g.font=`500 ${phone?14:16}px Inter,Arial,sans-serif`;g.fillText(phone&&j===2?'Trend now':s[0],x,b)});g.globalAlpha=1}
   /* card, with the two logo cards fanning out behind it */
   const sl=n?Math.atan2(ys[i]-ys[i+1],S)*180/Math.PI:0,mv=n?Math.sin(Math.PI*clamp(f)):0,open=lerp(.45,1,ease(range(p,0,.3)));
   rider.style.transform=`translate3d(${sx-rider.offsetWidth/2}px,${sy-rider.offsetHeight-3}px,0) rotate(${5-mv*sl*.35}deg) scale(${lerp(1,phone?.62:.6,out)})`;
@@ -444,51 +471,38 @@ scene=(()=>{
  return{set};
 })();
 scene.set(real);
-(async()=>{try{const db=await window.claude?.use?.('db');db?.doc('prices/op05-119-manga').onSnapshot(n=>{const d=n.exists&&n.data();if(d&&d.checkedAt>=LAST.checkedAt){real=d;showReal()}},()=>{})}catch{}})();
+(async()=>{try{const db=await window.claude?.use?.('db');db?.doc('prices/op05-119-manga').onSnapshot(n=>{const d=n.exists&&n.data();if(d&&d.checkedAt>=LAST.checkedAt){real=d;showReal()}},()=>{});
+ db?.doc('prices/market').onSnapshot(n=>{const m=n.exists&&n.data()?.cards;if(!m)return;for(const c of C){const x=m[c.id];if(x&&c.id!=='luffy-op05'&&isN(x.e)&&isN(x.w)&&isN(x.m)&&/^\d{4}-\d\d-\d\d$/.test(x.d)&&x.d>=c.d)Object.assign(c,{e:x.e,w:x.w,m:x.m,d:x.d})}refresh()},()=>{})}catch{}})();
 
 /* ---------- services ---------- */
 const I={mail:'M4 10h40v28H4zM4 11l20 16 20-16',bars:'M6 42V28h8v14zM20 42V18h8v24zM34 42V6h8v36z',ppl:'M17 22a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM3 42v-4a10 10 0 0 1 10-10h8a10 10 0 0 1 10 10v4M33 7a8 8 0 0 1 0 15M37 29a10 10 0 0 1 8 9v4',mark:'M10 5h28v38L24 33 10 43z',chat:'M13 7h22a9 9 0 0 1 9 9v10a9 9 0 0 1-9 9H25l-9 8v-8h-3a9 9 0 0 1-9-9V16a9 9 0 0 1 9-9zM15 21h.1M24 21h.1M33 21h.1'};
-const ic=k=>`<span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="${I[k]}"/></svg></span>`;
 const S=[
- ['newsletter','mail','Weekly newsletter','TCG investing news and analysis, every week.','A short read on what moved, the news behind it and the releases coming up.','Read a sample issue',['Price moves explained','Upcoming releases','Full analysis for premium members']],
- ['market','bars','Market insights','Card price trends, backed by data.','Track price changes over 7, 30 and 90 days, compare raw with PSA 10, and filter by what you want to spend.','Open the market',['Price moves by card','Raw against PSA 10','Top 10 cards to watch']],
- ['community','ppl','Online community','Swap ideas with other collectors and investors.','Ask before you buy, compare grading results and hear what others are seeing.','Visit the community',['Buying and selling questions','Grading results','Premium-only discussions']],
- ['sources','mark','Curated TCG sources','Our pick of the best TCG sites, in one place.','A sorted directory of price guides, marketplaces, graders and news, so you know where to check.','Browse the sources',['Price guides and sales data','Marketplaces and graders','News and card databases']],
- ['assistant','chat','AI chatbot','Ask your TCG questions on the website or app.','Get a plain answer about grading, condition, sets or how to read a price chart.','Try the chatbot',['Answers in plain English','On the website','In the app when it launches']]];
-const by1=n=>C.find(c=>c.n===n);
-const chart=(c,n)=>{const h=c.h.slice(90-n),lo=Math.min(...h),hi=Math.max(...h),p=h.map((y,i)=>(i/n*100).toFixed(1)+' '+(90-(y-lo)/(hi-lo)*82).toFixed(1)).join('L');return `<div class="ch"><svg viewBox="0 0 100 96" preserveAspectRatio="none" role="img" aria-label="${c.n} price over ${n} days, from ${gbp(Math.round(h[0]))} to ${gbp(c.p)}"><path class="ar" d="M${p}L100 96L0 96Z"/><path class="ln" d="M${p}"/></svg><div><span>${gbp(Math.round(h[0]))}, ${n} days ago</span><span>${gbp(c.p)} now</span></div></div>`};
+ ['newsletter','mail','Weekly newsletter','TCG investing news and analysis, every week','A short read on what moved, the news behind it and the releases coming up','Read a sample issue',['Price moves explained','Upcoming releases','Full analysis for premium members']],
+ ['market','bars','Market insights','Card price trends, backed by data','Compare today’s price with its 7-day and 30-day averages across Pokémon, One Piece, Riftbound and Magic','Open the market',['Price moves by card','Raw against PSA 10','Top 10 rises, 30 days']],
+ ['community','ppl','Online community','Swap ideas with other collectors and investors','Ask before you buy, compare grading results and hear what others are seeing','Visit the community',['Buying and selling questions','Grading results','Premium-only discussions']],
+ ['sources','mark','Curated TCG sources','Our pick of the best TCG sites, in one place','A sorted directory of price guides, marketplaces, graders and news, so you know where to check','Browse the sources',['Price guides and sales data','Marketplaces and graders','News and card databases']],
+ ['assistant','chat','AI chatbot','Ask your TCG questions on the website or app','Get a plain answer about grading, condition, sets or how to read a price chart','Try the chatbot',['Answers in plain English','On the website','In the app when it launches']]];
+const chart=c=>`<div class="ch"><svg viewBox="0 0 100 96" preserveAspectRatio="none" role="img" aria-label="${nm(c)}: 30-day average ${eur(c.m)}, 7-day average ${eur(c.w)}, now ${eur(c.e)}"><path class="ar" d="M${pts(c,96,12)}L100 96L0 96Z"/><path class="ln" d="M${pts(c,96,12)}"/></svg><div><span>${eur(c.m)}<br>30-day average</span><span style="text-align:center">${eur(c.w)}<br>7-day average</span><span style="text-align:right">${eur(c.e)}<br>now</span></div></div>`;
 const show=[
- ()=>`<ul>${by(7).slice(0,3).map(c=>`<li>${c.n}${badge(chg(c,7))}</li>`).join('')}</ul>`,
- ()=>chart(by1('Tidewarden'),90),
+ ()=>`<ul>${by(7).slice(0,3).map(c=>`<li>${nm(c)}${badge(chg(c,7))}</li>`).join('')}</ul><p class="small" style="font:400 14px/1.5 Inter,Arial,sans-serif;letter-spacing:0;margin-top:12px">Price now against the 7-day average</p>`,
+ ()=>chart(C.find(c=>c.id==='lotus-unlimited')),
  ()=>'“Is it worth grading a card with slight whitening on the back?”',
  ()=>`<ul>${['PriceCharting','Cardmarket','PSA','Limitless TCG'].map(x=>`<li>${x}</li>`).join('')}</ul>`,
  ()=>`<p class="q"><span>What does PSA 10 mean?</span></p><p class="q"><span>It is PSA’s top grade, called Gem Mint: sharp corners, clean edges and very good centring.</span></p>`];
-$('servlong').innerHTML=S.map((s,i)=>`<div class="pan ${['white','gold','ink','white','gold'][i]}" style="--i:${i}"><div><h2>${s[2]}</h2><p class="lead">${s[4]}</p><a class="btn" href="#${s[0]}">${s[5]}</a></div><div class="show">${show[i]()}</div></div>`).join('');
+const panels=()=>$('servlong').innerHTML=S.map((s,i)=>`<div class="pan ${['white','gold','ink','white','gold'][i]}" style="--i:${i}"><div><h2>${s[2]}</h2><p class="lead">${s[4]}</p><a class="btn" href="#${s[0]}">${s[5]}</a></div><div class="show">${show[i]()}</div></div>`).join('');
 
-/* ---------- front page feed: add a post by adding a line to F ---------- */
-const up=C.filter(c=>c.c[0]>0).length,avg=C.reduce((a,c)=>a+c.c[0],0)/C.length;
-$('figs').innerHTML=`<div><b>${up}</b><span>cards up</span></div><div><b>${C.length-up}</b><span>cards down</span></div><div><b>+${avg.toFixed(1)}%</b><span>average, 7 days</span></div>`;
-const F=[
- {k:'Price moves',d:'Today',w:'1 hour ago',c:'Old Drake’s Eye',r:30,h:c=>`${c.n} climbs ${c.c[0]}% in a week`,t:'The biggest rise of the ten. It has now gained in each of the periods we track.'},
- {k:'Sales',d:'Today',w:'3 hours ago',c:'The Watcher',sale:12900,h:()=>'The Watcher sells for £12,900',t:'A PSA 9 copy, sold at auction.'},
- {k:'News',d:'Today',w:'5 hours ago',a:['Lamplighter','Beacon Prime'],h:()=>'Long Coast reprint announced for spring',t:'The new print run covers common cards only. Numbered cards such as Beacon Prime are not included.'},
- {k:'Premium',d:'Today',w:'6 hours ago'},
- {k:'Grading',d:'Yesterday',w:'Yesterday, 18:20',c:'Ridge Sentinel',g:[42,190],h:()=>'A PSA 10 Ridge Sentinel is worth 4.5 times a raw one',t:'Grading fees and postage come out of that gap, and a 9 sells for much less.'},
- {k:'Price moves',d:'Yesterday',w:'Yesterday, 14:05',c:'Cinder Whelp',r:30,h:c=>`${c.n} slips ${Math.abs(c.c[0])}% as new stock arrives`,t:'It is the weakest card of the week in this sample.'},
- {k:'Sales',d:'Yesterday',w:'Yesterday, 11:40',c:'Emberheart',sale:445,h:()=>'Emberheart sells below its market price',t:'A raw copy with light edge wear.'},
- {k:'News',d:'Yesterday',w:'Yesterday, 09:15',a:['Ridge Sentinel','Summit at Dusk'],h:()=>'High Pass follow-up set gets a release date',t:'Older High Pass cards rose after the news.'},
- {k:'Price moves',d:'Earlier this week',w:'2 days ago',c:'Beacon Prime',r:90,h:c=>`${c.n} is up ${c.c[2]}% over 90 days`,t:'A long climb. The last 7 days added 2.7%.'}];
-const item=x=>{
- const meta=`<div class="meta"><span class="tag ${x.k==='Premium'?'':x.k==='News'?'pr':''}">${x.k}</span><span>${x.w}</span></div>`;
- if(x.k==='Premium')return `<article class="it blk">${meta}<h3>Two cards we are watching this week</h3>`+(st.prem?`<p>Few copies are for sale and both rank at the top of our list.</p><div class="two2">${ten.slice(0,2).map(c=>`<div>${card(c.sc,c.t,c.f)}<b style="display:block;margin-top:8px">${c.n}</b></div>`).join('')}</div>`:`<p style="margin-bottom:16px">Premium members see the cards and the reasons behind them.</p><a class="btn" href="#pricing">See premium</a>`)+`</article>`;
- const c=x.c&&by1(x.c);
- const head=`<div>${meta}<h3>${x.h(c)}</h3><p>${x.t}</p>`;
- if(!c)return `<article class="it"><div class="full">${head}<div class="aff">${x.a.map(n=>`<span>${n}<span>${badge(by1(n).c[0])}</span></span>`).join('')}</div></div></article>`;
- return `<article class="it">${card(c.sc,c.t,c.f)}${head}`+(x.sale?`<div class="val sale">${gbp(x.sale)}<span class="small" style="font-weight:400">${Math.abs((x.sale/c.p-1)*100).toFixed(1)}% ${x.sale>c.p?'above':'below'} its ${gbp(c.p)} market price</span></div>`:'')+(x.g?`<div class="bar"><span>Raw</span><div class="track"><i style="width:${x.g[0]/x.g[1]*76}%"></i><b>${gbp(x.g[0])}</b></div></div><div class="bar"><span>PSA 10</span><div class="track"><i class="p" style="width:76%"></i><b>${gbp(x.g[1])}</b></div></div>`:'')+(x.r?`<div class="val">${gbp(c.p)} ${badge(c.c[x.r===90?2:0])}<span class="small" style="font-weight:400">${x.r===90?'90':'7'} days</span></div></div>${chart(c,x.r).replace('class="ch"','class="ch full"')}`:'</div>')+`</article>`;
-};
+/* ---------- front page feed: written from the prices, two cards a game, or all of one game's cards ---------- */
+const GR={raw:5600,nine:7689,ten:15000},usd=n=>'$'+Math.round(n).toLocaleString('en-GB');
+const bars=l=>l.map(([t,v,p])=>`<div class="bar"><span>${t}</span><div class="track"><i class="${p?'p':''}" style="width:${v/GR.ten*70}%"></i><b>${usd(v)}</b></div></div>`).join('');
+const post=c=>{const x=chg(c,30),y=chg(c,7),a=Math.abs(x),h=a<1?`${nm(c)} holds at its 30-day average`:`${nm(c)} is ${a.toFixed(0)}% ${x>0?'above':'below'} its 30-day average`;
+ return `<article class="it">${card(c)}<div><div class="meta"><span class="tag">${c.g}</span><span>${c.s} ${c.no}</span></div><h3>${h}</h3><p>${Math.abs(y)<1?'It is level with its 7-day average.':`It is ${Math.abs(y).toFixed(0)}% ${y>0?'above':'below'} its 7-day average.`}</p><div class="val">${eur(c.e)} ${badge(x)}</div></div>${chart(c).replace('class="ch"','class="ch full"')}</article>`};
+const gradePost=()=>{const c=C.find(c=>c.id==='luffy-op05');return `<article class="it">${card(c)}<div><div class="meta"><span class="tag">One Piece</span><span>Grading</span></div><h3>A PSA 10 manga Luffy is worth ${(GR.ten/GR.raw).toFixed(1)} times an ungraded one</h3><p>Grading fees and postage come out of that gap, and a 9 sells for about half as much as a 10.</p>${bars([['Raw',GR.raw],['Grade 9',GR.nine],['PSA 10',GR.ten,1]])}<p class="small" style="margin-top:12px">TCGGraph graded index, 22 December 2026</p></div></article>`};
+const premPost=()=>`<article class="it blk"><div class="meta"><span class="tag">Premium</span></div><h3>The two biggest rises this month</h3>`+(st.prem?`<p>Price now against the 30-day average.</p><div class="two2">${by(30).slice(0,2).map(c=>`<div>${card(c)}<b style="display:block;margin-top:8px">${nm(c)}</b></div>`).join('')}</div>`:`<p style="margin-bottom:16px">Premium members see numbers 1 and 2 on our top 10 list.</p><a class="btn" href="#pricing">See premium</a>`)+`</article>`;
 const feed=()=>{
- $('ftype').innerHTML=['Everything','Price moves','Sales','Grading','News'].map(k=>`<button type="button" aria-pressed="${k===ftype}">${k}</button>`).join('');
- const l=F.filter(x=>ftype==='Everything'||x.k===ftype);$('feed').innerHTML=[...new Set(l.map(x=>x.d))].map(d=>`<div class="daygrp"><h3 class="day">${d}</h3><div>${l.filter(x=>x.d===d).map(item).join('')}</div></div>`).join('');
+ const all=ftype==='Everything',l=(all?two(30):C.filter(c=>c.g===ftype).sort((a,b)=>Math.abs(chg(b,30))-Math.abs(chg(a,30)))).map(post);
+ if(all)l.splice(4,0,premPost(),gradePost());else if(ftype==='One Piece')l.push(gradePost());
+ $('ftype').innerHTML=['Everything',...GS].map(k=>`<button type="button" aria-pressed="${k===ftype}">${k}</button>`).join('');
+ $('feed').innerHTML=`<div class="daygrp"><h3 class="day">${all?'All four games':ftype}</h3><div>${l.join('')}</div></div>`;
 };
 $('ftype').onclick=e=>{const b=e.target.closest('button');if(b){ftype=b.textContent;feed();$('ftype').querySelector('[aria-pressed=true]').focus()}};
 
@@ -516,15 +530,15 @@ $('src').innerHTML=R.map(g=>`<div><h3>${g[0]}</h3><div class="ls">${g[1].map(x=>
 
 /* ---------- anything that depends on free or premium ---------- */
 const lock=`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 21h28v21H10zM16 21v-7a8 8 0 0 1 16 0v7M24 29v5"/></svg>`;
-const ten=[['Crown of Ash',2,1,W],['The First Lantern',3,1,W]].map(x=>({n:x[0],sc:x[1],t:x[2],f:x[3]})).concat([9,4,8,2,5,7,0,3].map(i=>C[i]));
 const tier=()=>{
  $('tier').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.p==='1')===st.prem));
- $('tentext').textContent=st.prem?'The full list, including numbers 1 and 2.':'Numbers 3 to 10 are open to everyone. Premium members see the top two.';
- $('ten').innerHTML=ten.map((c,i)=>`<div><div class="n">${i+1}</div>${i<2&&!st.prem?`<a class="lock" href="#pricing">${lock}See it with premium</a><b>Premium</b>`:card(c.sc,c.t,c.f)+`<b>${c.n}</b>`}</div>`).join('');
- $('lettergate').innerHTML=st.prem?`<h3>Why it moved</h3><p style="margin-top:10px">Fewer copies of the older cards came up for sale this week, so buyers paid more for the ones that did. Newer cards went the other way as fresh stock reached shops.</p><h3 style="margin-top:22px">What we are watching</h3><p style="margin-top:10px">Whether the older cards hold their price once more sellers list. A jump on a handful of sales can fade quickly.</p>`:`<div class="gate"><h3 style="margin:0">The rest of this issue is for premium members</h3><p>Why the cards moved, and what we are watching next.</p><a class="btn" style="background:#FFC021;color:#000;border-color:#FFC021" href="#pricing">See premium</a></div>`;
- $('grade').innerHTML=[['Ridge Sentinel',42,190],['Old Drake’s Eye',140,520],['Emberheart',460,1150]].slice(0,st.prem?3:1).map(([n,r,g])=>`<div><h3>${n}</h3><div class="bar"><span>Raw</span><div class="track"><i style="width:${r/g*76}%"></i><b>${gbp(r)}</b></div></div><div class="bar"><span>PSA 10</span><div class="track"><i class="p" style="width:76%"></i><b>${gbp(g)}</b></div></div><p class="small" style="margin-top:6px">${(g/r).toFixed(1)} times the raw price</p></div>`).join('')+(st.prem?'':'<div class="plan" style="padding:20px"><p>Premium members see this comparison for every card we follow.</p><p><a class="btn" href="#pricing">See premium</a></p></div>');
+ $('tentext').textContent=st.prem?'Price now against the 30-day average, across all four games.':'Price now against the 30-day average, across all four games. Premium members see the top two.';
+ $('ten').innerHTML=by(30).slice(0,10).map((c,i)=>`<div><div class="n">${i+1}</div>${i<2&&!st.prem?`<a class="lock" href="#pricing">${lock}See it with premium</a><b>Premium</b>`:card(c)+`<b>${nm(c)}</b>${badge(chg(c,30))}`}</div>`).join('');
+ $('lettergate').innerHTML=st.prem?`<h3>Before you trust a jump</h3><p style="margin-top:12px">Few copies of cards like these sell, so one or two sales can move a price a long way. Check the lowest listing and recent sold prices for the same version and condition.</p><h3 style="margin-top:24px">What we are watching</h3><p style="margin-top:12px">Whether the biggest rises are still above their 7-day average next week.</p>`:`<div class="gate"><h3 style="margin:0">The rest of this issue is for premium members</h3><p>How to read these moves, and what we are watching next.</p><a class="btn" style="background:#FFC021;color:#000;border-color:#FFC021" href="#pricing">See premium</a></div>`;
+ $('grade').innerHTML=`<div><h3>Monkey.D.Luffy, OP05-119</h3>${bars([['Raw',GR.raw],['Grade 9',GR.nine],['PSA 10',GR.ten,1]])}<p class="small" style="margin-top:8px">PSA 10 is ${(GR.ten/GR.raw).toFixed(1)} times the ungraded price</p></div>`+(st.prem?'':'<div class="plan" style="padding:20px"><p>Premium members will see this comparison for more cards.</p><p><a class="btn" href="#pricing">See premium</a></p></div>');
  comm();feed();
 };
+refresh=()=>{market();summary();panels();tier()};
 $('tier').onclick=e=>{const b=e.target.closest('button');if(b){st.prem=b.dataset.p==='1';tier()}};
 const tick='<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 26l11 11L41 12"/></svg>',li=a=>a.map(x=>`<li>${tick}<span>${x}</span></li>`).join('');
 $('p-free').innerHTML=li(['Short edition of the newsletter','Price moves by card, with one raw against PSA 10 example','Top 10 lists, numbers 3 to 10','Open community discussions','The TCG sources directory','A few chatbot questions a day']);
@@ -550,14 +564,14 @@ $('sug').innerHTML=Q.map(q=>`<button type="button">${q[0]}</button>`).join('');
 let busy=false,ctl=null,samp;
 const say=(t,me)=>{const p=document.createElement('p');p.textContent=t;if(me)p.className='me';$('log').append(p);$('log').scrollTop=1e9;return p};
 const draw=()=>{$('log').textContent='';say(hello);st.msgs.forEach(m=>say(m.content,m.role==='user'))};
-const rules='You are the chatbot on tcginvest.ai, a website about trading card (TCG) collecting and investing. Reply in plain British English, in under 120 words, as plain text with no Markdown. Stay on trading cards, grading, collecting and the card market; politely steer other topics back. You have no live prices except the one given below: say so when asked for a current price or for recent news, and suggest checking recent sold listings. Never invent prices, sales or sources. Do not predict prices or tell people what to buy; give general information and say it is not financial advice when the question is about whether to buy or sell. This is a website preview: accounts, payments and the app are not live yet. Cards named in the site preview are made-up samples, except this one.\n';
+const rules='You are the chatbot on tcginvest.ai, a website about trading card (TCG) collecting and investing. Reply in plain British English, in under 120 words, as plain text with no Markdown. Stay on trading cards, grading, collecting and the card market; politely steer other topics back. You have no live prices except those given below: say so when asked for a current price or for recent news, and suggest checking recent sold listings. Never invent prices, sales or sources. Do not predict prices or tell people what to buy; give general information and say it is not financial advice when the question is about whether to buy or sell. This is a website preview: accounts, payments and the app are not live yet. Community posts on the site are samples.\n';
 const ask=async t=>{
  t=t.trim();if(!t||busy)return;busy=true;$('send').disabled=true;say(t,1);st.msgs.push({role:'user',content:t});const p=say('Thinking…');const my=ctl=new AbortController();let out='';
  try{
   if(samp===undefined)samp=await Promise.race([window.claude?.use?window.claude.use('sample'):null,new Promise(r=>setTimeout(()=>r(undefined),9000))]).catch(()=>null);
   if(!samp)throw{code:'none'};
   const talk=st.msgs.slice(-10).map(m=>(m.role==='user'?'Visitor: ':'Chatbot: ')+m.content).join('\n');
-  const r=await samp(rules+`Real price on the site: One Piece OP05-119 Monkey.D.Luffy manga rare, English, ungraded, prices dated ${real.sourceDate}: TCGplayer lowest listing ${cur(real.tcgLow,'$')}, Cardmarket trend ${cur(real.cmTrend,'€')}, Cardmarket lowest listing ${cur(real.cmLow,'€')}. Give the date when you quote it.\n\nConversation so far:\n`+talk+'\n\nWrite only the chatbot’s next reply.',{cache:false,signal:my.signal,onText:({text})=>{if(ctl===my){p.textContent=text;$('log').scrollTop=1e9}}});out=r.text;
+  const r=await samp(rules+`Real price on the site: One Piece OP05-119 Monkey.D.Luffy manga rare, English, ungraded, prices dated ${real.sourceDate}: TCGplayer lowest listing ${cur(real.tcgLow,'$')}, Cardmarket trend ${cur(real.cmTrend,'€')}, Cardmarket lowest listing ${cur(real.cmLow,'€')}. Other cards on the site, Cardmarket price trend in euros, then 7-day average, 30-day average and price date: ${C.filter(c=>c.id!=='luffy-op05').map(c=>`${c.g} ${nm(c)} (${c.s} ${c.no}) ${eur(c.e)}, ${eur(c.w)}, ${eur(c.m)}, ${c.d}`).join('; ')}. Give the date when you quote a price.\n\nConversation so far:\n`+talk+'\n\nWrite only the chatbot’s next reply.',{cache:false,signal:my.signal,onText:({text})=>{if(ctl===my){p.textContent=text;$('log').scrollTop=1e9}}});out=r.text;
  }catch(x){const c=Q.find(q=>q[0]===t);out=c?c[1]:x.code==='rate_limited'?'I am getting a lot of questions. Please try again in a few minutes.':'I could not answer that one in this preview. Try one of the suggested questions, or ask again in a moment.'}
  if(ctl!==my)return;
  p.textContent=out;st.msgs.push({role:'assistant',content:out});$('log').scrollTop=1e9;busy=false;$('send').disabled=false;
@@ -598,14 +612,14 @@ pin('hand',(p,r,el)=>{const w=innerWidth,h=el.firstElementChild.clientHeight,ph=
  if(k!==held&&k>=0){held=k;$('hname').children[0].textContent=S[k][2];$('hname').children[1].textContent=S[k][3]}});
 
 /* market: 0.10 to 0.45 the halves close, 0.45 to 0.60 the label drops in, the price goes from raw to PSA 10 */
-$('slabbox').children[1].innerHTML=(c=>card(c.sc,c.t,c.f))(by1('Ridge Sentinel'));
+$('slabbox').children[1].innerHTML=card(C.find(c=>c.id==='luffy-op05'));
 pin('slab',(p,r,el)=>{const w=innerWidth,h=el.firstElementChild.clientHeight,ph=w<760,ch=Math.min(h*(ph?.38:.56),w*.8),cw=ch*5/7,x=$('slabbox'),[l,cd,rt,lb]=x.children;
  const shut=soft(span(p,.1,.45)),drop=land(span(p,.45,.6)),up=soft(span(p,.45,.78)),far=w*(ph?.75:.5);
  x.style.width=cw+'px';x.style.height=ch+'px';x.style.left=ph?'50%':'72%';x.style.top=h-ch*1.07-(ph?30:h*.1)+'px';
  x.style.transform=`translateX(-50%) rotate(${mix(-7,0,shut)+Math.sin(Math.PI*span(p,.42,.5))*1.4}deg)`;
  l.style.transform=`translateY(${(1-shut)*h*.75}px)`;rt.style.transform=`translateX(${(1-shut)*far}px)`;
  lb.style.transform=`translateY(${-(1-drop)*70}px)`;lb.style.opacity=drop;
- const [n,t]=$('sp').children[1].children;n.textContent=gbp(Math.round(mix(42,190,up)));const s=up<.02?'Ridge Sentinel, ungraded':up>.98?'The same card in a PSA 10':'Same card, now graded';if(t.textContent!==s)t.textContent=s});
+ const [n,t]=$('sp').children[1].children;n.textContent=usd(mix(GR.raw,GR.ten,up));const s=up<.02?'Manga Luffy OP05-119, ungraded':up>.98?'The same card in a PSA 10':'Same card, now graded';if(t.textContent!==s)t.textContent=s});
 
 /* newsletter: each fold swings open as it comes up the screen */
 add('issue',r=>r.top,(y,r,el)=>[...el.children].forEach((f,i)=>{if(!i)return;const t=calm.matches?1:land(span(innerHeight*.99-(y+f.offsetTop),0,innerHeight*.42));f.style.transform=t<1?`rotateX(${(i%2?-1:1)*(1-t)*86}deg)`:'';f.style.setProperty('--sh',((1-t)*.6).toFixed(3))}));
@@ -634,18 +648,19 @@ new ResizeObserver(fits).observe(document.body.querySelector('main'));addEventLi
 requestAnimationFrame(run);
 
 /* ---------- pages ---------- */
-const views=['home','services','market','newsletter','community','sources','assistant','pricing'];
-const go=()=>{const h=location.hash.slice(1),v=views.includes(h)?h:'home';views.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
+const views=['home','services','market','sealed','newsletter','community','sources','assistant','pricing'];
+const go=()=>{const h=location.hash.slice(1),v=views.includes(h)?h:h.startsWith('sealed-')?'sealed':'home';document.body.classList.toggle('in-hub',v==='sealed');views.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
  $('nav').querySelectorAll('a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- $('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false);$('fab').style.display=v==='assistant'?'none':'';fits();route();scrollTo(0,0);if(v==='assistant')$('log').scrollTop=1e9};
+ $('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false);$('fab').style.display=v==='assistant'?'none':'';fits();route();if(v!=='sealed')scrollTo(0,0);if(v==='assistant')$('log').scrollTop=1e9};
 addEventListener('hashchange',go);
 $('burger').onclick=()=>$('burger').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
 
 /* keep choices, chat and typed text when a new version loads */
 const ids=['mail-home','mail-news','q'],hot=window.claude?.hot;
-hot?.snapshot?.(()=>({...st,msgs:st.msgs.at(-1)?.role==='user'?st.msgs.slice(0,-1):st.msgs,range,floor,cap:cap===Infinity?0:cap,chan,ftype,f:ids.map(i=>$(i).value)}));
-const start=(d={})=>{st={prem:!!d.prem,bill:d.bill==='y'?'y':'m',msgs:Array.isArray(d.msgs)?d.msgs:[]};range=d.range||7;floor=d.floor||0;cap=d.cap||Infinity;chan=d.chan||'All';ftype=d.ftype||'Everything';d.f?.forEach((v,i)=>{if(v)$(ids[i]).value=v});market();tier();bill();draw();go()};
+hot?.snapshot?.(()=>({...st,msgs:st.msgs.at(-1)?.role==='user'?st.msgs.slice(0,-1):st.msgs,range,floor,cap:cap===Infinity?0:cap,chan,ftype,mgame,f:ids.map(i=>$(i).value)}));
+const start=(d={})=>{st={prem:!!d.prem,bill:d.bill==='y'?'y':'m',msgs:Array.isArray(d.msgs)?d.msgs:[]};range=d.range===30?30:7;mgame=GS.includes(d.mgame)?d.mgame:'All games';floor=d.floor||0;cap=d.cap||Infinity;chan=d.chan||'All';ftype=GS.includes(d.ftype)?d.ftype:'Everything';d.f?.forEach((v,i)=>{if(v)$(ids[i]).value=v});refresh();bill();draw();go()};
 start();
 hot?.ready?hot.ready(d=>{if(d&&Object.keys(d).length)start(d)}):hot?.data&&start(hot.data);
 }
-</script></body></html>
+</script>
+<script type="module" src="sealed/app.js"></script></body></html>
