@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { decide } from '../../sealed/rule.js';
+const base = { kind: 'sealed', price: 200, chg30: 3, chg90: 12, lowGap: 1, moves: 0.9, released: '2025-12-01', asOf: '2026-12-24' };
+const call = (o) => decide({ ...base, ...o }).call;
+test('buy', () => assert.equal(call({}), 'buy'));
+test('grails never get a buy', () => assert.equal(call({ kind: 'grail', price: 900 }), 'hold'));
+test('rising supply turns a buy into a hold', () => assert.equal(call({ supply30: 15 }), 'hold'));
+test('sell', () => assert.equal(call({ chg30: -4, chg90: -9, lowGap: -12 }), 'sell'));
+test('sell with fast-shrinking stock is a hold', () => assert.equal(call({ chg30: -4, chg90: -9, lowGap: -12, supply30: -20, demand: 30 }), 'hold'));
+test('overpriced listing is a hold', () => assert.equal(call({ lowGap: 40 }), 'hold'));
+test('flat price is ignored', () => assert.equal(call({ chg30: 0, chg90: 0 }), 'ignore'));
+test('cheap or rarely traded is ignored', () => { assert.equal(call({ price: 20 }), 'ignore'); assert.equal(call({ moves: 0.2 }), 'ignore'); });
+test('missing input gives no call', () => assert.equal(call({ chg90: null }), 'none'));
+test('unknown release date cannot be a buy', () => assert.equal(call({ released: null }), 'hold'));

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8">
 <title>tcginvest.ai website preview</title>
-<meta name="claude:search" content="Clickable preview of the tcginvest.ai website, a trading card investing subscription. Shows prices and price movement for sixteen well-known Pokémon, One Piece, Riftbound and Magic: The Gathering cards. The front page opens with a scroll scene where the One Piece OP05-119 manga rare Luffy rides its own price line, then a feed of price moves by game. Also services, card market, sample newsletter, community, card site directory, AI chatbot and pricing. Black, gold and white. Community posts and plan prices are samples.">
+<meta name="claude:search" content="Clickable preview of tcginvest.ai, a trading card investing subscription. Prices and movement for sixteen Pokémon, One Piece, Riftbound and Magic: The Gathering cards. A sealed hub covers 242 booster boxes and other sealed products: price gaps between TCGplayer and Cardmarket after costs, a screener, supply and demand, compare and track record. Also services, sample newsletter, community, card site directory, AI chatbot and pricing. Black, gold and white. Community posts and plan prices are samples.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600&display=swap">
 <script>document.documentElement.classList.add("js")</script>
@@ -236,13 +236,14 @@ nav.open{display:flex}nav a:not(.btn){font:500 var(--t5)/1.1 Lora,Georgia,serif;
 footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{padding-bottom:100px}}
 .deck.flat .pan{position:static}
 @media(prefers-reduced-motion:reduce){.js [data-r]{opacity:1;transform:none;transition:none}}
-</style></head><body>
+</style>
+<link rel="stylesheet" href="sealed/sealed.css"></head><body>
 <div class="strip"><span><b>Website preview</b></span>
 <div class="row"><div class="seg" id="tier"><button type="button" data-p="0" aria-pressed="true">Free</button><button type="button" data-p="1" aria-pressed="false">Premium</button></div></div></div>
 <header>
 <a class="logo" href="#home" aria-label="tcginvest.ai home"><svg viewBox="0 0 940 900" aria-hidden="true"><path fill="#C98A00" d="M166 197L256 760Q270 828 335 823L440 809L325 862Q286 874 266 828L33 300Q17 262 58 244Z"/><path fill="#FFF" d="M389 101L330 680Q326 745 392 754L480 767L330 792Q292 797 285 750L195 180Q189 132 238 124Z"/><path fill="#FFC021" fill-rule="evenodd" d="M471 53L865 95Q910 101 905 145L846 725Q840 773 795 770L400 725Q354 719 360 673L421 93Q426 49 471 53ZM436 547L492 595L576 493L655 585L752 408L815 438L803 233L627 337L683 370L644 445L576 372Z"/></svg><span>tcginvest<i>.</i>ai</span></a>
 <button type="button" class="btn line" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav"><a href="#home">Feed</a><a href="#services">Services</a><a href="#market">Market</a><a href="#newsletter">Newsletter</a><a href="#community">Community</a><a href="#sources">Sources</a><a href="#assistant">Chatbot</a><a class="btn" href="#pricing">Pricing</a></nav>
+<nav id="nav"><a href="#home">Feed</a><a href="#services">Services</a><a href="#market">Market</a><a href="#sealed">Sealed</a><a href="#newsletter">Newsletter</a><a href="#community">Community</a><a href="#sources">Sources</a><a href="#assistant">Chatbot</a><a class="btn" href="#pricing">Pricing</a></nav>
 </header>
 <main>
 
@@ -275,6 +276,8 @@ footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{
 <div class="band two top"><div><h3 style="font-size:var(--t5)">What the grade is worth</h3><p class="lead">The same card, ungraded and in a top grade. A big gap can make grading worth the fee, if the card is good enough to earn the 10.</p><p class="small" style="margin-top:16px">In US dollars, from the TCGGraph graded index on 22 December 2026. Few graded copies sell, so treat these as a guide.</p></div><div class="grade" id="grade"></div></div>
 <div class="band gold"><div class="head"><div><h2>Top 10 rises, 30 days</h2><p class="lead" id="tentext"></p></div></div><div class="ten" id="ten"></div></div>
 </section>
+
+<section id="v-sealed"><div id="hub"></div></section>
 
 <section id="v-newsletter">
 <div class="band two top"><div><h1>The weekly newsletter</h1><p class="lead">One email a week with the price moves, the news behind them and the releases ahead</p><form class="mail" id="f-news"><input id="mail-news" type="email" required autocomplete="email" aria-label="Email address" placeholder="Email address"><button class="btn">Get the newsletter</button></form><p class="small" style="margin-top:16px">Free members get the short edition. Premium members get the full issue.</p></div>
@@ -311,7 +314,7 @@ footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{
 </section>
 </main>
 <footer class="band"><div><p class="small">General information, not financial advice. Card prices can go down as well as up.</p></div>
-<ul><li><a href="#home">Feed</a></li><li><a href="#services">Services</a></li><li><a href="#market">Market</a></li><li><a href="#newsletter">Newsletter</a></li></ul><ul><li><a href="#community">Community</a></li><li><a href="#sources">Sources</a></li><li><a href="#pricing">Pricing</a></li></ul></footer>
+<ul><li><a href="#home">Feed</a></li><li><a href="#services">Services</a></li><li><a href="#market">Market</a></li><li><a href="#sealed">Sealed hub</a></li><li><a href="#newsletter">Newsletter</a></li></ul><ul><li><a href="#community">Community</a></li><li><a href="#sources">Sources</a></li><li><a href="#pricing">Pricing</a></li></ul></footer>
 <div class="wm" aria-hidden="true"><span id="wm">tcginvest<i>.</i>ai</span></div>
 <a id="fab" href="#assistant" aria-label="Open the chatbot"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 7h22a9 9 0 0 1 9 9v10a9 9 0 0 1-9 9H25l-9 8v-8h-3a9 9 0 0 1-9-9V16a9 9 0 0 1 9-9zM15 21h.1M24 21h.1M33 21h.1"/></svg></a>
 <dialog id="dlg" aria-labelledby="dt"><form id="f-join"><h2 id="dt" style="font-size:var(--t5)"></h2><p class="soft" style="color:#4d4d4d" id="dd"></p><label id="dl">Email address<input id="mail-join" type="email" required autocomplete="email" placeholder="you@example.com"></label><div class="row"><button class="btn" id="dgo"></button><button type="button" class="btn line" id="dx">Close</button></div></form></dialog>
@@ -645,10 +648,10 @@ new ResizeObserver(fits).observe(document.body.querySelector('main'));addEventLi
 requestAnimationFrame(run);
 
 /* ---------- pages ---------- */
-const views=['home','services','market','newsletter','community','sources','assistant','pricing'];
-const go=()=>{const h=location.hash.slice(1),v=views.includes(h)?h:'home';views.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
+const views=['home','services','market','sealed','newsletter','community','sources','assistant','pricing'];
+const go=()=>{const h=location.hash.slice(1),v=views.includes(h)?h:h.startsWith('sealed-')?'sealed':'home';document.body.classList.toggle('in-hub',v==='sealed');views.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
  $('nav').querySelectorAll('a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- $('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false);$('fab').style.display=v==='assistant'?'none':'';fits();route();scrollTo(0,0);if(v==='assistant')$('log').scrollTop=1e9};
+ $('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false);$('fab').style.display=v==='assistant'?'none':'';fits();route();if(v!=='sealed')scrollTo(0,0);if(v==='assistant')$('log').scrollTop=1e9};
 addEventListener('hashchange',go);
 $('burger').onclick=()=>$('burger').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
 
@@ -659,4 +662,5 @@ const start=(d={})=>{st={prem:!!d.prem,bill:d.bill==='y'?'y':'m',msgs:Array.isAr
 start();
 hot?.ready?hot.ready(d=>{if(d&&Object.keys(d).length)start(d)}):hot?.data&&start(hot.data);
 }
-</script></body></html>
+</script>
+<script type="module" src="sealed/app.js"></script></body></html>
