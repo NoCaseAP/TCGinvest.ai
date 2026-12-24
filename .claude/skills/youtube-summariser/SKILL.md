@@ -16,7 +16,9 @@ This is [JimmySadek/video-fetcher-to-markdown](https://github.com/JimmySadek/vid
 
 ## In this cloud environment
 
-- When added on 24 Dec 2026, www.youtube.com was blocked by the network settings, and the scripts had not been run here. Even once it is allowed, YouTube often refuses cloud servers; report that plainly and do not retry in a loop.
+- Tested 24 Dec 2026: captions with timestamps from a YouTube link, frames from a local video file, and the upstream tests all work. `www.youtube.com` is allowed in the network settings. YouTube can still refuse cloud servers; report that plainly and do not retry in a loop.
+- Looking at the screen of a YouTube video from its link needs googlevideo.com, which is not allowed here. Ask for the video file instead; `fetch_visuals.py` works on files.
+- yt-dlp warnings about a JavaScript runtime or `manifest.googlevideo.com` do not affect captions.
 - If the link cannot be read, ask the user to paste the transcript (on YouTube: open the description, then "Show transcript") or attach the video file.
 - Install dependencies in a virtual environment outside the repository: `requirements.txt`, plus `yt-dlp` for on-screen frames and other sites.
 - `fetch_media.py` needs a Whisper tool. For speech in an attached file, `../reel-remix/speech_here.py transcribe` is an alternative (English only).
