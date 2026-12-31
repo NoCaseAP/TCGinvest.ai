@@ -734,7 +734,7 @@
     "riftbound",
     "magic"
    ],
-   "text": "In the UK, Capital Gains Tax can apply when you sell a personal possession for £6,000 or more at a gain. The yearly tax-free gain is £3,000 in 2026 to 2027. Someone buying cards to resell may be trading, which is taxed differently.",
+   "text": "In the UK, Capital Gains Tax can apply when you sell a personal possession for more than £6,000 at a gain. The yearly tax-free gain is £3,000 in 2026 to 2027. Someone buying cards to resell may be trading, which is taxed differently.",
    "asOf": "2026-12-31",
    "checked": "2026-12-31",
    "recheckBy": "2027-04-06",
@@ -744,6 +744,11 @@
     "chatbot"
    ],
    "sources": [
+    {
+     "name": "HMRC helpsheet HS293",
+     "url": "https://www.gov.uk/government/publications/chattels-and-capital-gains-tax-hs293-self-assessment-helpsheet/personal-possessions-and-capital-gains-tax-2025-hs293",
+     "kind": "official"
+    },
     {
      "name": "GOV.UK, personal possessions",
      "url": "https://www.gov.uk/capital-gains-tax-personal-possessions/what-you-pay-it-on",
