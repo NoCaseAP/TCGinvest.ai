@@ -1,0 +1,797 @@
+{
+ "updated": "2026-12-31",
+ "facts": [
+  {
+   "id": "release-pokemon-flowing-fists",
+   "topic": "releases",
+   "games": [
+    "pokemon"
+   ],
+   "text": "The next English Pokémon set, Mega Evolution: Flowing Fists, is out on 6 February 2027. It has more than 110 cards.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-02-06",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "ICv2",
+     "url": "https://icv2.com/articles/news/view/63927/the-pokemon-company-announced-mega-evolution-flowing-fists",
+     "kind": "report"
+    },
+    {
+     "name": "Game Rant",
+     "url": "https://gamerant.com/pokemon-tcg-release-flowing-fists-saturday/",
+     "kind": "report"
+    }
+   ],
+   "note": "Pokemon.com's own page names the same date in its title but blocks automated reading."
+  },
+  {
+   "id": "release-one-piece-eb06",
+   "topic": "releases",
+   "games": [
+    "one-piece"
+   ],
+   "text": "One Piece extra booster EB-06 East Blue is out in English on 29 January 2027, at $4.99 a pack.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-01-29",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Bandai, EB-06",
+     "url": "https://en.onepiece-cardgame.com/products/eb06.html",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "release-one-piece-op19",
+   "topic": "releases",
+   "games": [
+    "one-piece"
+   ],
+   "text": "One Piece booster OP-19 Come In, World is out in English on 5 March 2027, with pre-release from 26 February, at $4.99 a pack.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-02-26",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Bandai, OP-19",
+     "url": "https://en.onepiece-cardgame.com/products/op19.html",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "release-riftbound-legacy",
+   "topic": "releases",
+   "games": [
+    "riftbound"
+   ],
+   "text": "The next Riftbound set, Legacy, is out on 29 January 2027. From this set, each pack swaps one common for a legend or battlefield card.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-01-29",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Riot, products and sets into 2027",
+     "url": "https://playriftbound.com/en-us/news/announcements/products-and-sets-into-2027/",
+     "kind": "official"
+    },
+    {
+     "name": "Riot, Riftbound roadmap",
+     "url": "https://playriftbound.com/en-us/news/announcements/august-2026-roadmap/",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "release-riftbound-reckoning",
+   "topic": "releases",
+   "games": [
+    "riftbound"
+   ],
+   "text": "Riot has given two dates for the Riftbound set The Reckoning: 30 April and 30 June 2027. The June date is on the page updated more recently.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-02-28",
+   "confidence": "disputed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Riot, products and sets into 2027",
+     "url": "https://playriftbound.com/en-us/news/announcements/products-and-sets-into-2027/",
+     "kind": "official"
+    },
+    {
+     "name": "Riot, Riftbound roadmap",
+     "url": "https://playriftbound.com/en-us/news/announcements/august-2026-roadmap/",
+     "kind": "official"
+    }
+   ],
+   "note": "Announcement of 3 August 2026 says 30 April. Roadmap, last updated 26 October 2026, says 30 June."
+  },
+  {
+   "id": "release-magic-nauctis",
+   "topic": "releases",
+   "games": [
+    "magic"
+   ],
+   "text": "The next Magic set, Nauctis: The Sunken Realm, is out on 5 February 2027.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-02-05",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Wizards of the Coast, 2027 sets",
+     "url": "https://magic.wizards.com/en/news/announcements/everything-announced-for-the-magic-multiverse-in-2027",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "release-magic-darkhold",
+   "topic": "releases",
+   "games": [
+    "magic"
+   ],
+   "text": "Magic's Marvel: Darkhold Destiny set is out on 9 April 2027.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-04-09",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Wizards of the Coast, Darkhold Destiny",
+     "url": "https://magic.wizards.com/en/news/announcements/marvel-darkhold-destiny-emerges-april-2027",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "release-magic-later-2027",
+   "topic": "releases",
+   "games": [
+    "magic"
+   ],
+   "text": "Later in 2027 Magic has Kamigawa: Titanbreach on 4 June and Zhalfir on 1 October.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-06-04",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Wizards of the Coast, 2027 sets",
+     "url": "https://magic.wizards.com/en/news/announcements/everything-announced-for-the-magic-multiverse-in-2027",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "psa-entry-prices",
+   "topic": "grading",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "PSA's cheapest grading is Bulk at $31.99 a card, for Collectors Club members, with at least 15 cards per order and at most 50 a month. Value is $39.99 and Standard is $59.99.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-01-31",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "PSA trading card grading prices",
+     "url": "https://www.psacard.com/services/tradingcardgrading",
+     "kind": "official"
+    },
+    {
+     "name": "PSA, Bulk returns",
+     "url": "https://www.psacard.com/articles/articleview/15785/bulk-grading-returns",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "psa-wait-times",
+   "topic": "grading",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "PSA estimates 90 to 110 business days for Bulk, 75 to 85 for Value and 60 to 70 for Standard. These are estimates, not promises.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-01-14",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "PSA trading card grading prices",
+     "url": "https://www.psacard.com/services/tradingcardgrading",
+     "kind": "official"
+    }
+   ],
+   "note": "Several December articles still give the longer October estimates."
+  },
+  {
+   "id": "psa-backlog",
+   "topic": "grading",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "PSA had about 6.1 million cards waiting to be graded on 17 November 2026, roughly half its July peak of 12.4 million.",
+   "asOf": "2026-11-17",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-01-14",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "GEM backlog tracker",
+     "url": "https://gemtcg.app/psa-backlog",
+     "kind": "tracker"
+    },
+    {
+     "name": "Baseball America",
+     "url": "https://www.baseballamerica.com/stories/psa-ends-card-grading-shutdown-opens-bulk-value-tier/",
+     "kind": "report"
+    }
+   ]
+  },
+  {
+   "id": "cgc-entry-prices",
+   "topic": "grading",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "CGC grading starts at $17 a card for Bulk, with at least 25 cards, or $20 for Economy.",
+   "asOf": "2026-12-30",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-01-31",
+   "confidence": "reported",
+   "use": [
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Grading Times price comparison",
+     "url": "https://gradingtimes.com/prices",
+     "kind": "tracker"
+    }
+   ],
+   "note": "CGC's own January 2026 notice gave $15 and $18. The current figures come from one comparison site, so check CGC's price page before quoting them on the website."
+  },
+  {
+   "id": "grading-volume",
+   "topic": "grading",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "Graders handled about 3.8 million cards in November 2026, 70% more than a year earlier. PSA did 2.65 million and CGC 911,000. The totals include sports cards.",
+   "asOf": "2026-11-30",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-01-10",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "GemRate November 2026 recap",
+     "url": "https://www.gemrate.com/november-2026-recap",
+     "kind": "tracker"
+    },
+    {
+     "name": "tcg.news",
+     "url": "https://tcg.news/news/gemrate-november-2026-grading-recap-3-80m-cards-graded-down-6-from-october-and",
+     "kind": "report"
+    }
+   ]
+  },
+  {
+   "id": "fake-submissions",
+   "topic": "grading",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "PSA says it stopped more than $200 million of fake and altered collectibles before they were graded. Fake Pokémon submissions rose 125% in a year.",
+   "asOf": "2026-05-08",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-05-31",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "SI Collectibles on PSA's fraud report",
+     "url": "https://www.si.com/collectibles/psa-report-reveals-200m-fake-cards",
+     "kind": "report"
+    }
+   ],
+   "note": "The $200 million covers all collectibles, sports included."
+  },
+  {
+   "id": "magic-revenue",
+   "topic": "demand",
+   "games": [
+    "magic"
+   ],
+   "text": "Magic brought in $616.1 million between July and September 2026, up 34% on a year earlier and its first quarter above $600 million.",
+   "asOf": "2026-09-30",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-02-28",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Hasbro Q3 2026 results, SEC filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000058/exhibit991q32026.htm",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "pokemon-print-run",
+   "topic": "supply",
+   "games": [
+    "pokemon"
+   ],
+   "text": "About 10 billion Pokémon cards were printed in the year to March 2026, taking the total to more than 85 billion.",
+   "asOf": "2026-03-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-06-30",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "PokéBeach",
+     "url": "https://www.pokebeach.com/2026/05/pokemon-tcg-printed-10-billion-cards-in-2025-as-overwhelming-demand-outpaced-production-capacity",
+     "kind": "report"
+    },
+    {
+     "name": "PokéGuardian",
+     "url": "https://www.pokeguardian.com/3191786_pokemon-cards-continue-strong-sales-as-total-production-hits-85-billion",
+     "kind": "report"
+    }
+   ]
+  },
+  {
+   "id": "tcgplayer-billion",
+   "topic": "demand",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "TCGplayer passed $1 billion of sales in 12 months for the first time, and has opened seller sign-up in the UK.",
+   "asOf": "2026-10-29",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-02-28",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "eBay Q3 2026 earnings call transcript, Motley Fool",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/ebay-ebay-q3-2026-earnings-call-transcript/",
+     "kind": "report"
+    }
+   ],
+   "note": "From the transcript of eBay's own earnings call."
+  },
+  {
+   "id": "ebay-outlook",
+   "topic": "demand",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "eBay says trading card sales kept growing strongly in the summer of 2026, but it expects its overall growth to slow in 2027.",
+   "asOf": "2026-10-29",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-02-28",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "eBay Q3 2026 earnings call transcript, Motley Fool",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/ebay-ebay-q3-2026-earnings-call-transcript/",
+     "kind": "report"
+    }
+   ],
+   "note": "The 2027 comment is about eBay's growth as a whole, not cards alone."
+  },
+  {
+   "id": "one-piece-tcgplayer",
+   "topic": "demand",
+   "games": [
+    "one-piece"
+   ],
+   "text": "One Piece has outsold Yu-Gi-Oh! by value on TCGplayer for four quarters in a row, as of September 2026.",
+   "asOf": "2026-09-30",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-02-28",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Card Gamer on eBay's 2026 report",
+     "url": "https://cardgamer.com/features/ebay-collected-2026-report/",
+     "kind": "report"
+    }
+   ]
+  },
+  {
+   "id": "pokemon-index",
+   "topic": "prices",
+   "games": [
+    "pokemon"
+   ],
+   "text": "In the 30 days to 29 December 2026, Double Holo's index of older Pokémon cards rose 11.5%, while its index of the dearest modern cards fell 2.0% and modern sealed fell 2.3%.",
+   "asOf": "2026-12-29",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-01-07",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Double Holo Research",
+     "url": "https://doubleholo.com/pokemon-card-prices-today",
+     "kind": "tracker"
+    },
+    {
+     "name": "Double Holo method and licence",
+     "url": "https://doubleholo.com/pokemon-market/methodology",
+     "kind": "tracker"
+    }
+   ],
+   "note": "Index changes are licensed CC BY 4.0. Show the credit: Source: Double Holo Research, doubleholo.com/pokemon-market. Its card prices are not licensed."
+  },
+  {
+   "id": "record-pokemon",
+   "topic": "records",
+   "games": [
+    "pokemon"
+   ],
+   "text": "The most expensive Pokémon card sold at auction is a PSA 10 Pikachu Illustrator: $16,492,000 at Goldin in February 2026.",
+   "asOf": "2026-02-16",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-06-30",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Guinness World Records",
+     "url": "https://www.guinnessworldrecords.com/world-records/452634-most-expensive-pokemon-trading-card-sold-at-auction",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "record-sealed-pokemon",
+   "topic": "records",
+   "games": [
+    "pokemon"
+   ],
+   "text": "A sealed 1st Edition Base Set booster box sold for $1,171,200 at Goldin on 29 November 2026, a record for sealed Pokémon.",
+   "asOf": "2026-11-29",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-06-30",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "ICv2 on Goldin's Fall TCG auction",
+     "url": "https://icv2.com/articles/news/view/63988/rare-pokemon-tcg-magic-the-gathering-cards-sell-eye-popping-numbers",
+     "kind": "report"
+    },
+    {
+     "name": "SI Collectibles, week to 5 December 2026",
+     "url": "https://www.si.com/collectibles/a-rare-cgc-squirtle-leads-epic-8-7-million-week-in-pokemon-sales",
+     "kind": "report"
+    }
+   ]
+  },
+  {
+   "id": "record-one-piece",
+   "topic": "records",
+   "games": [
+    "one-piece"
+   ],
+   "text": "The highest One Piece auction-house sale we found is $713,700, for a 2024 Chinese championship Luffy trophy card at Goldin in August 2026.",
+   "asOf": "2026-08-10",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-03-31",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "ICv2 on Goldin's Summer TCG auction",
+     "url": "https://icv2.com/articles/news/view/63087/goldin-summer-tcg-elite-auction-rakes-over-18-million",
+     "kind": "report"
+    },
+    {
+     "name": "TCG Valuer",
+     "url": "https://tcgvaluer.com/most-expensive-one-piece-cards/",
+     "kind": "report"
+    }
+   ],
+   "note": "A $1,000,100 eBay listing of 23 December 2026 is higher, but payment has not been confirmed. Do not call it a record."
+  },
+  {
+   "id": "record-magic",
+   "topic": "records",
+   "games": [
+    "magic"
+   ],
+   "text": "The highest Magic price we found is $3 million, paid privately in 2024 for an Alpha Black Lotus graded CGC Pristine 10. The highest at auction is about $2.2 million, for a PSA 10 copy at Goldin in September 2026.",
+   "asOf": "2026-09-21",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-06-30",
+   "confidence": "reported",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "CGC Cards",
+     "url": "https://cgccards.com/news/article/12859",
+     "kind": "official"
+    },
+    {
+     "name": "Draftsim",
+     "url": "https://draftsim.com/mtg-alpha-black-lotus-sale-2026/",
+     "kind": "report"
+    }
+   ]
+  },
+  {
+   "id": "fee-tcgplayer",
+   "topic": "costs",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "A standard TCGplayer seller pays 10.75% commission, capped at $75 per product, plus 2.5% and $0.30 for payment. International orders pay 3.5% and $0.30.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-03-31",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "TCGplayer fees",
+     "url": "https://help.tcgplayer.com/hc/en-us/articles/201357836-Fees",
+     "kind": "official"
+    }
+   ]
+  },
+  {
+   "id": "fee-ebay-uk-private",
+   "topic": "costs",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "UK private sellers pay eBay no selling fee on cards. The buyer pays instead: 10p plus 7% up to £20, 4% from £20 to £300 and 2% from £300 to £4,000.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-03-31",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "eBay UK, buyer protection",
+     "url": "https://www.ebay.co.uk/help/selling/selling/pricing-items/buyer-protection-information-sellers?id=5595",
+     "kind": "official"
+    },
+    {
+     "name": "eBay UK, private seller fees",
+     "url": "https://www.ebay.co.uk/help/selling-fees/selling/selling-fees?id=4822",
+     "kind": "official"
+    }
+   ],
+   "note": "Overseas delivery and optional listing upgrades can still cost the seller."
+  },
+  {
+   "id": "fee-cardmarket",
+   "topic": "costs",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "Cardmarket sellers pay about 5% commission on single cards.",
+   "asOf": "2026-12-28",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-03-31",
+   "confidence": "reported",
+   "use": [
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "Restock",
+     "url": "https://restock.gg/blog/cardmarket-vs-cardtrader-for-sellers",
+     "kind": "report"
+    },
+    {
+     "name": "TCG PriceTracker",
+     "url": "https://tcg-pricetracker.com/en/blog/cardmarket-fees",
+     "kind": "report"
+    }
+   ],
+   "note": "Cardmarket's own fee table blocks automated reading. Check it by hand before showing this on the website."
+  },
+  {
+   "id": "tax-uk-possessions",
+   "topic": "tax",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "In the UK, Capital Gains Tax can apply when you sell a personal possession for £6,000 or more at a gain. The yearly tax-free gain is £3,000 in 2026 to 2027. Someone buying cards to resell may be trading, which is taxed differently.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-04-06",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "GOV.UK, personal possessions",
+     "url": "https://www.gov.uk/capital-gains-tax-personal-possessions/what-you-pay-it-on",
+     "kind": "official"
+    },
+    {
+     "name": "GOV.UK, rates and allowances",
+     "url": "https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances",
+     "kind": "official"
+    },
+    {
+     "name": "GOV.UK, selling online",
+     "url": "https://www.gov.uk/guidance/selling-goods-or-services-on-a-digital-platform",
+     "kind": "official"
+    }
+   ],
+   "note": "General information, not tax advice. Say so whenever this is shown."
+  },
+  {
+   "id": "tax-uk-platforms",
+   "topic": "tax",
+   "games": [
+    "pokemon",
+    "one-piece",
+    "riftbound",
+    "magic"
+   ],
+   "text": "Online marketplaces report a UK seller to HMRC once they make 30 or more sales, or take 2,000 euros (about £1,700) or more, in a calendar year. Being reported does not by itself mean tax is due.",
+   "asOf": "2026-12-31",
+   "checked": "2026-12-31",
+   "recheckBy": "2027-04-06",
+   "confidence": "confirmed",
+   "use": [
+    "website",
+    "chatbot"
+   ],
+   "sources": [
+    {
+     "name": "GOV.UK, selling online",
+     "url": "https://www.gov.uk/guidance/selling-goods-or-services-on-a-digital-platform",
+     "kind": "official"
+    }
+   ],
+   "note": "General information, not tax advice."
+  }
+ ]
+}
