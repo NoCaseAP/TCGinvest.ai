@@ -16,7 +16,7 @@ This repository is public. Do not put card prices or `breadth.py` results in it:
 - `text`: one or two sentences, ready to show.
 - `asOf`: the date the figure was true. `checked`: the day we read the source. `recheckBy`: after this day the chatbot stops using it.
 - `confidence`: `confirmed` means the organisation's own page or filing was read. `reported` means someone else reported it. `disputed` means sources disagree, and `note` says how.
-- `use`: `website`, `chatbot` or both. Facts for the chatbot alone still need checking by hand before they go on a page.
+- `use`: `website`, `chatbot` or both. An empty list holds a fact back until someone has checked it by hand.
 - `note`: limits, or a credit that must be shown.
 
 On the website, show the date and a link to the source beside each fact, and hide any fact past its `recheckBy`.

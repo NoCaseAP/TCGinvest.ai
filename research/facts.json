@@ -305,9 +305,7 @@
    "checked": "2026-12-31",
    "recheckBy": "2027-01-31",
    "confidence": "reported",
-   "use": [
-    "chatbot"
-   ],
+   "use": [],
    "sources": [
     {
      "name": "Grading Times price comparison",
@@ -712,9 +710,7 @@
    "checked": "2026-12-31",
    "recheckBy": "2027-03-31",
    "confidence": "reported",
-   "use": [
-    "chatbot"
-   ],
+   "use": [],
    "sources": [
     {
      "name": "Restock",

@@ -30,8 +30,8 @@ def problems(fact):
         out.append("unknown topic")
     if not fact.get("games") or set(fact["games"]) - GAMES:
         out.append("unknown game")
-    if not fact.get("use") or set(fact["use"]) - {"website", "chatbot"}:
-        out.append("use must be website, chatbot or both")
+    if not isinstance(fact.get("use"), list) or set(fact["use"]) - {"website", "chatbot"}:
+        out.append("use must list website, chatbot, both or neither")
     sources = fact.get("sources") or []
     if not sources:
         out.append("no source")
@@ -69,6 +69,9 @@ def main():
         lines.append(f"- {f['text']}{note} (as of {f['asOf']}; source: {f['sources'][0]['name']}){flag}")
     (HERE / "chatbot.txt").write_text("\n".join(lines) + "\n")
     print(f"{len(facts)} facts passed. {len(live)} in chatbot.txt.")
+    held = [f["id"] for f in facts if not f["use"]]
+    if held:
+        print("Held back until checked by hand: " + ", ".join(held))
     if late:
         print("Past their recheck date, left out: " + ", ".join(late))
 
