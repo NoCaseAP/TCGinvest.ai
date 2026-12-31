@@ -58,7 +58,7 @@ main>section{display:none}main>section.on{display:block}
 #read{opacity:0;pointer-events:none}#read b{display:block;font:500 var(--t8)/.95 Lora,Georgia,serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums lining-nums;margin:8px 0 12px -.04em}
 #read p:first-child{font-size:var(--t3);font-weight:500}
 #skip{position:absolute;left:50%;bottom:66px;translate:-50% 0;background:#000;border-color:#555;color:#fff;white-space:nowrap}#skip:hover{background:#2c2c2c}
-@media(max-height:560px){.say .lead{display:none}}
+@media(max-height:560px){.say .lead,#hi .lead,#read .small{display:none}#hand #hi h1{max-width:none}#hand #hi .row{margin-top:16px}#hi{padding-top:16px}}
 .real{padding-block:clamp(36px,4vw,64px) clamp(56px,7vw,100px)}
 .meta2{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:16px;font-size:14px;max-width:none}
 .mkts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(20px,4vw,56px);margin-top:clamp(28px,4vw,52px)}
@@ -155,7 +155,7 @@ main>section{display:none}main>section.on{display:block}
 /* market */
 .mk{display:grid;grid-template-columns:64px minmax(0,1.5fr) minmax(80px,1fr) 92px 92px;gap:20px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
 .mk>svg:first-child{width:64px;height:90px;display:block}.ten .chg{display:block;margin-top:4px;text-align:left}.gold .chg{--upc:#064D25;--dn:#8A0B12}
-.mk b{font:500 var(--t3)/1.2 Lora,Georgia,serif;display:block}
+.mk .lock{width:64px;height:90px;padding:0}.mk .lock svg{width:24px;height:24px}.mk b{font:500 var(--t3)/1.2 Lora,Georgia,serif;display:block}
 .mk .sp{width:100%;height:44px}.sp path{fill:none;stroke:currentColor;stroke-width:2;vector-effect:non-scaling-stroke}
 .num{text-align:right;font-variant-numeric:tabular-nums;font-weight:500;font-size:var(--t3)}
 .chg{--dn:#C4121B;--upc:#0A7A3A;justify-self:end;color:var(--dn);font-weight:500;font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -216,11 +216,14 @@ footer{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0
 footer ul a{display:inline-block;padding:8px 0;text-decoration:none}footer ul a:hover{color:var(--gold)}
 .wm{padding:0 max(16px,4vw) 40px;overflow:hidden}#wm{display:inline-block;white-space:nowrap;font:500 12vw/1.15 Lora,Georgia,serif;letter-spacing:-.045em}#wm i{font-style:normal;color:var(--gold)}
 #fab{position:fixed;right:16px;bottom:16px;z-index:6;width:60px;height:60px;border-radius:16px;background:var(--gold);display:grid;place-items:center;border:2px solid #000}
-#fab svg{width:32px;height:32px}#fab path{fill:none;stroke:#000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+/* the floating chat button shows only where the page has a free margin for it; elsewhere the header has the chat link */
+#hchat{display:none;width:44px;height:44px;border-radius:10px;background:var(--gold);place-items:center;flex:none;margin-left:auto}#hchat svg{width:26px;height:26px}
+@media(max-width:1339px){#fab{display:none}}
+#fab svg{width:32px;height:32px}#fab path,#hchat path{fill:none;stroke:#000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 dialog{border:0;border-radius:16px;padding:28px;width:min(440px,calc(100vw - 32px));background:#fff;color:#000;color-scheme:light}
 dialog::backdrop{background:#000b}dialog form{display:grid;gap:16px}dialog .btn{background:#000;color:#fff;border-color:#000}dialog .btn.line{background:none;color:#000}dialog label{font-weight:500;display:grid;gap:8px}
 @media(max-width:960px){
-#burger{display:inline-flex;min-height:44px;padding:8px 16px}
+#hchat{display:grid}header{gap:12px}#burger{display:inline-flex;min-height:44px;padding:8px 16px}
 nav{display:none;position:absolute;top:100%;left:0;right:0;height:calc(100svh - 64px);overflow-y:auto;background:#000;flex-direction:column;align-items:stretch;padding:12px 16px 28px}
 nav.open{display:flex}nav a:not(.btn){font:500 var(--t5)/1.1 Lora,Georgia,serif;letter-spacing:-.02em;padding:12px 0;border-radius:0}nav .btn{margin:20px 0 0;min-height:52px;flex:none}}
 @media(max-width:760px){
@@ -231,9 +234,10 @@ nav.open{display:flex}nav a:not(.btn){font:500 var(--t5)/1.1 Lora,Georgia,serif;
 #ftype{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}#ftype button{flex:none}
 .pan{grid-template-columns:minmax(0,1fr);align-content:space-between;min-height:min(500px,74svh)}.pan .btn{margin-top:20px}
 .two,.hero,.plans{grid-template-columns:minmax(0,1fr)}.plan.g{order:-1}
-.mk{grid-template-columns:58px minmax(0,1fr) auto;gap:4px 16px}.mk>svg:first-child{width:58px;height:81px;grid-row:1/3}.mk .sp{display:none}.mk>div:nth-child(2){grid-row:1/3}.mk .num{grid-column:3}.mk .chg{grid-column:3}
+.mk{grid-template-columns:58px minmax(0,1fr) auto;gap:4px 16px}.mk>svg:first-child,.mk .lock{width:58px;height:81px;grid-row:1/3}.mk .sp{display:none}.mk>div:nth-child(2){grid-row:1/3}.mk .num{grid-column:3}.mk .chg{grid-column:3}
 .ten{grid-template-columns:repeat(2,minmax(0,1fr))}
-footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{padding-bottom:100px}}
+footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{padding-bottom:40px}}
+@media(max-width:359px){.logo{gap:8px;font-size:18px}.logo svg{width:30px;height:29px}header{gap:8px}#burger{padding:8px 12px}}
 .deck.flat .pan{position:static}
 @media(prefers-reduced-motion:reduce){.js [data-r]{opacity:1;transform:none;transition:none}}
 </style>
@@ -242,6 +246,7 @@ footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{
 <div class="row"><div class="seg" id="tier"><button type="button" data-p="0" aria-pressed="true">Free</button><button type="button" data-p="1" aria-pressed="false">Premium</button></div></div></div>
 <header>
 <a class="logo" href="#home" aria-label="tcginvest.ai home"><svg viewBox="0 0 940 900" aria-hidden="true"><path fill="#C98A00" d="M166 197L256 760Q270 828 335 823L440 809L325 862Q286 874 266 828L33 300Q17 262 58 244Z"/><path fill="#FFF" d="M389 101L330 680Q326 745 392 754L480 767L330 792Q292 797 285 750L195 180Q189 132 238 124Z"/><path fill="#FFC021" fill-rule="evenodd" d="M471 53L865 95Q910 101 905 145L846 725Q840 773 795 770L400 725Q354 719 360 673L421 93Q426 49 471 53ZM436 547L492 595L576 493L655 585L752 408L815 438L803 233L627 337L683 370L644 445L576 372Z"/></svg><span>tcginvest<i>.</i>ai</span></a>
+<a id="hchat" href="#assistant" aria-label="Open the chatbot"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 7h22a9 9 0 0 1 9 9v10a9 9 0 0 1-9 9H25l-9 8v-8h-3a9 9 0 0 1-9-9V16a9 9 0 0 1 9-9zM15 21h.1M24 21h.1M33 21h.1"/></svg></a>
 <button type="button" class="btn line" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav"><a href="#home">Feed</a><a href="#services">Services</a><a href="#market">Market</a><a href="#sealed">Sealed</a><a href="#newsletter">Newsletter</a><a href="#community">Community</a><a href="#sources">Sources</a><a href="#assistant">Chatbot</a><a class="btn" href="#pricing">Pricing</a></nav>
 </header>
@@ -258,7 +263,7 @@ footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{
 <div><h3>Cardmarket</h3><p class="big" id="r-cm"></p><p class="small">Price trend. Lowest listing <span id="r-cml"></span></p><a class="btn" target="_blank" rel="noopener" href="https://www.cardmarket.com/en/OnePiece/Products/Singles/Awakening-of-the-New-Era/MonkeyDLuffy-OP05-119-V3?language=1">View on Cardmarket</a></div>
 <div><h3>Cardmarket averages</h3><div id="r-avg"></div></div></div>
 <p class="small" id="r-note" style="margin-top:28px">Updated once a day, read through <a href="https://tcggraph.com/cards/op_op05_119_p2" target="_blank" rel="noopener">TCGGraph</a>. Few copies sell, so these prices can jump. The live listing may differ. Card image from TCGplayer, artwork © Eiichiro Oda/Shueisha, Toei Animation, Bandai.</p></div>
-<div class="band pulse" id="today"><div><div><h2>Which cards moved this week</h2><p class="small" style="margin-top:16px">The two biggest moves in each game, price now against the 7-day average</p></div><div class="figs" id="figs"></div></div><ul id="movers" tabindex="0" aria-label="Biggest moves, scrolls sideways"></ul></div>
+<div class="band pulse" id="today"><div><div><h2>Biggest moves against the 7-day average</h2><p class="small" style="margin-top:16px">Up to two cards from each game, price now against the 7-day average.<span id="still"></span></p></div><div class="figs" id="figs"></div></div><ul id="movers" tabindex="0" aria-label="Biggest moves, scrolls sideways"></ul></div>
 <div class="band white feedhead" id="feedtop"><h2>Price moves by game</h2></div>
 <div class="band white feedwrap"><div class="chips" id="ftype" aria-label="Show"></div><div id="feed"></div><p class="small pn" style="margin-top:20px"></p></div>
 <div class="band gold two"><div data-r><h2>Card prices and news in one weekly email</h2><p class="lead">What moved, what is coming out and what it could mean for the cards you hold</p></div><div><form class="mail" id="f-home"><input id="mail-home" type="email" required autocomplete="email" aria-label="Email address" placeholder="Email address"><button class="btn">Get the newsletter</button></form><p class="small" style="margin-top:16px"><a href="#newsletter">Read a sample issue first</a></p></div></div>
@@ -281,7 +286,7 @@ footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{
 
 <section id="v-newsletter">
 <div class="band two top"><div><h1>The weekly newsletter</h1><p class="lead">One email a week with the price moves, the news behind them and the releases ahead</p><form class="mail" id="f-news"><input id="mail-news" type="email" required autocomplete="email" aria-label="Email address" placeholder="Email address"><button class="btn">Get the newsletter</button></form><p class="small" style="margin-top:16px">Free members get the short edition. Premium members get the full issue.</p></div>
-<article class="issue" id="issue"><div class="fold"><p class="small">Sample issue</p><h2 style="font-size:var(--t5)" id="lead"></h2><p id="leadp"></p></div><div class="fold"><h3>Biggest rises, 7 days</h3><ul id="letter"></ul></div><div class="fold"><div id="lettergate"></div></div></article></div>
+<article class="issue" id="issue"><div class="fold"><p class="small">Sample issue</p><h2 style="font-size:var(--t5)" id="lead"></h2><p id="leadp"></p></div><div class="fold"><h3>Furthest above the 7-day average</h3><ul id="letter"></ul></div><div class="fold"><div id="lettergate"></div></div></article></div>
 </section>
 
 <section id="v-community">
@@ -361,7 +366,7 @@ const C=[
  {id:'cradle-judge',g:'Magic',n:'Gaea’s Cradle',s:'Judge Gift Cards 1998',no:'3',u:TG+'mtg_9a3cccac-c82',e:4580,w:4195,m:2725,d:'2026-12-22'}];
 /* true shows the real card pictures in the cards folder, false shows our own drawings */
 const PICS=false;
-C.forEach((c,i)=>{c.i=i;if(PICS&&!c.img)c.img=`cards/${c.id}.webp`;if(/^\d/.test(c.no))c.no='#'+c.no});
+C.forEach((c,i)=>{c.i=i;c.since=c.d;c.base=[c.e,c.w,c.m]+'';if(PICS&&!c.img)c.img=`cards/${c.id}.webp`;if(/^\d/.test(c.no))c.no='#'+c.no});
 const GS=['Pokémon','One Piece','Riftbound','Magic'];
 let refresh=()=>{},mgame='All games';
 const isN=x=>typeof x==='number'&&isFinite(x)&&x>0,eur=n=>'€'+Math.round(n).toLocaleString('en-GB'),nm=c=>c.n+(c.v?', '+c.v:'');
@@ -370,9 +375,14 @@ const badge=x=>`<span class="chg ${x>=0?'up':''}">${x>=0?'▲ +':'▼ −'}${Mat
 /* three real figures, joined by straight lines: 30-day average, 7-day average, price now */
 const pts=(c,h,pad)=>{const v=[c.m,c.w,c.e],lo=Math.min(...v),hi=Math.max(...v),z=(hi-lo)||1;return v.map((y,i)=>[i*50,(h-pad-(y-lo)/z*(h-pad*2.4)).toFixed(1)].join(' ')).join('L')};
 const spark=c=>`<svg class="sp" viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true"><path d="M${pts(c,44,5)}"/></svg>`;
-const mrow=(c,r)=>`<div class="mk">${card(c)}<div><b>${nm(c)}</b><span class="small">${c.g}, ${c.s} ${c.no}. <a href="${c.u}" target="_blank" rel="noopener" aria-label="Price source for ${nm(c)}">Source</a></span></div>${spark(c)}<div class="num">${eur(c.e)}</div>${badge(chg(c,r))}</div>`;
+const mrow=(c,r)=>`<div class="mk">${card(c)}<div><b>${nm(c)}</b><span class="small">${c.g}, ${c.s} ${c.no}. <a href="${c.u}" target="_blank" rel="noopener" aria-label="Price source for ${nm(c)}">Source</a>${c.same?`<br>No new prices since ${dm(c.since)}`:''}</span></div>${spark(c)}<div class="num">${eur(c.e)}</div>${badge(chg(c,r))}</div>`;
+const lrow=n=>`<div class="mk lk"><a class="lock" href="#pricing" tabindex="-1" aria-hidden="true">${lock}</a><div><b>Number ${n} over 30 days</b><span class="small">For premium members. <a href="#pricing">See premium</a></span></div></div>`;
 const by=(r,l=C)=>[...l].sort((a,b)=>chg(b,r)-chg(a,r));
-const two=r=>{const l=GS.map(g=>C.filter(c=>c.g===g).sort((a,b)=>Math.abs(chg(b,r))-Math.abs(chg(a,r))));return [0,1].flatMap(i=>l.map(x=>x[i]))};
+/* the top two 30-day rises are for premium members, so free pages leave out their 30-day figures */
+const kept=()=>st.prem?[]:by(30).slice(0,2);
+/* cards whose three figures are the same as when the page was built have had no new prices, so they are not moves */
+const fresh=()=>{const l=C.filter(c=>!c.same);return l.length?l:C};
+const two=(r,from=C)=>{const l=GS.map(g=>from.filter(c=>c.g===g).sort((a,b)=>Math.abs(chg(b,r))-Math.abs(chg(a,r))));return [0,1].flatMap(i=>l.map(x=>x[i])).filter(Boolean)};
 const B=[['Any budget',0,Infinity],['Up to €10',0,10],['€10 to €50',10,50],['€50 to €100',50,100],['€100 to €500',100,500],['€500 to €1,000',500,1000],['€1,000 to €5,000',1000,5000],['€5,000 to €10,000',5000,10000],['€10,000+',10000,Infinity]];
 const market=()=>{
  const inG=C.filter(c=>mgame==='All games'||c.g===mgame),opts=B.filter(b=>inG.some(c=>c.e>b[1]&&c.e<=b[2]));
@@ -380,18 +390,21 @@ const market=()=>{
  $('mgame').innerHTML=['All games',...GS].map(g=>`<button type="button" aria-pressed="${g===mgame}">${g}</button>`).join('');
  $('budget').innerHTML=opts.map(b=>`<button type="button" data-lo="${b[1]}" data-hi="${b[2]}" aria-pressed="${b[1]===floor&&b[2]===cap}">${b[0]}</button>`).join('');
  $('range').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===range));
- $('table').innerHTML=by(range,inG.filter(c=>c.e>floor&&c.e<=cap)).map(c=>mrow(c,range)).join('');
+ const k=range===30?kept():[];
+ $('table').innerHTML=by(range,inG.filter(c=>c.e>floor&&c.e<=cap)).map(c=>k.includes(c)?lrow(k.indexOf(c)+1):mrow(c,range)).join('');
 };
 $('range').onclick=e=>{const b=e.target.closest('button');if(b){range=+b.dataset.r;market()}};
 $('mgame').onclick=e=>{const b=e.target.closest('button');if(b){mgame=b.textContent;market();$('mgame').querySelector('[aria-pressed=true]').focus()}};
 $('budget').onclick=e=>{const b=e.target.closest('button');if(b){floor=+b.dataset.lo;cap=b.dataset.hi==='Infinity'?Infinity:+b.dataset.hi;market();$('budget').querySelector('[aria-pressed=true]').focus()}};
 const dm=x=>new Date(x+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
 const summary=()=>{
- $('movers').innerHTML=two(7).map(c=>`<li>${card(c)}<b>${nm(c)}</b><span class="small">${c.g}</span><div class="val"><span>${eur(c.e)}</span>${badge(chg(c,7))}</div></li>`).join('');
- const x=C.map(c=>chg(c,7)).sort((a,b)=>a-b),up=x.filter(v=>v>0).length,mid=(x[7]+x[8])/2,top=by(7);
+ const F=fresh(),out=C.length-F.length;
+ $('movers').innerHTML=two(7,F).map(c=>`<li>${card(c)}<b>${nm(c)}</b><span class="small">${c.g}</span><div class="val"><span>${eur(c.e)}</span>${badge(chg(c,7))}</div></li>`).join('');
+ const x=F.map(c=>chg(c,7)).sort((a,b)=>a-b),h=x.length,up=x.filter(v=>v>0).length,mid=(x[(h-1)>>1]+x[h>>1])/2,top=by(7,F);
+ $('still').textContent=out?` ${out} of our ${C.length} cards are left out, because their prices have not changed since ${dm(C.filter(c=>c.same).map(c=>c.since).sort().at(-1))}.`:'';
  $('figs').innerHTML=`<div><b>${up}</b><span>cards up</span></div><div><b>${x.length-up}</b><span>cards down</span></div><div><b>${mid<0?'−':'+'}${Math.abs(mid).toFixed(1)}%</b><span>middle change</span></div>`;
- $('lead').textContent=`${nm(top[0])} leads this week`;
- $('leadp').textContent=`${up} of the ${C.length} cards we follow are priced above their 7-day average. ${nm(top[0])} is the furthest above, at ${eur(top[0].e)} against ${eur(top[0].w)}.`;
+ $('lead').textContent=`${nm(top[0])} is furthest above its 7-day average`;
+ $('leadp').textContent=`${up} of the ${h} cards with new prices are above their 7-day average. ${nm(top[0])} is at ${eur(top[0].e)}, against an average of ${eur(top[0].w)}.${out?` The other ${out} cards we follow had no new prices.`:''}`;
  $('letter').innerHTML=top.slice(0,3).map(c=>`<li><span>${nm(c)}</span><b>${eur(c.e)}, ${chg(c,7)<0?'−':'+'}${Math.abs(chg(c,7)).toFixed(1)}%</b></li>`).join('');
  const ds=C.map(c=>c.d).sort(),old=(Date.now()-new Date(ds[0]+'T12:00:00Z'))/864e5>4,a=ds[0],z=ds.at(-1);
  document.querySelectorAll('.pn').forEach(p=>p.textContent=`${old?'Some prices are out of date. ':''}Prices from ${a===z?dm(a):dm(a)+' to '+dm(z)}: Cardmarket price trend in euros, all languages. Pokémon, One Piece and Magic are read through TCGGraph, and Riftbound from Cardmarket’s price guide. Few copies of these cards sell, so prices can jump. ${PICS?'Card pictures from TCGGraph and TCGplayer. The Lugia picture shows a 1st Edition copy. Artwork © Nintendo, Creatures and GAME FREAK (Pokémon), Eiichiro Oda/Shueisha, Toei Animation and Bandai (One Piece), Riot Games (Riftbound), and Wizards of the Coast (Magic). None of them endorses or sponsors tcginvest.ai.':'Card drawings are ours, not the real artwork.'}`);
@@ -411,7 +424,7 @@ const showReal=()=>{const d=real,day=new Date(d.sourceDate+'T12:00:00Z'),age=(Da
  $('r-cm').textContent=cur(d.cmTrend,'€');$('r-cml').textContent=cur(d.cmLow,'€');
  const m=[['Trend now',d.cmTrend],['7 days',d.cm7],['30 days',d.cm30]].filter(x=>ok(x[1])),top=Math.max(...m.map(x=>x[1]));
  $('r-avg').innerHTML=m.map(x=>`<div class="ab"><div><span>${x[0]}</span><span>${cur(x[1],'€')}</span></div><i style="width:${(x[1]/top*100).toFixed(1)}%"></i></div>`).join('');scene?.set(d);
- const lu=C.find(c=>c.id==='luffy-op05');if(isN(d.cmTrend)&&isN(d.cm7)&&isN(d.cm30)){lu.e=d.cmTrend;lu.w=d.cm7;lu.m=d.cm30;lu.d=d.sourceDate}refresh()};
+ const lu=C.find(c=>c.id==='luffy-op05');if(isN(d.cmTrend)&&isN(d.cm7)&&isN(d.cm30)){lu.e=d.cmTrend;lu.w=d.cm7;lu.m=d.cm30;lu.d=d.sourceDate;lu.same=lu.d>lu.since&&[lu.e,lu.w,lu.m]+''===lu.base}refresh()};
 showReal();
 
 /* ---------- scroll scene ----------
@@ -424,18 +437,22 @@ scene=(()=>{
  const still=matchMedia('(prefers-reduced-motion: reduce)');
  let W=0,H=0,S=1,k=0,stops=[],ys=[],sub='',at=0,last=-1,ready=false,lbl='';
  const eur=x=>'€'+Math.round(x).toLocaleString('en-GB');
+ /* tall: a narrow upright screen puts the card under the words; a wide or sideways one puts it beside them */
+ const tall=()=>W<1000&&W<H*1.15;
  const size=()=>{const w=pin.clientWidth,h=pin.clientHeight;if(!w||!h)return;W=w;H=h;const d=Math.min(devicePixelRatio||1,2.5);cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
-  const phone=W<1000;S=W*(phone?1.5:.95);
+  const phone=tall();S=W*(phone?1.5:.95);
   /* one scale for euros to pixels: climbs stay under a set slope, and falls are kept shallow so the line never crosses the text */
   let up=0,down=0;stops.forEach((s,i)=>{if(i){const v=s[1]-stops[i-1][1];up=Math.max(up,v);down=Math.max(down,-v)}});
   k=Math.min(up?(phone?.6:.42)*S/up:Infinity,down?.2*S/down:Infinity);if(!isFinite(k))k=0;
+  /* on a short screen, keep the last view low enough for the figures under the line to fit */
+  const climb=stops.length>1?Math.abs(stops.at(-1)[1]-stops[0][1]):0;if(H<560&&climb)k=Math.min(k,H*.26*(stops.length-1)*S/(climb*.66*W));
   ys=stops.map(s=>-(s[1]-stops[0][1])*k);
-  const ch=Math.min(H*(phone?.345:.54),W*.62);rider.style.width=ch*600/838+'px';rider.style.height=ch+'px';last=-1};
+  const say=$('intro'),room=H*.745-say.offsetTop-say.offsetHeight-22,ch=Math.max(100,Math.min(H*(phone?.345:.54),W*.62,phone?room:Infinity));rider.style.width=ch*600/838+'px';rider.style.height=ch+'px';last=-1};
  const set=d=>{const f=[['30-day average',d.cm30],['7-day average',d.cm7],['Price trend now',d.cmTrend]].filter(x=>ok(x[1]));
   stops=f.length?f:[['No price today',0]];el.style.height=stops.length>1?'':'100svh';
   sub='Luffy manga rare on Cardmarket, '+new Date(d.sourceDate+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long'});$('rd-s').textContent=sub;lbl='';size()};
  const draw=p=>{
-  const n=stops.length-1,phone=W<1000,seg=n?.62/n:1;let t=0;for(let i=0;i<n;i++)t+=ease(range(p,.08+i*seg,.08+i*seg+seg*.8));
+  const n=stops.length-1,phone=tall(),seg=n?.62/n:1;let t=0;for(let i=0;i<n;i++)t+=ease(range(p,.08+i*seg,.08+i*seg+seg*.8));
   const out=n?ease(range(p,.74,.92)):0,i=Math.min(Math.floor(t),Math.max(0,n-1)),f=t-i;
   const y=n?lerp(ys[i],ys[i+1],f):0,val=n?lerp(stops[i][1],stops[i+1][1],f):stops[0][1];
   const zf=n?.66*W/(n*S):1,z=zf**out,rise=n?-ys[n]*zf:0;
@@ -452,7 +469,7 @@ scene=(()=>{
   const edge=lerp(sx,W,range(p,.7,.8));
   g.fillStyle=G;g.beginPath();g.moveTo(-2,H+2);g.lineTo(-2,Y(0));for(let j=0;j<=Math.floor(t);j++)if(j<=n)g.lineTo(X(j*S),Y(ys[j]));g.lineTo(sx,sy);g.lineTo(n?edge:W,sy);g.lineTo(n?edge:W,H+2);g.closePath();g.fill();
   /* the figures, once the whole line is in view */
-  if(out>.4){g.globalAlpha=range(out,.4,1);g.textAlign='center';g.fillStyle='#000';stops.forEach((s,j)=>{const x=X(j*S),yy=Y(ys[j]);g.beginPath();g.arc(x,yy,6,0,7);g.fill();g.fillRect(x-1,yy,2,phone?26:40);const b=yy+(phone?46:66);g.font=`500 ${phone?24:40}px Lora,Georgia,serif`;g.fillText(eur(s[1]),x,b+(phone?22:32));g.font=`500 ${phone?14:16}px Inter,Arial,sans-serif`;g.fillText(phone&&j===2?'Trend now':s[0],x,b)});g.globalAlpha=1}
+  if(out>.4){const small=phone||H<560;g.globalAlpha=range(out,.4,1);g.textAlign='center';g.fillStyle='#000';stops.forEach((s,j)=>{const x=X(j*S),yy=Y(ys[j]);g.beginPath();g.arc(x,yy,6,0,7);g.fill();g.fillRect(x-1,yy,2,small?26:40);const b=yy+(small?46:66);g.font=`500 ${small?24:40}px Lora,Georgia,serif`;g.fillText(eur(s[1]),Math.max(x,58),b+(small?22:32));g.font=`500 ${small?14:16}px Inter,Arial,sans-serif`;g.fillText(phone&&j===2?'Trend now':s[0],Math.max(x,58),b)});g.globalAlpha=1}
   /* card, with the two logo cards fanning out behind it */
   const sl=n?Math.atan2(ys[i]-ys[i+1],S)*180/Math.PI:0,mv=n?Math.sin(Math.PI*clamp(f)):0,open=lerp(.45,1,ease(range(p,0,.3)));
   rider.style.transform=`translate3d(${sx-rider.offsetWidth/2}px,${sy-rider.offsetHeight-3}px,0) rotate(${5-mv*sl*.35}deg) scale(${lerp(1,phone?.62:.6,out)})`;
@@ -466,13 +483,13 @@ scene=(()=>{
  const tick=()=>{requestAnimationFrame(tick);if(!W||!el.offsetParent)return;const r=el.getBoundingClientRect();if(r.bottom<0){last=-1;return}
   const p=clamp(-r.top/Math.max(1,r.height-H));if(!ready||still.matches){at=p;ready=true}else{at+=(p-at)*.22;if(Math.abs(p-at)<.0004)at=p}
   if(at!==last){last=at;draw(at)}};
- new ResizeObserver(size).observe(pin);document.fonts?.ready.then(()=>last=-1);requestAnimationFrame(tick);
+ new ResizeObserver(size).observe(pin);document.fonts?.ready.then(size);requestAnimationFrame(tick);
  $('skip').onclick=()=>$('feedtop').scrollIntoView({behavior:still.matches?'auto':'smooth'});
  return{set};
 })();
 scene.set(real);
 (async()=>{try{const db=await window.claude?.use?.('db');db?.doc('prices/op05-119-manga').onSnapshot(n=>{const d=n.exists&&n.data();if(d&&d.checkedAt>=LAST.checkedAt){real=d;showReal()}},()=>{});
- db?.doc('prices/market').onSnapshot(n=>{const m=n.exists&&n.data()?.cards;if(!m)return;for(const c of C){const x=m[c.id];if(x&&c.id!=='luffy-op05'&&isN(x.e)&&isN(x.w)&&isN(x.m)&&/^\d{4}-\d\d-\d\d$/.test(x.d)&&x.d>=c.d)Object.assign(c,{e:x.e,w:x.w,m:x.m,d:x.d})}refresh()},()=>{})}catch{}})();
+ db?.doc('prices/market').onSnapshot(n=>{const m=n.exists&&n.data()?.cards;if(!m)return;for(const c of C){const x=m[c.id];if(x&&c.id!=='luffy-op05'&&isN(x.e)&&isN(x.w)&&isN(x.m)&&/^\d{4}-\d\d-\d\d$/.test(x.d)&&x.d>=c.d)Object.assign(c,{e:x.e,w:x.w,m:x.m,d:x.d,same:x.d>c.since&&[x.e,x.w,x.m]+''===c.base})}refresh()},()=>{})}catch{}})();
 
 /* ---------- services ---------- */
 const I={mail:'M4 10h40v28H4zM4 11l20 16 20-16',bars:'M6 42V28h8v14zM20 42V18h8v24zM34 42V6h8v36z',ppl:'M17 22a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM3 42v-4a10 10 0 0 1 10-10h8a10 10 0 0 1 10 10v4M33 7a8 8 0 0 1 0 15M37 29a10 10 0 0 1 8 9v4',mark:'M10 5h28v38L24 33 10 43z',chat:'M13 7h22a9 9 0 0 1 9 9v10a9 9 0 0 1-9 9H25l-9 8v-8h-3a9 9 0 0 1-9-9V16a9 9 0 0 1 9-9zM15 21h.1M24 21h.1M33 21h.1'};
@@ -484,7 +501,7 @@ const S=[
  ['assistant','chat','AI chatbot','Ask your TCG questions on the website or app','Get a plain answer about grading, condition, sets or how to read a price chart','Try the chatbot',['Answers in plain English','On the website','In the app when it launches']]];
 const chart=c=>`<div class="ch"><svg viewBox="0 0 100 96" preserveAspectRatio="none" role="img" aria-label="${nm(c)}: 30-day average ${eur(c.m)}, 7-day average ${eur(c.w)}, now ${eur(c.e)}"><path class="ar" d="M${pts(c,96,12)}L100 96L0 96Z"/><path class="ln" d="M${pts(c,96,12)}"/></svg><div><span>${eur(c.m)}<br>30-day average</span><span style="text-align:center">${eur(c.w)}<br>7-day average</span><span style="text-align:right">${eur(c.e)}<br>now</span></div></div>`;
 const show=[
- ()=>`<ul>${by(7).slice(0,3).map(c=>`<li>${nm(c)}${badge(chg(c,7))}</li>`).join('')}</ul><p class="small" style="font:400 14px/1.5 Inter,Arial,sans-serif;letter-spacing:0;margin-top:12px">Price now against the 7-day average</p>`,
+ ()=>`<ul>${by(7,fresh()).slice(0,3).map(c=>`<li>${nm(c)}${badge(chg(c,7))}</li>`).join('')}</ul><p class="small" style="font:400 14px/1.5 Inter,Arial,sans-serif;letter-spacing:0;margin-top:12px">Price now against the 7-day average</p>`,
  ()=>chart(C.find(c=>c.id==='lotus-unlimited')),
  ()=>'“Is it worth grading a card with slight whitening on the back?”',
  ()=>`<ul>${['PriceCharting','Cardmarket','PSA','Limitless TCG'].map(x=>`<li>${x}</li>`).join('')}</ul>`,
@@ -499,8 +516,8 @@ const post=c=>{const x=chg(c,30),y=chg(c,7),a=Math.abs(x),h=a<1?`${nm(c)} holds 
 const gradePost=()=>{const c=C.find(c=>c.id==='luffy-op05');return `<article class="it">${card(c)}<div><div class="meta"><span class="tag">One Piece</span><span>Grading</span></div><h3>A PSA 10 manga Luffy is worth ${(GR.ten/GR.raw).toFixed(1)} times an ungraded one</h3><p>Grading fees and postage come out of that gap, and a 9 sells for about half as much as a 10.</p>${bars([['Raw',GR.raw],['Grade 9',GR.nine],['PSA 10',GR.ten,1]])}<p class="small" style="margin-top:12px">TCGGraph graded index, 22 December 2026</p></div></article>`};
 const premPost=()=>`<article class="it blk"><div class="meta"><span class="tag">Premium</span></div><h3>The two biggest rises this month</h3>`+(st.prem?`<p>Price now against the 30-day average.</p><div class="two2">${by(30).slice(0,2).map(c=>`<div>${card(c)}<b style="display:block;margin-top:8px">${nm(c)}</b></div>`).join('')}</div>`:`<p style="margin-bottom:16px">Premium members see numbers 1 and 2 on our top 10 list.</p><a class="btn" href="#pricing">See premium</a>`)+`</article>`;
 const feed=()=>{
- const all=ftype==='Everything',l=(all?two(30):C.filter(c=>c.g===ftype).sort((a,b)=>Math.abs(chg(b,30))-Math.abs(chg(a,30)))).map(post);
- if(all)l.splice(4,0,premPost(),gradePost());else if(ftype==='One Piece')l.push(gradePost());
+ const all=ftype==='Everything',k=kept(),open=C.filter(c=>!k.includes(c)),l=(all?two(30,open):open.filter(c=>c.g===ftype).sort((a,b)=>Math.abs(chg(b,30))-Math.abs(chg(a,30)))).map(post);
+ if(all)l.splice(4,0,premPost(),gradePost());else{if(k.some(c=>c.g===ftype))l.unshift(premPost());if(ftype==='One Piece')l.push(gradePost())}
  $('ftype').innerHTML=['Everything',...GS].map(k=>`<button type="button" aria-pressed="${k===ftype}">${k}</button>`).join('');
  $('feed').innerHTML=`<div class="daygrp"><h3 class="day">${all?'All four games':ftype}</h3><div>${l.join('')}</div></div>`;
 };
@@ -536,9 +553,9 @@ const tier=()=>{
  $('ten').innerHTML=by(30).slice(0,10).map((c,i)=>`<div><div class="n">${i+1}</div>${i<2&&!st.prem?`<a class="lock" href="#pricing">${lock}See it with premium</a><b>Premium</b>`:card(c)+`<b>${nm(c)}</b>${badge(chg(c,30))}`}</div>`).join('');
  $('lettergate').innerHTML=st.prem?`<h3>Before you trust a jump</h3><p style="margin-top:12px">Few copies of cards like these sell, so one or two sales can move a price a long way. Check the lowest listing and recent sold prices for the same version and condition.</p><h3 style="margin-top:24px">What we are watching</h3><p style="margin-top:12px">Whether the biggest rises are still above their 7-day average next week.</p>`:`<div class="gate"><h3 style="margin:0">The rest of this issue is for premium members</h3><p>How to read these moves, and what we are watching next.</p><a class="btn" style="background:#FFC021;color:#000;border-color:#FFC021" href="#pricing">See premium</a></div>`;
  $('grade').innerHTML=`<div><h3>Monkey.D.Luffy, OP05-119</h3>${bars([['Raw',GR.raw],['Grade 9',GR.nine],['PSA 10',GR.ten,1]])}<p class="small" style="margin-top:8px">PSA 10 is ${(GR.ten/GR.raw).toFixed(1)} times the ungraded price</p></div>`+(st.prem?'':'<div class="plan" style="padding:20px"><p>Premium members will see this comparison for more cards.</p><p><a class="btn" href="#pricing">See premium</a></p></div>');
- comm();feed();
+ comm();feed();market();
 };
-refresh=()=>{market();summary();panels();tier()};
+refresh=()=>{summary();panels();tier()};
 $('tier').onclick=e=>{const b=e.target.closest('button');if(b){st.prem=b.dataset.p==='1';tier()}};
 const tick='<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 26l11 11L41 12"/></svg>',li=a=>a.map(x=>`<li>${tick}<span>${x}</span></li>`).join('');
 $('p-free').innerHTML=li(['Short edition of the newsletter','Price moves by card, with one raw against PSA 10 example','Top 10 lists, numbers 3 to 10','Open community discussions','The TCG sources directory','A few chatbot questions a day']);
@@ -571,13 +588,13 @@ const ask=async t=>{
   if(samp===undefined)samp=await Promise.race([window.claude?.use?window.claude.use('sample'):null,new Promise(r=>setTimeout(()=>r(undefined),9000))]).catch(()=>null);
   if(!samp)throw{code:'none'};
   const talk=st.msgs.slice(-10).map(m=>(m.role==='user'?'Visitor: ':'Chatbot: ')+m.content).join('\n');
-  const r=await samp(rules+`Real price on the site: One Piece OP05-119 Monkey.D.Luffy manga rare, English, ungraded, prices dated ${real.sourceDate}: TCGplayer lowest listing ${cur(real.tcgLow,'$')}, Cardmarket trend ${cur(real.cmTrend,'€')}, Cardmarket lowest listing ${cur(real.cmLow,'€')}. Other cards on the site, Cardmarket price trend in euros, then 7-day average, 30-day average and price date: ${C.filter(c=>c.id!=='luffy-op05').map(c=>`${c.g} ${nm(c)} (${c.s} ${c.no}) ${eur(c.e)}, ${eur(c.w)}, ${eur(c.m)}, ${c.d}`).join('; ')}. Give the date when you quote a price.\n\nConversation so far:\n`+talk+'\n\nWrite only the chatbot’s next reply.',{cache:false,signal:my.signal,onText:({text})=>{if(ctl===my){p.textContent=text;$('log').scrollTop=1e9}}});out=r.text;
+  const r=await samp(rules+`Real price on the site: One Piece OP05-119 Monkey.D.Luffy manga rare, English, ungraded, prices dated ${real.sourceDate}: TCGplayer lowest listing ${cur(real.tcgLow,'$')}, Cardmarket trend ${cur(real.cmTrend,'€')}, Cardmarket lowest listing ${cur(real.cmLow,'€')}. Other cards on the site, Cardmarket price trend in euros, then 7-day average, 30-day average and price date: ${C.filter(c=>c.id!=='luffy-op05').map(c=>`${c.g} ${nm(c)} (${c.s} ${c.no}) ${eur(c.e)}, ${eur(c.w)}, ${kept().includes(c)?'30-day average for premium members only':eur(c.m)}, ${c.d}${c.same?', no new prices since '+c.since:''}`).join('; ')}. ${st.prem?'':'This visitor is on the free plan. If asked which cards rose most over 30 days, say that numbers 1 and 2 are for premium members, and do not name or work them out. '}Give the date when you quote a price.\n\nConversation so far:\n`+talk+'\n\nWrite only the chatbot’s next reply.',{cache:false,signal:my.signal,onText:({text})=>{if(ctl===my){p.textContent=text;$('log').scrollTop=1e9}}});out=r.text;
  }catch(x){const c=Q.find(q=>q[0]===t);out=c?c[1]:x.code==='rate_limited'?'I am getting a lot of questions. Please try again in a few minutes.':'I could not answer that one in this preview. Try one of the suggested questions, or ask again in a moment.'}
  if(ctl!==my)return;
  p.textContent=out;st.msgs.push({role:'assistant',content:out});$('log').scrollTop=1e9;busy=false;$('send').disabled=false;
 };
 $('f-ask').onsubmit=e=>{e.preventDefault();if(busy)return;const v=$('q').value;$('q').value='';ask(v)};
-$('sug').onclick=e=>{const b=e.target.closest('button');if(b)ask(b.textContent)};
+$('sug').onclick=e=>{const b=e.target.closest('button');if(!b)return;ask(b.textContent);const c=document.querySelector('.chat'),r=c.getBoundingClientRect();if(r.top<65||r.bottom>innerHeight)c.scrollIntoView({block:'start',behavior:calm.matches?'auto':'smooth'})};
 $('clr').onclick=()=>{ctl?.abort();ctl=null;busy=false;$('send').disabled=false;st.msgs=[];draw()};
 
 /* ---------- entrances and the fitted wordmark ---------- */
@@ -613,7 +630,7 @@ pin('hand',(p,r,el)=>{const w=innerWidth,h=el.firstElementChild.clientHeight,ph=
 
 /* market: 0.10 to 0.45 the halves close, 0.45 to 0.60 the label drops in, the price goes from raw to PSA 10 */
 $('slabbox').children[1].innerHTML=card(C.find(c=>c.id==='luffy-op05'));
-pin('slab',(p,r,el)=>{const w=innerWidth,h=el.firstElementChild.clientHeight,ph=w<760,ch=Math.min(h*(ph?.38:.56),w*.8),cw=ch*5/7,x=$('slabbox'),[l,cd,rt,lb]=x.children;
+pin('slab',(p,r,el)=>{const w=innerWidth,h=el.firstElementChild.clientHeight,ph=w<760&&w<h*1.15,ch=Math.min(h*(ph?.38:.56),ph?w*.8:(w*.28-20)/.42),cw=ch*5/7,x=$('slabbox'),[l,cd,rt,lb]=x.children;
  const shut=soft(span(p,.1,.45)),drop=land(span(p,.45,.6)),up=soft(span(p,.45,.78)),far=w*(ph?.75:.5);
  x.style.width=cw+'px';x.style.height=ch+'px';x.style.left=ph?'50%':'72%';x.style.top=h-ch*1.07-(ph?30:h*.1)+'px';
  x.style.transform=`translateX(-50%) rotate(${mix(-7,0,shut)+Math.sin(Math.PI*span(p,.42,.5))*1.4}deg)`;
