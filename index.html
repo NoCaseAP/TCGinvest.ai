@@ -224,7 +224,7 @@ dialog{border:0;border-radius:16px;padding:28px;width:min(440px,calc(100vw - 32p
 dialog::backdrop{background:#000b}dialog form{display:grid;gap:16px}dialog .btn{background:#000;color:#fff;border-color:#000}dialog .btn.line{background:none;color:#000}dialog label{font-weight:500;display:grid;gap:8px}
 @media(max-width:960px){
 #hchat{display:grid}header{gap:12px}#burger{display:inline-flex;min-height:44px;padding:8px 16px}
-nav{display:none;position:absolute;top:100%;left:0;right:0;height:calc(100svh - 64px);overflow-y:auto;background:#000;flex-direction:column;align-items:stretch;padding:12px 16px 28px}
+nav{display:none;position:absolute;top:100%;left:0;right:0;height:var(--room,calc(100svh - 64px));overflow-y:auto;background:#000;flex-direction:column;align-items:stretch;padding:12px 16px 28px}
 nav.open{display:flex}nav a:not(.btn){font:500 var(--t5)/1.1 Lora,Georgia,serif;letter-spacing:-.02em;padding:12px 0;border-radius:0}nav .btn{margin:20px 0 0;min-height:52px;flex:none}}
 @media(max-width:760px){
 .it{grid-template-columns:84px minmax(0,1fr);gap:16px}.it>svg:first-child{width:84px;height:118px}
@@ -237,8 +237,10 @@ nav.open{display:flex}nav a:not(.btn){font:500 var(--t5)/1.1 Lora,Georgia,serif;
 .mk{grid-template-columns:58px minmax(0,1fr) auto;gap:4px 16px}.mk>svg:first-child,.mk .lock{width:58px;height:81px;grid-row:1/3}.mk .sp{display:none}.mk>div:nth-child(2){grid-row:1/3}.mk .num{grid-column:3}.mk .chg{grid-column:3}
 .ten{grid-template-columns:repeat(2,minmax(0,1fr))}
 footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{padding-bottom:40px}}
-@media(max-width:359px){.logo{gap:8px;font-size:18px}.logo svg{width:30px;height:29px}header{gap:8px}#burger{padding:8px 12px}}
+@media(max-width:359px){.logo{gap:8px;font-size:18px}.logo svg{width:30px;height:29px}header{gap:8px}#burger{padding:8px 12px}.it h3{font-size:25px}.it{gap:16px 12px}}
 .deck.flat .pan{position:static}
+/* text links are easier to tap on a touch screen; the extra room does not move anything */
+@media(pointer:coarse){.mk .small a,.rep a{display:inline-block;position:relative}.mk .small a::after,.rep a::after{content:"";position:absolute;inset:-12px 0}}
 @media(prefers-reduced-motion:reduce){.js [data-r]{opacity:1;transform:none;transition:none}}
 </style>
 <link rel="stylesheet" href="sealed/sealed.css"></head><body>
@@ -290,7 +292,7 @@ footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{
 </section>
 
 <section id="v-community">
-<div class="band"><div class="head" style="margin:0"><div><h1>Talk cards with people who follow prices</h1><p class="lead">Ask before you buy, compare grading results and share what you are seeing at shows and shops</p></div><button type="button" class="btn" data-join="free">Start a post</button></div></div>
+<div class="band"><div class="head" style="margin:0"><div><h1>Talk cards with people who follow prices</h1><p class="lead">Ask before you buy, compare grading results and share what you are seeing at shows and shops</p></div><button type="button" class="btn" data-join="post">Start a post</button></div></div>
 <div class="scn" id="talk"><div class="pinned"><div class="in2"></div></div></div>
 <div class="band white"><div class="chips" id="chan" style="margin-bottom:24px"></div><div id="threads"></div><p class="small" style="margin-top:20px">Sample posts and usernames, written for this preview</p></div>
 </section>
@@ -319,7 +321,7 @@ footer{grid-template-columns:1fr 1fr}footer>div:first-child{grid-column:1/3}.wm{
 </section>
 </main>
 <footer class="band"><div><p class="small">General information, not financial advice. Card prices can go down as well as up.</p></div>
-<ul><li><a href="#home">Feed</a></li><li><a href="#services">Services</a></li><li><a href="#market">Market</a></li><li><a href="#sealed">Sealed hub</a></li><li><a href="#newsletter">Newsletter</a></li></ul><ul><li><a href="#community">Community</a></li><li><a href="#sources">Sources</a></li><li><a href="#pricing">Pricing</a></li></ul></footer>
+<ul><li><a href="#home">Feed</a></li><li><a href="#services">Services</a></li><li><a href="#market">Market</a></li><li><a href="#sealed">Sealed hub</a></li><li><a href="#newsletter">Newsletter</a></li></ul><ul><li><a href="#community">Community</a></li><li><a href="#sources">Sources</a></li><li><a href="#assistant">Chatbot</a></li><li><a href="#pricing">Pricing</a></li></ul></footer>
 <div class="wm" aria-hidden="true"><span id="wm">tcginvest<i>.</i>ai</span></div>
 <a id="fab" href="#assistant" aria-label="Open the chatbot"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 7h22a9 9 0 0 1 9 9v10a9 9 0 0 1-9 9H25l-9 8v-8h-3a9 9 0 0 1-9-9V16a9 9 0 0 1 9-9zM15 21h.1M24 21h.1M33 21h.1"/></svg></a>
 <dialog id="dlg" aria-labelledby="dt"><form id="f-join"><h2 id="dt" style="font-size:var(--t5)"></h2><p class="soft" style="color:#4d4d4d" id="dd"></p><label id="dl">Email address<input id="mail-join" type="email" required autocomplete="email" placeholder="you@example.com"></label><div class="row"><button class="btn" id="dgo"></button><button type="button" class="btn line" id="dx">Close</button></div></form></dialog>
@@ -521,7 +523,9 @@ const feed=()=>{
  $('ftype').innerHTML=['Everything',...GS].map(k=>`<button type="button" aria-pressed="${k===ftype}">${k}</button>`).join('');
  $('feed').innerHTML=`<div class="daygrp"><h3 class="day">${all?'All four games':ftype}</h3><div>${l.join('')}</div></div>`;
 };
-$('ftype').onclick=e=>{const b=e.target.closest('button');if(b){ftype=b.textContent;feed();$('ftype').querySelector('[aria-pressed=true]').focus()}};
+$('ftype').onclick=e=>{const b=e.target.closest('button');if(b){ftype=b.textContent;feed();$('ftype').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+ /* if the reader is part way down, start the new list from its top */
+ const y=$('feed').getBoundingClientRect().top-64-$('ftype').offsetHeight;if(y<0)scrollBy({top:y,behavior:'instant'})}};
 
 /* ---------- community ---------- */
 const T=[
@@ -566,7 +570,7 @@ $('bill').onclick=e=>{const b=e.target.closest('button');if(b){st.bill=b.dataset
 
 /* ---------- sign-up, preview only ---------- */
 let want='free';
-const join=(w,mail='')=>{want=w;$('dl').hidden=false;$('dl').style.display='';$('mail-join').disabled=false;$('mail-join').value=mail;$('dgo').hidden=false;$('dt').textContent=w==='premium'?'Go premium':'Join free';$('dd').textContent=w==='premium'?'Enter your email to start. On the live site, payment comes next.':'Enter your email and we will send you the next issue.';$('dgo').textContent=w==='premium'?'Continue':'Join free';if(!$('dlg').open)$('dlg').showModal()};
+const join=(w,mail='')=>{want=w;$('dl').hidden=false;$('dl').style.display='';$('mail-join').disabled=false;$('mail-join').value=mail;$('dgo').hidden=false;$('dt').textContent=w==='premium'?'Go premium':w==='post'?'Join free to post':'Join free';$('dd').textContent=w==='post'?'Posting opens when the full site launches, and you will need a free account. The discussions here are samples until then.':w==='premium'?'Enter your email to start. On the live site, payment comes next.':'Enter your email and we will send you the next issue.';$('dgo').textContent=w==='premium'?'Continue':'Join free';if(!$('dlg').open)$('dlg').showModal()};
 const done=()=>{$('dt').textContent='This is where sign-up happens';$('dd').textContent=want==='premium'?'This is a preview, so nothing was saved or charged. You are now viewing the site as a premium member.':'This is a preview, so your email was not saved or sent.';$('dl').style.display='none';$('mail-join').disabled=true;$('dgo').hidden=true;if(want==='premium'){st.prem=true;tier()}};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-join]');if(b)join(b.dataset.join)});
 $('f-join').onsubmit=e=>{e.preventDefault();done()};$('dx').onclick=()=>$('dlg').close();
@@ -664,13 +668,26 @@ const fits=()=>{for(const [id,q] of [['wipe','.ly'],['talk','.in2']]){const e=$(
 new ResizeObserver(fits).observe(document.body.querySelector('main'));addEventListener('resize',fits);document.fonts?.ready.then(fits);
 requestAnimationFrame(run);
 
-/* ---------- pages ---------- */
+/* ---------- pages ----------
+   Each page you open gets a number in the browser history, so the back and forward buttons return to where you were on it.
+   The sealed hub draws itself after this runs, so it reads the same position from window.pageTop. */
+const spots={};let spot=0,spotN=Date.now();
+try{history.scrollRestoration='manual'}catch{}
+addEventListener('scroll',()=>{spots[spot]=scrollY},{passive:true});
+const place=()=>{let k=history.state?.spot;if(!k){k=++spotN;try{history.replaceState({...history.state,spot:k},'')}catch{}}spot=k;return window.pageTop=spots[k]||0};
 const views=['home','services','market','sealed','newsletter','community','sources','assistant','pricing'];
 const go=()=>{const h=location.hash.slice(1),v=views.includes(h)?h:h.startsWith('sealed-')?'sealed':'home';document.body.classList.toggle('in-hub',v==='sealed');views.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
  $('nav').querySelectorAll('a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- $('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false);$('fab').style.display=v==='assistant'?'none':'';fits();route();if(v!=='sealed')scrollTo(0,0);if(v==='assistant')$('log').scrollTop=1e9};
+ $('nav').classList.remove('open');$('burger').setAttribute('aria-expanded',false);$('fab').style.display=v==='assistant'?'none':'';fits();route();const y=place();if(v!=='sealed'){scrollTo({top:y,behavior:'instant'});if(y)requestAnimationFrame(()=>requestAnimationFrame(()=>scrollTo({top:y,behavior:'instant'})))}if(v==='assistant')$('log').scrollTop=1e9};
 addEventListener('hashchange',go);
-$('burger').onclick=()=>$('burger').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+const menu=on=>{$('nav').classList.toggle('open',on);$('burger').setAttribute('aria-expanded',on);room()};
+/* the open menu fills what is left of the screen under the header, which sits lower at the very top of a page */
+const room=()=>{if($('nav').classList.contains('open'))$('nav').style.setProperty('--room',innerHeight-document.querySelector('header').getBoundingClientRect().bottom+'px')};
+addEventListener('scroll',room,{passive:true});addEventListener('resize',room);
+$('burger').onclick=()=>menu(!$('nav').classList.contains('open'));
+$('nav').onclick=e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash){menu(false);scrollTo(0,0)}};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('nav').classList.contains('open')){menu(false);$('burger').focus()}});
+$('dlg').onclick=e=>{if(e.target!==$('dlg'))return;const r=$('dlg').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('dlg').close()};
 
 /* keep choices, chat and typed text when a new version loads */
 const ids=['mail-home','mail-news','q'],hot=window.claude?.hot;

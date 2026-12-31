@@ -6,6 +6,9 @@ import { demo } from './demo.js';
 
 const hub = document.getElementById('hub'), HUE = { 'Pokémon': '#C98A00', 'One Piece': '#2458C0', 'Riftbound': '#00A080', 'Magic': '#7A3FD0' }, SLOT = ['#C98A00', '#2458C0', '#00A080', '#7A3FD0'];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+/* searches ignore accents, apostrophes, capitals and word order */
+const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').toLowerCase();
+const match = (r, q) => { const t = plain(r.p.name + ' ' + r.p.game); return plain(q).split(/\s+/).every(w => t.includes(w)); };
 const keep = { get: (k, d) => { try { const v = JSON.parse(localStorage.getItem('sealed.' + k)); return v ?? d; } catch { return d; } }, set: (k, v) => { try { localStorage.setItem('sealed.' + k, JSON.stringify(v)); } catch {} } };
 /* saved settings are laid over the defaults, and only numbers and switches that still exist are taken */
 const over = (base, saved) => { const out = structuredClone(base); const go = (o, s) => { for (const k in o) if (s && k in s) { if (o[k] && typeof o[k] === 'object') go(o[k], s[k]); else if (typeof s[k] === typeof o[k]) o[k] = s[k]; } }; go(out, saved); return out; };
@@ -108,7 +111,7 @@ const C = {
 const chgFlip = v => `<span class="${tone(v === null ? v : -v)}">${pct(v)}</span>`;
 const SETS = { Summary: ['call', 'checks', 'us', 'eu', 'chg7', 'chg30', 'chg90', 'stock', 'roi'], Prices: ['us', 'eu', 'uk', 'jp', 'chg7', 'chg30', 'chg90', 'chg365', 'vs90', 'vol'], Supply: ['call', 'checks', 'listings', 'supply30', 'soldDay', 'demand', 'stock', 'chg30'] };
 const val = (r, k) => C[k][2] ? C[k][2](r) : r[k];
-const screen = () => rows.filter(r => (S.game === 'All games' || r.p.game === S.game) && (S.type === 'All types' || r.p.type === S.type) && (S.call === 'All calls' || CALLS[r.call] === S.call) && (!S.only || S.stars.includes(r.id)) && (!S.find || (r.p.name + ' ' + r.p.game).toLowerCase().includes(S.find.toLowerCase()))
+const screen = () => rows.filter(r => (S.game === 'All games' || r.p.game === S.game) && (S.type === 'All types' || r.p.type === S.type) && (S.call === 'All calls' || CALLS[r.call] === S.call) && (!S.only || S.stars.includes(r.id)) && match(r, S.find)
   && S.where.every(w => w.v === '' || (r[w.k] !== null && (w.op === '≥' ? r[w.k] >= +w.v : r[w.k] <= +w.v))))
   .sort((a, b) => { if (S.sort === 'name') return S.dir * a.p.name.localeCompare(b.p.name); const x = val(a, S.sort), y = val(b, S.sort); return x === null && y === null ? 0 : x === null ? 1 : y === null ? -1 : S.dir * (x - y); });
 const live = cols => cols.filter(k => k === 'call' ? hasCalls() : rows.some(r => r[k] !== null));
@@ -231,13 +234,15 @@ const takeCsv = text => { const r = fromCsv(text, real?.fx || DS.fx), out = $('c
 
 /* ---------- moving around ---------- */
 const VIEWS = { '': [overview, drawIndex], screener: [screener, () => { conds(); $('grid') && grid(); }], arbitrage: [arbitrage, () => $('rt-l') && drawRoutes()], supply: [supply, drawSupply], compare: [compare, drawCompare], record: [record], feeds: [feeds] };
-let seen = null;
+let seen = null, asked = false;
+/* the price file is large, so it is fetched the first time someone opens the hub */
+const fetchOnce = () => { if (!asked) { asked = true; load(d => got(d)).then(d => got(d)); } };
 const show = keepScroll => {
-  const h = location.hash.slice(1); if (h !== 'sealed' && !h.startsWith('sealed-')) return;
+  const h = location.hash.slice(1); if (h !== 'sealed' && !h.startsWith('sealed-')) { seen = null; return; } fetchOnce();
   const k = h.slice(7), it = k.startsWith('item-') ? k.slice(5) : null, v = VIEWS[it ? 'x' : k] || (it ? null : VIEWS['']);
   shell(); page.innerHTML = it ? item(it) : v[0](); if (it) drawItem(it); else v[1]?.();
   hub.querySelectorAll('.rail a').forEach(a => { const on = a.getAttribute('href') === '#' + (it ? 'sealed-screener' : h); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); if (on && innerWidth < 960) a.parentElement.scrollLeft = a.offsetLeft - 60; });
-  if (seen !== h) { if (!keepScroll) scrollTo(0, 0); seen = h; }
+  if (seen !== h) { if (!keepScroll) { wide(); const to = () => location.hash.slice(1) === h && scrollTo({ top, behavior: 'instant' }), top = window.pageTop || 0; to(); if (top) requestAnimationFrame(() => requestAnimationFrame(to)); } seen = h; }
 };
 /* redraw after a change, and put the focus back where it was */
 const again = () => { const id = document.activeElement?.id, d = document.activeElement?.dataset, k = d && Object.keys(d)[0], v = k && d[k]; const x = page.querySelector('.tw')?.scrollLeft; show(true); if (x) page.querySelector('.tw').scrollLeft = x; (id && $(id) || k && hub.querySelector(`[data-${k}="${CSS.escape(v)}"]`))?.focus({ preventScroll: true }); };
@@ -280,12 +285,17 @@ hub.addEventListener('input', e => {
 
 /* product search */
 let sel = 0, found = [];
-const hits = q => { const u = $('hits'), s = q.trim().toLowerCase(); found = s ? rows.filter(r => s.split(/\s+/).every(w => (r.p.name + ' ' + r.p.game).toLowerCase().includes(w))).slice(0, 8) : []; sel = 0; u.hidden = !s; $('hq').setAttribute('aria-expanded', !!s); u.innerHTML = found.length ? found.map((r, i) => `<li role="option" id="h${i}" aria-selected="${i === sel}" data-hit="${esc(r.id)}"><span>${esc(r.p.name)}</span><small>${esc(r.p.game)}</small></li>`).join('') : '<li class="nohit">No product by that name</li>'; found.length ? $('hq').setAttribute('aria-activedescendant', 'h0') : $('hq').removeAttribute('aria-activedescendant'); };
+const hits = q => { const u = $('hits'), s = q.trim(); found = s ? rows.filter(r => match(r, s)).slice(0, 8) : []; sel = 0; u.hidden = !s; $('hq').setAttribute('aria-expanded', !!s); u.innerHTML = found.length ? found.map((r, i) => `<li role="option" id="h${i}" aria-selected="${i === sel}" data-hit="${esc(r.id)}"><span>${esc(r.p.name)}</span><small>${esc(r.p.game)}</small></li>`).join('') : '<li class="nohit">No product by that name</li>'; found.length ? $('hq').setAttribute('aria-activedescendant', 'h0') : $('hq').removeAttribute('aria-activedescendant'); };
 const open = id => { $('hq').value = ''; hits(''); location.hash = '#sealed-item-' + id; };
 $('hq').addEventListener('keydown', e => { if (e.key === 'Escape') { $('hq').value = ''; hits(''); } else if (e.key === 'Enter' && found[sel]) { e.preventDefault(); open(found[sel].id); } else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && found.length) { e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + found.length) % found.length; [...$('hits').children].forEach((l, i) => l.setAttribute('aria-selected', i === sel)); $('hq').setAttribute('aria-activedescendant', 'h' + sel); } });
 $('hits').addEventListener('pointerdown', e => { const l = e.target.closest('[data-hit]'); if (l) { e.preventDefault(); open(l.dataset.hit); } });
 $('hq').addEventListener('blur', () => { $('hits').hidden = true; $('hq').setAttribute('aria-expanded', false); });
 
-use(); addEventListener('hashchange', () => show()); show();
 const got = d => { real = d; loaded = true; if (S.mode !== 'demo') { use(); if (document.activeElement?.closest?.('#page input,#page textarea,#page select')) shell(); else again(); } };
-load(got).then(d => got(d));
+/* a table wider than the screen says so, and fades at the edge while there is more to see */
+const edge = t => t.classList.toggle('more', t.scrollWidth - t.clientWidth - t.scrollLeft > 4);
+const wide = () => page.querySelectorAll('.tw').forEach(t => { const on = t.scrollWidth > t.clientWidth + 16, p = t.previousElementSibling, has = p?.classList.contains('swipe'); if (on && !has) t.insertAdjacentHTML('beforebegin', '<p class="swipe">Swipe or scroll sideways to see every column</p>'); else if (!on && has) p.remove(); edge(t); });
+new MutationObserver(wide).observe(page, { childList: true, subtree: true }); new ResizeObserver(wide).observe(page);
+page.addEventListener('scroll', e => e.target.classList?.contains('tw') && edge(e.target), { capture: true, passive: true });
+
+use(); addEventListener('hashchange', () => show()); show();
